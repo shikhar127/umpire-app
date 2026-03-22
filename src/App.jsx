@@ -64,33 +64,6 @@ export default function App() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    async function loadLevels() {
-      try {
-        const [levelsResponse] = await Promise.all([
-          fetch(`${DATA_BASE}/levels.json`),
-        ]);
-
-        if (!levelsResponse.ok) {
-          throw new Error("Could not load level metadata.");
-        }
-
-        const levelsJson = await levelsResponse.json();
-        const savedProgress = loadProgress();
-        const mergedProgress = {
-          ...INITIAL_PROGRESS,
-          ...savedProgress,
-        };
-
-        setLevels(withDescriptions(levelsJson));
-        setProgress(mergedProgress);
-        setSelectedLevelKey(mergedProgress.lastLevel || "gully-cricket");
-        setStatus("home");
-      } catch (loadError) {
-        setError(loadError.message);
-        setStatus("error");
-      }
-    }
-
     loadLevels();
   }, []);
 
@@ -103,6 +76,35 @@ export default function App() {
   }, [progress, status]);
 
   const currentLevel = levels.find((level) => level.key === selectedLevelKey);
+
+  async function loadLevels() {
+    try {
+      setError("");
+      setStatus("loading");
+      const [levelsResponse] = await Promise.all([
+        fetch(`${DATA_BASE}/levels.json`),
+      ]);
+
+      if (!levelsResponse.ok) {
+        throw new Error("Could not load level metadata.");
+      }
+
+      const levelsJson = await levelsResponse.json();
+      const savedProgress = loadProgress();
+      const mergedProgress = {
+        ...INITIAL_PROGRESS,
+        ...savedProgress,
+      };
+
+      setLevels(withDescriptions(levelsJson));
+      setProgress(mergedProgress);
+      setSelectedLevelKey(mergedProgress.lastLevel || "gully-cricket");
+      setStatus("home");
+    } catch (loadError) {
+      setError(loadError.message);
+      setStatus("error");
+    }
+  }
 
   async function startLevel(levelKey) {
     try {
@@ -189,8 +191,8 @@ export default function App() {
   const nextLevel = getNextLevel(selectedLevelKey, levels);
   const lastSelectedScore = progress.lastScoreByLevel[selectedLevelKey];
   const scoreTone = getScoreTone(lastSelectedScore);
-  const completedCount = Object.keys(progress.lastScoreByLevel).length;
   const selectedIndex = LEVEL_ORDER.indexOf(selectedLevelKey) + 1;
+  const attemptedLevels = Object.keys(progress.lastScoreByLevel).length;
   const averageScore = Object.values(progress.lastScoreByLevel).length
     ? (
         Object.values(progress.lastScoreByLevel).reduce((sum, value) => sum + value, 0) /
@@ -201,52 +203,56 @@ export default function App() {
   return (
     <div className="app-shell">
       <main className="layout">
-        <section className="masthead">
-          <div className="brand-mark">UA</div>
-          <div className="masthead__text">
-            <p className="masthead__title">Umpire App</p>
-            <p className="masthead__subhead">Open law assessment across all five levels</p>
-          </div>
-        </section>
+        {status === "home" ? (
+          <>
+            <section className="masthead">
+              <div className="brand-mark">UA</div>
+              <div className="masthead__text">
+                <p className="masthead__title">Umpire App</p>
+                <p className="masthead__subhead">Open law assessment across all five levels</p>
+              </div>
+            </section>
 
-        <section className="hero">
-          <div className="hero__content">
-            <div className="hero__copy-block">
-              <p className="eyebrow">Cricket Laws Assessment</p>
-              <h1>See where you stand as an umpire and how well you know the laws of cricket.</h1>
-              <p className="hero__copy">
-                Assess your match-law judgement from gully cricket to international edge cases using a level-based test bank grounded in official MCC Laws.
-              </p>
-            </div>
+            <section className="hero">
+              <div className="hero__content">
+                <div className="hero__copy-block">
+                  <p className="eyebrow">Cricket Laws Assessment</p>
+                  <h1>See where you stand as an umpire and how well you know the laws of cricket.</h1>
+                  <p className="hero__copy">
+                    Assess your match-law judgement from gully cricket to international edge cases using a level-based test bank grounded in official MCC Laws.
+                  </p>
+                </div>
 
-            <aside className="hero__metrics">
-              <div className="metric-card metric-card--dark">
-                <p className="metric-card__label">Current band</p>
-                <p className="metric-card__value">{String(selectedIndex).padStart(2, "0")}<span>/05</span></p>
-                <p className="metric-card__note">Choose any level at any time. No locks.</p>
+                <aside className="hero__metrics">
+                  <div className="metric-card metric-card--dark">
+                    <p className="metric-card__label">Selected level</p>
+                    <p className="metric-card__value">{String(selectedIndex).padStart(2, "0")}<span>/05</span></p>
+                    <p className="metric-card__note">{currentLevel?.label || "Choose any level at any time. No locks."}</p>
+                  </div>
+                  <div className={`metric-card metric-card--${scoreTone}`}>
+                    <p className="metric-card__label">Last selected score</p>
+                    <p className="metric-card__value">
+                      {lastSelectedScore == null ? "--" : lastSelectedScore}
+                      <span>/10</span>
+                    </p>
+                    <p className="metric-card__note">
+                      {lastSelectedScore == null
+                        ? "No completed attempt yet"
+                        : `Last completed score in ${currentLevel?.label || "this level"}`}
+                    </p>
+                  </div>
+                  <div className="metric-card">
+                    <p className="metric-card__label">Levels attempted</p>
+                    <p className="metric-card__value">{attemptedLevels}<span>/5</span></p>
+                    <p className="metric-card__note">
+                      {averageScore == null ? "620 total law scenarios in the bank" : `Average score ${averageScore}/10 across attempted levels`}
+                    </p>
+                  </div>
+                </aside>
               </div>
-              <div className={`metric-card metric-card--${scoreTone}`}>
-                <p className="metric-card__label">Last selected score</p>
-                <p className="metric-card__value">
-                  {lastSelectedScore == null ? "--" : lastSelectedScore}
-                  <span>/10</span>
-                </p>
-                <p className="metric-card__note">
-                  {lastSelectedScore == null
-                    ? "No completed attempt yet"
-                    : `Last completed score in ${currentLevel?.label || "this level"}`}
-                </p>
-              </div>
-              <div className="metric-card">
-                <p className="metric-card__label">Coverage</p>
-                <p className="metric-card__value">{completedCount}<span> tried</span></p>
-                <p className="metric-card__note">
-                  {averageScore == null ? "620 total law scenarios in the bank" : `Average score ${averageScore}/10 across attempted levels`}
-                </p>
-              </div>
-            </aside>
-          </div>
-        </section>
+            </section>
+          </>
+        ) : null}
 
         {status === "loading" ? <section className="panel">Loading question bank...</section> : null}
 
@@ -254,6 +260,14 @@ export default function App() {
           <section className="panel">
             <h2>Could not load the app</h2>
             <p>{error || "An unknown error occurred."}</p>
+            <div className="result-card__actions">
+              <button type="button" className="primary-button" onClick={loadLevels}>
+                Retry loading
+              </button>
+              <button type="button" className="ghost-button" onClick={goHome}>
+                Back home
+              </button>
+            </div>
           </section>
         ) : null}
 
@@ -267,13 +281,15 @@ export default function App() {
                   Pick any band, sit a 10-question law test, get immediate explanations, and continue wherever you want next.
                 </p>
               </div>
-              <button
-                type="button"
-                className="primary-button"
-                onClick={() => startLevel(selectedLevelKey)}
-              >
-                Start 10-question test
-              </button>
+              <div className="home-panel__actions">
+                <button
+                  type="button"
+                  className="primary-button primary-button--hero"
+                  onClick={() => startLevel(selectedLevelKey)}
+                >
+                  Start trial
+                </button>
+              </div>
             </div>
 
             {currentLevel ? (
@@ -302,6 +318,7 @@ export default function App() {
                   isSelected={selectedLevelKey === level.key}
                   lastScore={progress.lastScoreByLevel[level.key]}
                   onSelect={setSelectedLevelKey}
+                  onStart={startLevel}
                 />
               ))}
             </div>
