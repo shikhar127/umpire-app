@@ -287,7 +287,7 @@ export default function App() {
                   className="primary-button primary-button--hero"
                   onClick={() => startLevel(selectedLevelKey)}
                 >
-                  Start trial
+                  Start quiz
                 </button>
               </div>
             </div>

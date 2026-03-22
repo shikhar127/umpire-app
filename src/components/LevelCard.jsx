@@ -30,7 +30,7 @@ export default function LevelCard({
         className="level-card__cta"
         onClick={() => onStart(level.key)}
       >
-        Start trial
+        Start quiz
       </button>
     </article>
   );
