@@ -5,6 +5,8 @@ import ResultCard from "./components/ResultCard";
 import { calculateScore, getNextLevel, sampleQuestions } from "./lib/quiz";
 import { loadProgress, saveProgress } from "./lib/storage";
 
+const DATA_BASE = `${import.meta.env.BASE_URL}data`;
+
 const LEVEL_DESCRIPTIONS = {
   "gully-cricket": "Basic decisions, extras, overs, boundaries, and first-principles umpiring.",
   "club-cricket": "Sharper appeals, LBW fundamentals, substitutions, and scoring detail.",
@@ -42,7 +44,7 @@ export default function App() {
     async function loadLevels() {
       try {
         const [levelsResponse] = await Promise.all([
-          fetch("/data/levels.json"),
+          fetch(`${DATA_BASE}/levels.json`),
         ]);
 
         if (!levelsResponse.ok) {
@@ -85,7 +87,7 @@ export default function App() {
   async function startLevel(levelKey) {
     try {
       setError("");
-      const response = await fetch(`/data/questions/${levelKey}.json`);
+      const response = await fetch(`${DATA_BASE}/questions/${levelKey}.json`);
       if (!response.ok) {
         throw new Error("Could not load the question set for this level.");
       }
