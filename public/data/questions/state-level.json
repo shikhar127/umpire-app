@@ -3,591 +3,608 @@
     "id": "state-001",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 22",
+      "Law 35",
+      "Law 38",
+      "Law 39"
     ],
-    "question": "a batter deliberately uses the bat to knock the ball away from a fielder attempting a run-out. What is the correct decision if the fielding side appeals?",
+    "question": "In a professional T20 scenario, a front-foot No ball is delivered, the striker misses, and the wicket-keeper runs out the striker attempting a run. What is the correct outcome?",
     "options": [
-      "Out Hit wicket",
-      "Out Obstructing the field",
-      "Five penalty runs to fielding side",
-      "Dead ball only"
+      "Dead ball only",
+      "Only the extra stands and the ball is cancelled",
+      "Out Run out; No ball also stands",
+      "Only the dismissal stands"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "A deliberate act to obstruct or distract the fielding side can lead to dismissal under Law 37.",
-    "difficulty": 4,
-    "scenario_type": "obstruction"
+    "correct_answer": "Out Run out; No ball also stands",
+    "explanation": "Some dismissals remain possible from a No ball or Wide, while others do not. The umpire must apply both the extra and the dismissal law correctly.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
   },
   {
     "id": "state-002",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 22",
+      "Law 35",
+      "Law 38",
+      "Law 39"
     ],
-    "question": "a batter changes direction naturally while running and accidentally gets in a fielder's way. What is the correct decision if the fielding side appeals?",
+    "question": "In a professional T20 scenario, a No ball is delivered and the striker is Bowled. What is the correct outcome?",
     "options": [
-      "Out Hit wicket",
-      "Not out",
-      "Five penalty runs to fielding side",
-      "Dead ball only"
+      "Dead ball only",
+      "Only the extra stands and the ball is cancelled",
+      "Not out Bowled; No ball stands",
+      "Only the dismissal stands"
     ],
-    "correct_answer": "Not out",
-    "explanation": "Obstructing the field requires wilful obstruction or distraction.",
-    "difficulty": 4,
-    "scenario_type": "obstruction"
+    "correct_answer": "Not out Bowled; No ball stands",
+    "explanation": "Some dismissals remain possible from a No ball or Wide, while others do not. The umpire must apply both the extra and the dismissal law correctly.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
   },
   {
     "id": "state-003",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 22",
+      "Law 35",
+      "Law 38",
+      "Law 39"
     ],
-    "question": "the striker intentionally kicks the ball away after playing it to prevent a catch or run-out chance. What is the correct decision if the fielding side appeals?",
+    "question": "In a professional T20 scenario, a No ball is delivered and the striker is caught from the bat. What is the correct outcome?",
     "options": [
-      "Out Hit wicket",
-      "Out Obstructing the field",
-      "Five penalty runs to fielding side",
-      "Dead ball only"
+      "Dead ball only",
+      "Only the extra stands and the ball is cancelled",
+      "Not out Caught; No ball stands",
+      "Only the dismissal stands"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "A deliberate act to obstruct or distract the fielding side can lead to dismissal under Law 37.",
-    "difficulty": 4,
-    "scenario_type": "obstruction"
+    "correct_answer": "Not out Caught; No ball stands",
+    "explanation": "Some dismissals remain possible from a No ball or Wide, while others do not. The umpire must apply both the extra and the dismissal law correctly.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
   },
   {
     "id": "state-004",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 22",
+      "Law 35",
+      "Law 38",
+      "Law 39"
     ],
-    "question": "the batter's movement has no deliberate element and no unfair act is proven. What is the correct decision if the fielding side appeals?",
+    "question": "In a professional T20 scenario, a Wide is delivered and the striker is stumped. What is the correct outcome?",
     "options": [
-      "Out Hit wicket",
-      "Not out",
-      "Five penalty runs to fielding side",
-      "Dead ball only"
+      "Dead ball only",
+      "Only the extra stands and the ball is cancelled",
+      "Out Stumped; Wide stands",
+      "Only the dismissal stands"
     ],
-    "correct_answer": "Not out",
-    "explanation": "Obstructing the field requires wilful obstruction or distraction.",
-    "difficulty": 4,
-    "scenario_type": "obstruction"
+    "correct_answer": "Out Stumped; Wide stands",
+    "explanation": "Some dismissals remain possible from a No ball or Wide, while others do not. The umpire must apply both the extra and the dismissal law correctly.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
   },
   {
     "id": "state-005",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 22",
+      "Law 35",
+      "Law 38",
+      "Law 39"
     ],
-    "question": "a dismissed batter deliberately blocks a throw to save their partner. What is the correct decision if the fielding side appeals?",
+    "question": "In a professional T20 scenario, a Wide is delivered and the striker is run out while attempting a run. What is the correct outcome?",
     "options": [
-      "Out Hit wicket",
-      "Out Obstructing the field may still apply to the relevant batter if in play",
-      "Five penalty runs to fielding side",
-      "Dead ball only"
+      "Dead ball only",
+      "Only the extra stands and the ball is cancelled",
+      "Out Run out; Wide stands",
+      "Only the dismissal stands"
     ],
-    "correct_answer": "Out Obstructing the field may still apply to the relevant batter if in play",
-    "explanation": "A deliberate act to obstruct or distract the fielding side can lead to dismissal under Law 37.",
-    "difficulty": 4,
-    "scenario_type": "obstruction"
+    "correct_answer": "Out Run out; Wide stands",
+    "explanation": "Some dismissals remain possible from a No ball or Wide, while others do not. The umpire must apply both the extra and the dismissal law correctly.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
   },
   {
     "id": "state-006",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 22",
+      "Law 35",
+      "Law 38",
+      "Law 39"
     ],
-    "question": "a batter verbally distracts a fielder making a play at the wicket. What is the correct decision if the fielding side appeals?",
+    "question": "In a professional T20 scenario, a No ball is delivered and the striker hits the wicket while playing. What is the correct outcome?",
     "options": [
-      "Out Hit wicket",
-      "Out Obstructing the field",
-      "Five penalty runs to fielding side",
-      "Dead ball only"
+      "Dead ball only",
+      "Only the extra stands and the ball is cancelled",
+      "Not out Hit wicket; No ball stands",
+      "Only the dismissal stands"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "A deliberate act to obstruct or distract the fielding side can lead to dismissal under Law 37.",
-    "difficulty": 4,
-    "scenario_type": "obstruction"
+    "correct_answer": "Not out Hit wicket; No ball stands",
+    "explanation": "Some dismissals remain possible from a No ball or Wide, while others do not. The umpire must apply both the extra and the dismissal law correctly.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
   },
   {
     "id": "state-007",
     "level": "state-level",
     "law_refs": [
-      "Law 34"
+      "Law 18",
+      "Law 19"
     ],
-    "question": "the striker lawfully defends the wicket with a second strike and no attempt is made to score. What is the correct ruling on appeal?",
+    "question": "an overthrow reaches the boundary after one run had already been completed. How should the umpire score the play?",
     "options": [
-      "Out Obstructing the field",
-      "Not out",
-      "Dead ball",
-      "Out Bowled"
+      "Only one run can ever be scored",
+      "Boundary cancels all previous running",
+      "Count the completed run plus boundary allowance",
+      "Automatic five penalty runs"
     ],
-    "correct_answer": "Not out",
-    "explanation": "A second strike is permitted only to guard the wicket and not to score runs.",
-    "difficulty": 4,
-    "scenario_type": "dismissal"
+    "correct_answer": "Count the completed run plus boundary allowance",
+    "explanation": "Overthrows are scored using the combined principles of completed runs and boundary allowances.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-008",
     "level": "state-level",
     "law_refs": [
-      "Law 34"
+      "Law 18",
+      "Law 19"
     ],
-    "question": "the striker deliberately hits the ball away a second time to gain runs. What is the correct ruling on appeal?",
+    "question": "an overthrow from a fielder goes directly to the boundary. How should the umpire score the play?",
     "options": [
-      "Out Obstructing the field",
-      "Out Hit the ball twice",
-      "Dead ball",
-      "Out Bowled"
+      "Only one run can ever be scored",
+      "Boundary cancels all previous running",
+      "Boundary runs are scored in addition to completed runs under the Law",
+      "Automatic five penalty runs"
     ],
-    "correct_answer": "Out Hit the ball twice",
-    "explanation": "A deliberate second strike for another purpose can result in the striker being out Hit the ball twice.",
-    "difficulty": 4,
-    "scenario_type": "dismissal"
+    "correct_answer": "Boundary runs are scored in addition to completed runs under the Law",
+    "explanation": "Overthrows are scored using the combined principles of completed runs and boundary allowances.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-009",
     "level": "state-level",
     "law_refs": [
-      "Law 34"
+      "Law 18",
+      "Law 19"
     ],
-    "question": "the striker uses a second strike only to guard the wicket. What is the correct ruling on appeal?",
+    "question": "the batters had not completed the first run when the overthrow reached the boundary. How should the umpire score the play?",
     "options": [
-      "Out Obstructing the field",
-      "Not out",
-      "Dead ball",
-      "Out Bowled"
+      "Only one run can ever be scored",
+      "Boundary cancels all previous running",
+      "Score according to the boundary and any runs completed under Law 19 and Law 18",
+      "Automatic five penalty runs"
     ],
-    "correct_answer": "Not out",
-    "explanation": "A second strike is permitted only to guard the wicket and not to score runs.",
-    "difficulty": 4,
-    "scenario_type": "dismissal"
+    "correct_answer": "Score according to the boundary and any runs completed under Law 19 and Law 18",
+    "explanation": "Overthrows are scored using the combined principles of completed runs and boundary allowances.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-010",
     "level": "state-level",
     "law_refs": [
-      "Law 34"
+      "Law 18",
+      "Law 19"
     ],
-    "question": "the striker deliberately bats the ball away after the first hit to prevent a catch and then runs. What is the correct ruling on appeal?",
+    "question": "the wicket is put down for a run-out before the overthrow can reach the boundary. How should the umpire score the play?",
     "options": [
-      "Out Obstructing the field",
-      "Out Hit the ball twice",
-      "Dead ball",
-      "Out Bowled"
+      "Only one run can ever be scored",
+      "Boundary cancels all previous running",
+      "Apply the run-out first; the attempted run does not complete",
+      "Automatic five penalty runs"
     ],
-    "correct_answer": "Out Hit the ball twice",
-    "explanation": "A deliberate second strike for another purpose can result in the striker being out Hit the ball twice.",
-    "difficulty": 4,
-    "scenario_type": "dismissal"
+    "correct_answer": "Apply the run-out first; the attempted run does not complete",
+    "explanation": "Overthrows are scored using the combined principles of completed runs and boundary allowances.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-011",
     "level": "state-level",
     "law_refs": [
-      "Law 34"
+      "Law 18",
+      "Law 19"
     ],
-    "question": "the striker's second contact is accidental and not a deliberate strike. What is the correct ruling on appeal?",
+    "question": "an overthrow deflects from the wicket-keeper and crosses the boundary. How should the umpire score the play?",
     "options": [
-      "Out Obstructing the field",
-      "Not out",
-      "Dead ball",
-      "Out Bowled"
+      "Only one run can ever be scored",
+      "Boundary cancels all previous running",
+      "Boundary allowance still applies",
+      "Automatic five penalty runs"
     ],
-    "correct_answer": "Not out",
-    "explanation": "A second strike is permitted only to guard the wicket and not to score runs.",
-    "difficulty": 4,
-    "scenario_type": "dismissal"
+    "correct_answer": "Boundary allowance still applies",
+    "explanation": "Overthrows are scored using the combined principles of completed runs and boundary allowances.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-012",
     "level": "state-level",
     "law_refs": [
-      "Law 34"
+      "Law 18",
+      "Law 19"
     ],
-    "question": "the striker intentionally strikes the ball again other than solely to guard the wicket. What is the correct ruling on appeal?",
+    "question": "the ball becomes dead before the overthrow reaches the rope. How should the umpire score the play?",
     "options": [
-      "Out Obstructing the field",
-      "Out Hit the ball twice",
-      "Dead ball",
-      "Out Bowled"
+      "Only one run can ever be scored",
+      "Boundary cancels all previous running",
+      "Only runs completed before dead ball can count",
+      "Automatic five penalty runs"
     ],
-    "correct_answer": "Out Hit the ball twice",
-    "explanation": "A deliberate second strike for another purpose can result in the striker being out Hit the ball twice.",
-    "difficulty": 4,
-    "scenario_type": "dismissal"
+    "correct_answer": "Only runs completed before dead ball can count",
+    "explanation": "Overthrows are scored using the combined principles of completed runs and boundary allowances.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-013",
     "level": "state-level",
     "law_refs": [
-      "Law 41",
-      "Law 28"
+      "Law 38"
     ],
-    "question": "the fielding side intentionally distracts the striker while the ball is in play. What is the correct umpiring response?",
+    "question": "the non-striker leaves the ground early and the bowler runs them out before releasing the ball. What is the correct ruling?",
     "options": [
-      "Immediate end of innings",
-      "Five penalty runs to the batting side",
-      "Ignore and continue",
-      "Automatic boundary"
+      "Automatic warning only",
+      "Out Stumped",
+      "Out Run out if the wicket is fairly put down before release",
+      "Dead ball and no decision"
     ],
-    "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Law 41 covers unfair play, and some equipment-related incidents also trigger specific penalty-run provisions.",
-    "difficulty": 4,
-    "scenario_type": "unfair-play"
+    "correct_answer": "Out Run out if the wicket is fairly put down before release",
+    "explanation": "The non-striker may be run out if out of the ground before the point at which the bowler would normally be expected to release the ball and the wicket is fairly put down.",
+    "difficulty": 5,
+    "scenario_type": "run-out"
   },
   {
     "id": "state-014",
     "level": "state-level",
     "law_refs": [
-      "Law 41",
-      "Law 28"
+      "Law 38"
     ],
-    "question": "the striker unfairly changes position after the bowler enters the delivery stride and this affects Wide judgement. What is the correct umpiring response?",
+    "question": "the bowler completes the delivery stride and then tries to run out the non-striker after release. What is the correct ruling?",
     "options": [
-      "Immediate end of innings",
-      "The umpire judges the delivery relative to the striker's movement under the Law",
-      "Ignore and continue",
-      "Automatic boundary"
+      "Automatic warning only",
+      "Out Stumped",
+      "Too late for that run-out attempt at the non-striker's end before delivery",
+      "Dead ball and no decision"
     ],
-    "correct_answer": "The umpire judges the delivery relative to the striker's movement under the Law",
-    "explanation": "Law 41 covers unfair play, and some equipment-related incidents also trigger specific penalty-run provisions.",
-    "difficulty": 4,
-    "scenario_type": "unfair-play"
+    "correct_answer": "Too late for that run-out attempt at the non-striker's end before delivery",
+    "explanation": "The non-striker may be run out if out of the ground before the point at which the bowler would normally be expected to release the ball and the wicket is fairly put down.",
+    "difficulty": 5,
+    "scenario_type": "run-out"
   },
   {
     "id": "state-015",
     "level": "state-level",
     "law_refs": [
-      "Law 41",
-      "Law 28"
+      "Law 38"
     ],
-    "question": "a fielder uses a helmet left on the ground to stop the ball. What is the correct umpiring response?",
+    "question": "the non-striker remains grounded and the bowler simply warns them. What is the correct ruling?",
     "options": [
-      "Immediate end of innings",
-      "Five penalty runs to the batting side",
-      "Ignore and continue",
-      "Automatic boundary"
+      "Automatic warning only",
+      "Out Stumped",
+      "No dismissal",
+      "Dead ball and no decision"
     ],
-    "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Law 41 covers unfair play, and some equipment-related incidents also trigger specific penalty-run provisions.",
-    "difficulty": 4,
-    "scenario_type": "unfair-play"
+    "correct_answer": "No dismissal",
+    "explanation": "The non-striker may be run out if out of the ground before the point at which the bowler would normally be expected to release the ball and the wicket is fairly put down.",
+    "difficulty": 5,
+    "scenario_type": "run-out"
   },
   {
     "id": "state-016",
     "level": "state-level",
     "law_refs": [
-      "Law 41",
-      "Law 28"
+      "Law 38"
     ],
-    "question": "the bowler runs on the protected area of the pitch after repeated warnings. What is the correct umpiring response?",
+    "question": "the bowler removes the bails at the non-striker's end before release while the non-striker is short. What is the correct ruling?",
     "options": [
-      "Immediate end of innings",
-      "The umpire applies the unfair play provisions",
-      "Ignore and continue",
-      "Automatic boundary"
+      "Automatic warning only",
+      "Out Stumped",
+      "Out Run out if appealed",
+      "Dead ball and no decision"
     ],
-    "correct_answer": "The umpire applies the unfair play provisions",
-    "explanation": "Law 41 covers unfair play, and some equipment-related incidents also trigger specific penalty-run provisions.",
-    "difficulty": 4,
-    "scenario_type": "unfair-play"
+    "correct_answer": "Out Run out if appealed",
+    "explanation": "The non-striker may be run out if out of the ground before the point at which the bowler would normally be expected to release the ball and the wicket is fairly put down.",
+    "difficulty": 5,
+    "scenario_type": "run-out"
   },
   {
     "id": "state-017",
     "level": "state-level",
     "law_refs": [
-      "Law 41",
-      "Law 28"
+      "Law 38"
     ],
-    "question": "a side wastes time deliberately to slow the over rate. What is the correct umpiring response?",
+    "question": "the bowler sees the non-striker leave early but continues and delivers the ball instead. What is the correct ruling?",
     "options": [
-      "Immediate end of innings",
-      "The umpires should act under the unfair play or conduct provisions",
-      "Ignore and continue",
-      "Automatic boundary"
+      "Automatic warning only",
+      "Out Stumped",
+      "Play proceeds on the delivery",
+      "Dead ball and no decision"
     ],
-    "correct_answer": "The umpires should act under the unfair play or conduct provisions",
-    "explanation": "Law 41 covers unfair play, and some equipment-related incidents also trigger specific penalty-run provisions.",
-    "difficulty": 4,
-    "scenario_type": "unfair-play"
+    "correct_answer": "Play proceeds on the delivery",
+    "explanation": "The non-striker may be run out if out of the ground before the point at which the bowler would normally be expected to release the ball and the wicket is fairly put down.",
+    "difficulty": 5,
+    "scenario_type": "run-out"
   },
   {
     "id": "state-018",
     "level": "state-level",
     "law_refs": [
-      "Law 41",
-      "Law 28"
+      "Law 38"
     ],
-    "question": "the ball is tampered with intentionally by the fielding side. What is the correct umpiring response?",
+    "question": "the non-striker is backed up too far but regains the ground before the wicket is put down. What is the correct ruling?",
     "options": [
-      "Immediate end of innings",
-      "The umpire applies the unfair play sanctions",
-      "Ignore and continue",
-      "Automatic boundary"
+      "Automatic warning only",
+      "Out Stumped",
+      "Not out",
+      "Dead ball and no decision"
     ],
-    "correct_answer": "The umpire applies the unfair play sanctions",
-    "explanation": "Law 41 covers unfair play, and some equipment-related incidents also trigger specific penalty-run provisions.",
-    "difficulty": 4,
-    "scenario_type": "unfair-play"
+    "correct_answer": "Not out",
+    "explanation": "The non-striker may be run out if out of the ground before the point at which the bowler would normally be expected to release the ball and the wicket is fairly put down.",
+    "difficulty": 5,
+    "scenario_type": "run-out"
   },
   {
     "id": "state-019",
     "level": "state-level",
     "law_refs": [
-      "Law 18",
-      "Law 38"
+      "Law 42"
     ],
-    "question": "the batters attempt a run, cross each other, and then one is run out before completing the run. How should the score be treated?",
+    "question": "a player uses threatening language toward an umpire. What is the correct umpiring response?",
     "options": [
-      "Count every crossed run",
-      "No run is scored from that incomplete run",
-      "Call Dead ball before scoring",
-      "Award five penalty runs"
+      "Ignore the incident",
+      "Award a boundary",
+      "Apply Law 42 conduct sanctions",
+      "Call the batter out immediately"
     ],
-    "correct_answer": "No run is scored from that incomplete run",
-    "explanation": "Crossing alone does not complete a run. A run is scored only when both batters make good their grounds.",
-    "difficulty": 4,
-    "scenario_type": "scoring"
+    "correct_answer": "Apply Law 42 conduct sanctions",
+    "explanation": "Law 42 deals with player conduct and provides escalating umpire responses depending on the seriousness of the offence.",
+    "difficulty": 5,
+    "scenario_type": "conduct"
   },
   {
     "id": "state-020",
     "level": "state-level",
     "law_refs": [
-      "Law 18",
-      "Law 38"
+      "Law 42"
     ],
-    "question": "the batters complete one run before a later run-out attempt succeeds. How should the score be treated?",
+    "question": "a fielder deliberately distracts the striker at the moment of shot. What is the correct umpiring response?",
     "options": [
-      "Count every crossed run",
-      "The completed run counts",
-      "Call Dead ball before scoring",
-      "Award five penalty runs"
+      "Ignore the incident",
+      "Award a boundary",
+      "Penalty runs to the batting side and further sanction may apply",
+      "Call the batter out immediately"
     ],
-    "correct_answer": "The completed run counts",
-    "explanation": "Crossing alone does not complete a run. A run is scored only when both batters make good their grounds.",
-    "difficulty": 4,
-    "scenario_type": "scoring"
+    "correct_answer": "Penalty runs to the batting side and further sanction may apply",
+    "explanation": "Law 42 deals with player conduct and provides escalating umpire responses depending on the seriousness of the offence.",
+    "difficulty": 5,
+    "scenario_type": "conduct"
   },
   {
     "id": "state-021",
     "level": "state-level",
     "law_refs": [
-      "Law 18",
-      "Law 38"
+      "Law 42"
     ],
-    "question": "the striker hits the ball, the batters cross for a second, and the non-striker is run out before making good the ground. How should the score be treated?",
+    "question": "a batter shows serious dissent after being given out. What is the correct umpiring response?",
     "options": [
-      "Count every crossed run",
-      "Only previously completed runs count",
-      "Call Dead ball before scoring",
-      "Award five penalty runs"
+      "Ignore the incident",
+      "Award a boundary",
+      "The umpires should report and penalize under Law 42 if warranted",
+      "Call the batter out immediately"
     ],
-    "correct_answer": "Only previously completed runs count",
-    "explanation": "Crossing alone does not complete a run. A run is scored only when both batters make good their grounds.",
-    "difficulty": 4,
-    "scenario_type": "scoring"
+    "correct_answer": "The umpires should report and penalize under Law 42 if warranted",
+    "explanation": "Law 42 deals with player conduct and provides escalating umpire responses depending on the seriousness of the offence.",
+    "difficulty": 5,
+    "scenario_type": "conduct"
   },
   {
     "id": "state-022",
     "level": "state-level",
     "law_refs": [
-      "Law 18",
-      "Law 38"
+      "Law 42"
     ],
-    "question": "a boundary is scored before any run-out can be completed. How should the score be treated?",
+    "question": "a player commits a deliberate physical intimidation act. What is the correct umpiring response?",
     "options": [
-      "Count every crossed run",
-      "The boundary score stands",
-      "Call Dead ball before scoring",
-      "Award five penalty runs"
+      "Ignore the incident",
+      "Award a boundary",
+      "Highest level conduct sanctions may apply",
+      "Call the batter out immediately"
     ],
-    "correct_answer": "The boundary score stands",
-    "explanation": "Crossing alone does not complete a run. A run is scored only when both batters make good their grounds.",
-    "difficulty": 4,
-    "scenario_type": "scoring"
+    "correct_answer": "Highest level conduct sanctions may apply",
+    "explanation": "Law 42 deals with player conduct and provides escalating umpire responses depending on the seriousness of the offence.",
+    "difficulty": 5,
+    "scenario_type": "conduct"
   },
   {
     "id": "state-023",
     "level": "state-level",
     "law_refs": [
-      "Law 18",
-      "Law 38"
+      "Law 42"
     ],
-    "question": "the wicket is put down while neither batter has completed the attempted run. How should the score be treated?",
+    "question": "a captain refuses to control team behaviour after warnings. What is the correct umpiring response?",
     "options": [
-      "Count every crossed run",
-      "The attempted run does not count",
-      "Call Dead ball before scoring",
-      "Award five penalty runs"
+      "Ignore the incident",
+      "Award a boundary",
+      "The umpires continue under Law 42 and report the matter",
+      "Call the batter out immediately"
     ],
-    "correct_answer": "The attempted run does not count",
-    "explanation": "Crossing alone does not complete a run. A run is scored only when both batters make good their grounds.",
-    "difficulty": 4,
-    "scenario_type": "scoring"
+    "correct_answer": "The umpires continue under Law 42 and report the matter",
+    "explanation": "Law 42 deals with player conduct and provides escalating umpire responses depending on the seriousness of the offence.",
+    "difficulty": 5,
+    "scenario_type": "conduct"
   },
   {
     "id": "state-024",
     "level": "state-level",
     "law_refs": [
-      "Law 18",
-      "Law 38"
+      "Law 42"
     ],
-    "question": "a batter is run out going for an extra run after one earlier run was fully completed. How should the score be treated?",
+    "question": "an exchange is minor and managed with a warning only. What is the correct umpiring response?",
     "options": [
-      "Count every crossed run",
-      "Only the completed run counts",
-      "Call Dead ball before scoring",
-      "Award five penalty runs"
+      "Ignore the incident",
+      "Award a boundary",
+      "No automatic penalty unless the conduct threshold is reached",
+      "Call the batter out immediately"
     ],
-    "correct_answer": "Only the completed run counts",
-    "explanation": "Crossing alone does not complete a run. A run is scored only when both batters make good their grounds.",
-    "difficulty": 4,
-    "scenario_type": "scoring"
+    "correct_answer": "No automatic penalty unless the conduct threshold is reached",
+    "explanation": "Law 42 deals with player conduct and provides escalating umpire responses depending on the seriousness of the offence.",
+    "difficulty": 5,
+    "scenario_type": "conduct"
   },
   {
     "id": "state-025",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 20"
     ],
-    "question": "a batter leaves the field injured and is unable to continue. What is the batter's status under the Laws?",
+    "question": "the striker is caught and the catch is completed before any attempted second run. What is the correct dead-ball outcome?",
     "options": [
-      "Timed out",
-      "Retired - not out",
-      "Obstructing the field",
-      "Absent hurt"
+      "The ball must stay live until all running stops",
+      "A No ball must also be called",
+      "The ball becomes dead when the catch is complete",
+      "The batting side chooses when the ball is dead"
     ],
-    "correct_answer": "Retired - not out",
-    "explanation": "Retired not out applies where there is accepted cause such as injury or illness. Tactical retirement without consent is Retired out.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "The ball becomes dead when the catch is complete",
+    "explanation": "The exact moment the ball becomes dead can affect scoring and dismissal outcomes, so the umpire must apply Law 20 precisely.",
+    "difficulty": 5,
+    "scenario_type": "dead-ball"
   },
   {
     "id": "state-026",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 20"
     ],
-    "question": "a batter retires for no accepted reason without the opponent's consent. What is the batter's status under the Laws?",
+    "question": "the ball lodges in a batter's clothing while a run is being attempted. What is the correct dead-ball outcome?",
     "options": [
-      "Timed out",
-      "Retired out",
-      "Obstructing the field",
-      "Absent hurt"
+      "The ball must stay live until all running stops",
+      "A No ball must also be called",
+      "Dead ball immediately",
+      "The batting side chooses when the ball is dead"
     ],
-    "correct_answer": "Retired out",
-    "explanation": "Retired not out applies where there is accepted cause such as injury or illness. Tactical retirement without consent is Retired out.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Dead ball immediately",
+    "explanation": "The exact moment the ball becomes dead can affect scoring and dismissal outcomes, so the umpire must apply Law 20 precisely.",
+    "difficulty": 5,
+    "scenario_type": "dead-ball"
   },
   {
     "id": "state-027",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 20"
     ],
-    "question": "a batter retires due to illness and later returns with permission. What is the batter's status under the Laws?",
+    "question": "a serious injury occurs while the ball is live. What is the correct dead-ball outcome?",
     "options": [
-      "Timed out",
-      "This is allowed",
-      "Obstructing the field",
-      "Absent hurt"
+      "The ball must stay live until all running stops",
+      "A No ball must also be called",
+      "The umpire may call Dead ball",
+      "The batting side chooses when the ball is dead"
     ],
-    "correct_answer": "This is allowed",
-    "explanation": "Retired not out applies where there is accepted cause such as injury or illness. Tactical retirement without consent is Retired out.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "The umpire may call Dead ball",
+    "explanation": "The exact moment the ball becomes dead can affect scoring and dismissal outcomes, so the umpire must apply Law 20 precisely.",
+    "difficulty": 5,
+    "scenario_type": "dead-ball"
   },
   {
     "id": "state-028",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 20"
     ],
-    "question": "a batter retires voluntarily for tactical reasons without consent. What is the batter's status under the Laws?",
+    "question": "a boundary is scored from an overthrow. What is the correct dead-ball outcome?",
     "options": [
-      "Timed out",
-      "Retired out",
-      "Obstructing the field",
-      "Absent hurt"
+      "The ball must stay live until all running stops",
+      "A No ball must also be called",
+      "Dead ball once the boundary is made",
+      "The batting side chooses when the ball is dead"
     ],
-    "correct_answer": "Retired out",
-    "explanation": "Retired not out applies where there is accepted cause such as injury or illness. Tactical retirement without consent is Retired out.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Dead ball once the boundary is made",
+    "explanation": "The exact moment the ball becomes dead can affect scoring and dismissal outcomes, so the umpire must apply Law 20 precisely.",
+    "difficulty": 5,
+    "scenario_type": "dead-ball"
   },
   {
     "id": "state-029",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 20"
     ],
-    "question": "a batter retires because of external emergency and the umpires accept the reason. What is the batter's status under the Laws?",
+    "question": "the striker is bowled from a fair delivery. What is the correct dead-ball outcome?",
     "options": [
-      "Timed out",
-      "Retired - not out",
-      "Obstructing the field",
-      "Absent hurt"
+      "The ball must stay live until all running stops",
+      "A No ball must also be called",
+      "Dead ball when the dismissal is complete",
+      "The batting side chooses when the ball is dead"
     ],
-    "correct_answer": "Retired - not out",
-    "explanation": "Retired not out applies where there is accepted cause such as injury or illness. Tactical retirement without consent is Retired out.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Dead ball when the dismissal is complete",
+    "explanation": "The exact moment the ball becomes dead can affect scoring and dismissal outcomes, so the umpire must apply Law 20 precisely.",
+    "difficulty": 5,
+    "scenario_type": "dead-ball"
   },
   {
     "id": "state-030",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 20"
     ],
-    "question": "a retired injured batter returns after a fall of wicket with permission. What is the batter's status under the Laws?",
+    "question": "the umpire loses sight of the ball in dangerous conditions. What is the correct dead-ball outcome?",
     "options": [
-      "Timed out",
-      "This may be permitted",
-      "Obstructing the field",
-      "Absent hurt"
+      "The ball must stay live until all running stops",
+      "A No ball must also be called",
+      "Dead ball may be called",
+      "The batting side chooses when the ball is dead"
     ],
-    "correct_answer": "This may be permitted",
-    "explanation": "Retired not out applies where there is accepted cause such as injury or illness. Tactical retirement without consent is Retired out.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Dead ball may be called",
+    "explanation": "The exact moment the ball becomes dead can affect scoring and dismissal outcomes, so the umpire must apply Law 20 precisely.",
+    "difficulty": 5,
+    "scenario_type": "dead-ball"
   },
   {
     "id": "state-031",
     "level": "state-level",
     "law_refs": [
-      "Law 40",
-      "Law 31"
+      "Law 37"
     ],
-    "question": "the incoming batter does not arrive ready within the required time after the previous wicket. What is the correct decision?",
+    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
     "options": [
-      "Out Run out",
-      "Out Timed out",
-      "Award five penalty runs",
-      "Dead ball"
+      "Not out",
+      "Dead ball",
+      "Out Obstructing the field",
+      "Out Hit wicket"
     ],
-    "correct_answer": "Out Timed out",
-    "explanation": "If the incoming batter is not ready within the required time and there is a valid appeal, the batter may be out Timed out.",
-    "difficulty": 4,
-    "scenario_type": "timed-out"
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "difficulty": 5,
+    "scenario_type": "obstruction"
   },
   {
     "id": "state-032",
     "level": "state-level",
     "law_refs": [
-      "Law 40",
-      "Law 31"
+      "Law 19",
+      "Law 42"
     ],
-    "question": "the incoming batter is delayed beyond the allowed period without valid cause. What is the correct decision?",
+    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
     "options": [
-      "Out Run out",
-      "Out Timed out",
-      "Award five penalty runs",
-      "Dead ball"
+      "Cancel the boundary",
+      "Restart the over",
+      "Apply Law 42 in addition to the scoring event",
+      "Ignore the conduct"
     ],
-    "correct_answer": "Out Timed out",
-    "explanation": "If the incoming batter is not ready within the required time and there is a valid appeal, the batter may be out Timed out.",
-    "difficulty": 4,
-    "scenario_type": "timed-out"
+    "correct_answer": "Apply Law 42 in addition to the scoring event",
+    "explanation": "Conduct sanctions are separate from the scoring result.",
+    "difficulty": 5,
+    "scenario_type": "conduct"
   },
   {
     "id": "state-033",
@@ -596,1704 +613,1718 @@
       "Law 40",
       "Law 31"
     ],
-    "question": "the delay is caused by an external injury emergency being managed by the umpires. What is the correct decision?",
+    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
     "options": [
-      "Out Run out",
-      "Not out Timed out",
-      "Award five penalty runs",
+      "Not out",
+      "Automatic warning",
+      "Out Timed out if appealed",
       "Dead ball"
     ],
-    "correct_answer": "Not out Timed out",
-    "explanation": "If the incoming batter is not ready within the required time and there is a valid appeal, the batter may be out Timed out.",
-    "difficulty": 4,
+    "correct_answer": "Out Timed out if appealed",
+    "explanation": "The same Timed out Law applies at elite level.",
+    "difficulty": 5,
     "scenario_type": "timed-out"
   },
   {
     "id": "state-034",
     "level": "state-level",
     "law_refs": [
-      "Law 40",
-      "Law 31"
+      "Law 39"
     ],
-    "question": "the new batter is at the wicket in time and ready to receive the next ball. What is the correct decision?",
+    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
     "options": [
-      "Out Run out",
-      "Not out",
-      "Award five penalty runs",
-      "Dead ball"
+      "Out Run out only",
+      "No ball",
+      "Out Stumped if the other conditions are met",
+      "Not out"
     ],
-    "correct_answer": "Not out",
-    "explanation": "Either the conditions for Timed out are not met or no appeal was made.",
-    "difficulty": 4,
-    "scenario_type": "timed-out"
+    "correct_answer": "Out Stumped if the other conditions are met",
+    "explanation": "The distinction between Stumped and Run out matters here.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-035",
     "level": "state-level",
     "law_refs": [
-      "Law 40",
-      "Law 31"
+      "Law 18",
+      "Law 38"
     ],
-    "question": "a fielding-side appeal is made after the incoming batter fails to be ready in time. What is the correct decision?",
+    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
     "options": [
-      "Out Run out",
-      "The batter may be given out Timed out",
-      "Award five penalty runs",
-      "Dead ball"
+      "Both runs count if they crossed",
+      "Award boundary four",
+      "Only the completed run counts",
+      "No runs count"
     ],
-    "correct_answer": "The batter may be given out Timed out",
-    "explanation": "If the incoming batter is not ready within the required time and there is a valid appeal, the batter may be out Timed out.",
-    "difficulty": 4,
-    "scenario_type": "timed-out"
+    "correct_answer": "Only the completed run counts",
+    "explanation": "Crossing does not equal completing a run.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-036",
     "level": "state-level",
     "law_refs": [
-      "Law 40",
-      "Law 31"
+      "Law 28"
     ],
-    "question": "no appeal is made even though the batter took too long to be ready. What is the correct decision?",
+    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
     "options": [
-      "Out Run out",
-      "Not out",
-      "Award five penalty runs",
-      "Dead ball"
+      "Play on",
+      "No ball",
+      "Five penalty runs to the batting side",
+      "Dead ball only"
     ],
-    "correct_answer": "Not out",
-    "explanation": "Either the conditions for Timed out are not met or no appeal was made.",
-    "difficulty": 4,
-    "scenario_type": "timed-out"
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
+    "difficulty": 5,
+    "scenario_type": "fielding"
   },
   {
     "id": "state-037",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 19"
     ],
-    "question": "At state level, the striker deliberately handles or bats the ball away to stop a run-out chance. What is the correct ruling?",
+    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Only boundary runs count",
       "Dead ball",
-      "Out Hit wicket"
+      "No ball plus boundary runs are scored",
+      "Dismiss the striker"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "A deliberate obstructive act can lead to dismissal under Law 37.",
-    "difficulty": 4,
-    "scenario_type": "obstruction"
+    "correct_answer": "No ball plus boundary runs are scored",
+    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-038",
     "level": "state-level",
     "law_refs": [
-      "Law 21",
+      "Law 22",
       "Law 38"
     ],
-    "question": "At state level, the ball is called No ball and the striker is later run out attempting a run. What is the correct ruling?",
+    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
     "options": [
-      "Not out because of No ball",
-      "Out Run out is still possible",
+      "Only Wide stands",
       "Dead ball",
-      "Out Bowled"
+      "Wide stands and Run out may also stand",
+      "Only Run out stands"
     ],
-    "correct_answer": "Out Run out is still possible",
-    "explanation": "Run out remains a possible dismissal from a No ball.",
+    "correct_answer": "Wide stands and Run out may also stand",
+    "explanation": "Run out can still occur from a Wide.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "state-039",
     "level": "state-level",
     "law_refs": [
-      "Law 36"
+      "Law 38"
     ],
-    "question": "At state level, a batter is struck on the pad after the ball pitched outside leg stump. What is the correct ruling?",
+    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
     "options": [
-      "Out LBW",
-      "Not out LBW",
-      "Wide",
-      "Out Bowled"
+      "Not out",
+      "Automatic warning",
+      "Out Run out if appealed",
+      "Out Stumped"
     ],
-    "correct_answer": "Not out LBW",
-    "explanation": "A ball pitching outside leg stump cannot produce LBW.",
-    "difficulty": 4,
-    "scenario_type": "lbw"
+    "correct_answer": "Out Run out if appealed",
+    "explanation": "This remains a run-out under the Laws.",
+    "difficulty": 5,
+    "scenario_type": "run-out"
   },
   {
     "id": "state-040",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 33"
     ],
-    "question": "At state level, the striker fairly hits the ball and then intentionally changes course to block a throw. What is the correct ruling?",
+    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Out Caught",
       "Dead ball",
-      "Out Run out"
+      "Not out Caught",
+      "Out Bowled"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful obstruction is the key test.",
+    "correct_answer": "Not out Caught",
+    "explanation": "Caught is not a valid dismissal from a No ball.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-041",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 19"
     ],
-    "question": "At state level, a batter retires without accepted reason and without consent. What is the correct ruling?",
+    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
     "options": [
-      "Retired not out",
-      "Retired out",
-      "Absent hurt",
-      "Timed out"
+      "Out Caught",
+      "Dead ball",
+      "Boundary scored; no catch can result from that contact",
+      "Play on with no runs"
     ],
-    "correct_answer": "Retired out",
-    "explanation": "Voluntary retirement without lawful basis is Retired out.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Boundary scored; no catch can result from that contact",
+    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "difficulty": 5,
+    "scenario_type": "boundary"
   },
   {
     "id": "state-042",
     "level": "state-level",
     "law_refs": [
-      "Law 41",
-      "Law 42"
+      "Law 20"
     ],
-    "question": "At state level, a side repeatedly wastes time and ignores the umpires. What is the correct ruling?",
+    "question": "In a franchise or league match, the ball becomes lodged in the wicket-keeper's clothing after the batters crossed once. What is the correct ruling?",
     "options": [
-      "Ignore it",
-      "Apply unfair play or conduct sanctions",
-      "End the match immediately",
-      "Award six runs"
+      "Out Caught",
+      "No ball",
+      "Dead ball; count only what the Laws allow as completed",
+      "Automatic four"
     ],
-    "correct_answer": "Apply unfair play or conduct sanctions",
-    "explanation": "Serious delay is managed through the Laws on unfair play and conduct.",
+    "correct_answer": "Dead ball; count only what the Laws allow as completed",
+    "explanation": "Lodged-ball situations become dead immediately.",
     "difficulty": 5,
-    "scenario_type": "match-management"
+    "scenario_type": "dead-ball"
   },
   {
     "id": "state-043",
     "level": "state-level",
     "law_refs": [
-      "Law 27"
+      "Law 37"
     ],
-    "question": "At state level, the wicket-keeper collects the ball in front of the stumps before it reaches the striker. What is the correct ruling?",
+    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
     "options": [
-      "Legal play",
-      "Illegal fielding action",
-      "Dead ball only",
-      "Boundary four"
+      "Not out",
+      "Dead ball",
+      "Out Obstructing the field",
+      "Out Hit wicket"
     ],
-    "correct_answer": "Illegal fielding action",
-    "explanation": "The keeper has positional restrictions under the Laws.",
-    "difficulty": 4,
-    "scenario_type": "wicket-keeper"
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "difficulty": 5,
+    "scenario_type": "obstruction"
   },
   {
     "id": "state-044",
     "level": "state-level",
     "law_refs": [
-      "Law 34"
+      "Law 19",
+      "Law 42"
     ],
-    "question": "At state level, the striker uses a second hit only to protect the wicket. What is the correct ruling?",
+    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
     "options": [
-      "Out Hit the ball twice",
-      "Not out",
-      "Out Caught",
-      "Out Obstructing the field"
+      "Cancel the boundary",
+      "Restart the over",
+      "Apply Law 42 in addition to the scoring event",
+      "Ignore the conduct"
     ],
-    "correct_answer": "Not out",
-    "explanation": "A purely protective second strike is allowed.",
+    "correct_answer": "Apply Law 42 in addition to the scoring event",
+    "explanation": "Conduct sanctions are separate from the scoring result.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "conduct"
   },
   {
     "id": "state-045",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 40",
+      "Law 31"
     ],
-    "question": "At state level, a runner is not allowed but a batter asks another player to run on their behalf. What is the correct ruling?",
+    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
     "options": [
-      "Allowed if both captains agree",
-      "Not permitted",
-      "Five penalty runs",
-      "Automatic Retired not out"
+      "Not out",
+      "Automatic warning",
+      "Out Timed out if appealed",
+      "Dead ball"
     ],
-    "correct_answer": "Not permitted",
-    "explanation": "The modern Laws do not allow runners.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Out Timed out if appealed",
+    "explanation": "The same Timed out Law applies at elite level.",
+    "difficulty": 5,
+    "scenario_type": "timed-out"
   },
   {
     "id": "state-046",
     "level": "state-level",
     "law_refs": [
-      "Law 40"
+      "Law 39"
     ],
-    "question": "At state level, the incoming batter is ready in time but the fielding side delays the restart. What is the correct ruling?",
+    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
     "options": [
-      "Out Timed out",
-      "Not out Timed out",
-      "Award wicket to fielders",
-      "Dead ball"
+      "Out Run out only",
+      "No ball",
+      "Out Stumped if the other conditions are met",
+      "Not out"
     ],
-    "correct_answer": "Not out Timed out",
-    "explanation": "Timed out concerns the incoming batter's readiness, not fielding delay.",
+    "correct_answer": "Out Stumped if the other conditions are met",
+    "explanation": "The distinction between Stumped and Run out matters here.",
     "difficulty": 5,
-    "scenario_type": "timed-out"
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-047",
     "level": "state-level",
     "law_refs": [
-      "Law 20",
-      "Law 18"
+      "Law 18",
+      "Law 38"
     ],
-    "question": "At state level, the ball becomes lodged in a fielder's clothing after the striker has crossed once. What is the correct ruling?",
+    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "Dead ball; score according to completed runs and applicable law",
-      "No ball",
-      "Automatic four"
+      "Both runs count if they crossed",
+      "Award boundary four",
+      "Only the completed run counts",
+      "No runs count"
     ],
-    "correct_answer": "Dead ball; score according to completed runs and applicable law",
-    "explanation": "A lodged ball becomes dead; scoring depends on what had lawfully been completed.",
-    "difficulty": 4,
-    "scenario_type": "dead-ball"
+    "correct_answer": "Only the completed run counts",
+    "explanation": "Crossing does not equal completing a run.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-048",
     "level": "state-level",
     "law_refs": [
-      "Law 31",
-      "Law 38"
+      "Law 28"
     ],
-    "question": "At state level, a batter is short of the crease when the wicket is put down but the fielding side never appeals. What is the correct ruling?",
+    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
     "options": [
-      "Out Run out",
-      "Not out",
-      "Dead ball",
-      "Out Stumped"
+      "Play on",
+      "No ball",
+      "Five penalty runs to the batting side",
+      "Dead ball only"
     ],
-    "correct_answer": "Not out",
-    "explanation": "Dismissals require an appeal except where specifically exempted.",
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
     "difficulty": 5,
-    "scenario_type": "appeal"
+    "scenario_type": "fielding"
   },
   {
     "id": "state-049",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 19"
     ],
-    "question": "At state level, the striker deliberately handles or bats the ball away to stop a run-out chance. What is the correct ruling?",
+    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Only boundary runs count",
       "Dead ball",
-      "Out Hit wicket"
+      "No ball plus boundary runs are scored",
+      "Dismiss the striker"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "A deliberate obstructive act can lead to dismissal under Law 37.",
-    "difficulty": 4,
-    "scenario_type": "obstruction"
+    "correct_answer": "No ball plus boundary runs are scored",
+    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-050",
     "level": "state-level",
     "law_refs": [
-      "Law 21",
+      "Law 22",
       "Law 38"
     ],
-    "question": "At state level, the ball is called No ball and the striker is later run out attempting a run. What is the correct ruling?",
+    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
     "options": [
-      "Not out because of No ball",
-      "Out Run out is still possible",
+      "Only Wide stands",
       "Dead ball",
-      "Out Bowled"
+      "Wide stands and Run out may also stand",
+      "Only Run out stands"
     ],
-    "correct_answer": "Out Run out is still possible",
-    "explanation": "Run out remains a possible dismissal from a No ball.",
+    "correct_answer": "Wide stands and Run out may also stand",
+    "explanation": "Run out can still occur from a Wide.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "state-051",
     "level": "state-level",
     "law_refs": [
-      "Law 36"
+      "Law 38"
     ],
-    "question": "At state level, a batter is struck on the pad after the ball pitched outside leg stump. What is the correct ruling?",
+    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
     "options": [
-      "Out LBW",
-      "Not out LBW",
-      "Wide",
-      "Out Bowled"
+      "Not out",
+      "Automatic warning",
+      "Out Run out if appealed",
+      "Out Stumped"
     ],
-    "correct_answer": "Not out LBW",
-    "explanation": "A ball pitching outside leg stump cannot produce LBW.",
-    "difficulty": 4,
-    "scenario_type": "lbw"
+    "correct_answer": "Out Run out if appealed",
+    "explanation": "This remains a run-out under the Laws.",
+    "difficulty": 5,
+    "scenario_type": "run-out"
   },
   {
     "id": "state-052",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 33"
     ],
-    "question": "At state level, the striker fairly hits the ball and then intentionally changes course to block a throw. What is the correct ruling?",
+    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Out Caught",
       "Dead ball",
-      "Out Run out"
+      "Not out Caught",
+      "Out Bowled"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful obstruction is the key test.",
+    "correct_answer": "Not out Caught",
+    "explanation": "Caught is not a valid dismissal from a No ball.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-053",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 19"
     ],
-    "question": "At state level, a batter retires without accepted reason and without consent. What is the correct ruling?",
+    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
     "options": [
-      "Retired not out",
-      "Retired out",
-      "Absent hurt",
-      "Timed out"
+      "Out Caught",
+      "Dead ball",
+      "Boundary scored; no catch can result from that contact",
+      "Play on with no runs"
     ],
-    "correct_answer": "Retired out",
-    "explanation": "Voluntary retirement without lawful basis is Retired out.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Boundary scored; no catch can result from that contact",
+    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "difficulty": 5,
+    "scenario_type": "boundary"
   },
   {
     "id": "state-054",
     "level": "state-level",
     "law_refs": [
-      "Law 41",
-      "Law 42"
+      "Law 20"
     ],
-    "question": "At state level, a side repeatedly wastes time and ignores the umpires. What is the correct ruling?",
+    "question": "In a franchise or league match, the ball becomes lodged in the wicket-keeper's clothing after the batters crossed once. What is the correct ruling?",
     "options": [
-      "Ignore it",
-      "Apply unfair play or conduct sanctions",
-      "End the match immediately",
-      "Award six runs"
+      "Out Caught",
+      "No ball",
+      "Dead ball; count only what the Laws allow as completed",
+      "Automatic four"
     ],
-    "correct_answer": "Apply unfair play or conduct sanctions",
-    "explanation": "Serious delay is managed through the Laws on unfair play and conduct.",
+    "correct_answer": "Dead ball; count only what the Laws allow as completed",
+    "explanation": "Lodged-ball situations become dead immediately.",
     "difficulty": 5,
-    "scenario_type": "match-management"
+    "scenario_type": "dead-ball"
   },
   {
     "id": "state-055",
     "level": "state-level",
     "law_refs": [
-      "Law 27"
+      "Law 37"
     ],
-    "question": "At state level, the wicket-keeper collects the ball in front of the stumps before it reaches the striker. What is the correct ruling?",
+    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
     "options": [
-      "Legal play",
-      "Illegal fielding action",
-      "Dead ball only",
-      "Boundary four"
+      "Not out",
+      "Dead ball",
+      "Out Obstructing the field",
+      "Out Hit wicket"
     ],
-    "correct_answer": "Illegal fielding action",
-    "explanation": "The keeper has positional restrictions under the Laws.",
-    "difficulty": 4,
-    "scenario_type": "wicket-keeper"
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "difficulty": 5,
+    "scenario_type": "obstruction"
   },
   {
     "id": "state-056",
     "level": "state-level",
     "law_refs": [
-      "Law 34"
+      "Law 19",
+      "Law 42"
     ],
-    "question": "At state level, the striker uses a second hit only to protect the wicket. What is the correct ruling?",
+    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
     "options": [
-      "Out Hit the ball twice",
-      "Not out",
-      "Out Caught",
-      "Out Obstructing the field"
+      "Cancel the boundary",
+      "Restart the over",
+      "Apply Law 42 in addition to the scoring event",
+      "Ignore the conduct"
     ],
-    "correct_answer": "Not out",
-    "explanation": "A purely protective second strike is allowed.",
+    "correct_answer": "Apply Law 42 in addition to the scoring event",
+    "explanation": "Conduct sanctions are separate from the scoring result.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "conduct"
   },
   {
     "id": "state-057",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 40",
+      "Law 31"
     ],
-    "question": "At state level, a runner is not allowed but a batter asks another player to run on their behalf. What is the correct ruling?",
+    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
     "options": [
-      "Allowed if both captains agree",
-      "Not permitted",
-      "Five penalty runs",
-      "Automatic Retired not out"
+      "Not out",
+      "Automatic warning",
+      "Out Timed out if appealed",
+      "Dead ball"
     ],
-    "correct_answer": "Not permitted",
-    "explanation": "The modern Laws do not allow runners.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Out Timed out if appealed",
+    "explanation": "The same Timed out Law applies at elite level.",
+    "difficulty": 5,
+    "scenario_type": "timed-out"
   },
   {
     "id": "state-058",
     "level": "state-level",
     "law_refs": [
-      "Law 40"
+      "Law 39"
     ],
-    "question": "At state level, the incoming batter is ready in time but the fielding side delays the restart. What is the correct ruling?",
+    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
     "options": [
-      "Out Timed out",
-      "Not out Timed out",
-      "Award wicket to fielders",
-      "Dead ball"
+      "Out Run out only",
+      "No ball",
+      "Out Stumped if the other conditions are met",
+      "Not out"
     ],
-    "correct_answer": "Not out Timed out",
-    "explanation": "Timed out concerns the incoming batter's readiness, not fielding delay.",
+    "correct_answer": "Out Stumped if the other conditions are met",
+    "explanation": "The distinction between Stumped and Run out matters here.",
     "difficulty": 5,
-    "scenario_type": "timed-out"
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-059",
     "level": "state-level",
     "law_refs": [
-      "Law 20",
-      "Law 18"
+      "Law 18",
+      "Law 38"
     ],
-    "question": "At state level, the ball becomes lodged in a fielder's clothing after the striker has crossed once. What is the correct ruling?",
+    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "Dead ball; score according to completed runs and applicable law",
-      "No ball",
-      "Automatic four"
+      "Both runs count if they crossed",
+      "Award boundary four",
+      "Only the completed run counts",
+      "No runs count"
     ],
-    "correct_answer": "Dead ball; score according to completed runs and applicable law",
-    "explanation": "A lodged ball becomes dead; scoring depends on what had lawfully been completed.",
-    "difficulty": 4,
-    "scenario_type": "dead-ball"
+    "correct_answer": "Only the completed run counts",
+    "explanation": "Crossing does not equal completing a run.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-060",
     "level": "state-level",
     "law_refs": [
-      "Law 31",
-      "Law 38"
+      "Law 28"
     ],
-    "question": "At state level, a batter is short of the crease when the wicket is put down but the fielding side never appeals. What is the correct ruling?",
+    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
     "options": [
-      "Out Run out",
-      "Not out",
-      "Dead ball",
-      "Out Stumped"
+      "Play on",
+      "No ball",
+      "Five penalty runs to the batting side",
+      "Dead ball only"
     ],
-    "correct_answer": "Not out",
-    "explanation": "Dismissals require an appeal except where specifically exempted.",
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
     "difficulty": 5,
-    "scenario_type": "appeal"
+    "scenario_type": "fielding"
   },
   {
     "id": "state-061",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 19"
     ],
-    "question": "At state level, the striker deliberately handles or bats the ball away to stop a run-out chance. What is the correct ruling?",
+    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Only boundary runs count",
       "Dead ball",
-      "Out Hit wicket"
+      "No ball plus boundary runs are scored",
+      "Dismiss the striker"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "A deliberate obstructive act can lead to dismissal under Law 37.",
-    "difficulty": 4,
-    "scenario_type": "obstruction"
+    "correct_answer": "No ball plus boundary runs are scored",
+    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-062",
     "level": "state-level",
     "law_refs": [
-      "Law 21",
+      "Law 22",
       "Law 38"
     ],
-    "question": "At state level, the ball is called No ball and the striker is later run out attempting a run. What is the correct ruling?",
+    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
     "options": [
-      "Not out because of No ball",
-      "Out Run out is still possible",
+      "Only Wide stands",
       "Dead ball",
-      "Out Bowled"
+      "Wide stands and Run out may also stand",
+      "Only Run out stands"
     ],
-    "correct_answer": "Out Run out is still possible",
-    "explanation": "Run out remains a possible dismissal from a No ball.",
+    "correct_answer": "Wide stands and Run out may also stand",
+    "explanation": "Run out can still occur from a Wide.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "state-063",
     "level": "state-level",
     "law_refs": [
-      "Law 36"
+      "Law 38"
     ],
-    "question": "At state level, a batter is struck on the pad after the ball pitched outside leg stump. What is the correct ruling?",
+    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
     "options": [
-      "Out LBW",
-      "Not out LBW",
-      "Wide",
-      "Out Bowled"
+      "Not out",
+      "Automatic warning",
+      "Out Run out if appealed",
+      "Out Stumped"
     ],
-    "correct_answer": "Not out LBW",
-    "explanation": "A ball pitching outside leg stump cannot produce LBW.",
-    "difficulty": 4,
-    "scenario_type": "lbw"
+    "correct_answer": "Out Run out if appealed",
+    "explanation": "This remains a run-out under the Laws.",
+    "difficulty": 5,
+    "scenario_type": "run-out"
   },
   {
     "id": "state-064",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 33"
     ],
-    "question": "At state level, the striker fairly hits the ball and then intentionally changes course to block a throw. What is the correct ruling?",
+    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Out Caught",
       "Dead ball",
-      "Out Run out"
+      "Not out Caught",
+      "Out Bowled"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful obstruction is the key test.",
+    "correct_answer": "Not out Caught",
+    "explanation": "Caught is not a valid dismissal from a No ball.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-065",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 19"
     ],
-    "question": "At state level, a batter retires without accepted reason and without consent. What is the correct ruling?",
+    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
     "options": [
-      "Retired not out",
-      "Retired out",
-      "Absent hurt",
-      "Timed out"
+      "Out Caught",
+      "Dead ball",
+      "Boundary scored; no catch can result from that contact",
+      "Play on with no runs"
     ],
-    "correct_answer": "Retired out",
-    "explanation": "Voluntary retirement without lawful basis is Retired out.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Boundary scored; no catch can result from that contact",
+    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "difficulty": 5,
+    "scenario_type": "boundary"
   },
   {
     "id": "state-066",
     "level": "state-level",
     "law_refs": [
-      "Law 41",
-      "Law 42"
+      "Law 20"
     ],
-    "question": "At state level, a side repeatedly wastes time and ignores the umpires. What is the correct ruling?",
+    "question": "In a franchise or league match, the ball becomes lodged in the wicket-keeper's clothing after the batters crossed once. What is the correct ruling?",
     "options": [
-      "Ignore it",
-      "Apply unfair play or conduct sanctions",
-      "End the match immediately",
-      "Award six runs"
+      "Out Caught",
+      "No ball",
+      "Dead ball; count only what the Laws allow as completed",
+      "Automatic four"
     ],
-    "correct_answer": "Apply unfair play or conduct sanctions",
-    "explanation": "Serious delay is managed through the Laws on unfair play and conduct.",
+    "correct_answer": "Dead ball; count only what the Laws allow as completed",
+    "explanation": "Lodged-ball situations become dead immediately.",
     "difficulty": 5,
-    "scenario_type": "match-management"
+    "scenario_type": "dead-ball"
   },
   {
     "id": "state-067",
     "level": "state-level",
     "law_refs": [
-      "Law 27"
+      "Law 37"
     ],
-    "question": "At state level, the wicket-keeper collects the ball in front of the stumps before it reaches the striker. What is the correct ruling?",
+    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
     "options": [
-      "Legal play",
-      "Illegal fielding action",
-      "Dead ball only",
-      "Boundary four"
+      "Not out",
+      "Dead ball",
+      "Out Obstructing the field",
+      "Out Hit wicket"
     ],
-    "correct_answer": "Illegal fielding action",
-    "explanation": "The keeper has positional restrictions under the Laws.",
-    "difficulty": 4,
-    "scenario_type": "wicket-keeper"
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "difficulty": 5,
+    "scenario_type": "obstruction"
   },
   {
     "id": "state-068",
     "level": "state-level",
     "law_refs": [
-      "Law 34"
+      "Law 19",
+      "Law 42"
     ],
-    "question": "At state level, the striker uses a second hit only to protect the wicket. What is the correct ruling?",
+    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
     "options": [
-      "Out Hit the ball twice",
-      "Not out",
-      "Out Caught",
-      "Out Obstructing the field"
+      "Cancel the boundary",
+      "Restart the over",
+      "Apply Law 42 in addition to the scoring event",
+      "Ignore the conduct"
     ],
-    "correct_answer": "Not out",
-    "explanation": "A purely protective second strike is allowed.",
+    "correct_answer": "Apply Law 42 in addition to the scoring event",
+    "explanation": "Conduct sanctions are separate from the scoring result.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "conduct"
   },
   {
     "id": "state-069",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 40",
+      "Law 31"
     ],
-    "question": "At state level, a runner is not allowed but a batter asks another player to run on their behalf. What is the correct ruling?",
+    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
     "options": [
-      "Allowed if both captains agree",
-      "Not permitted",
-      "Five penalty runs",
-      "Automatic Retired not out"
+      "Not out",
+      "Automatic warning",
+      "Out Timed out if appealed",
+      "Dead ball"
     ],
-    "correct_answer": "Not permitted",
-    "explanation": "The modern Laws do not allow runners.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Out Timed out if appealed",
+    "explanation": "The same Timed out Law applies at elite level.",
+    "difficulty": 5,
+    "scenario_type": "timed-out"
   },
   {
     "id": "state-070",
     "level": "state-level",
     "law_refs": [
-      "Law 40"
+      "Law 39"
     ],
-    "question": "At state level, the incoming batter is ready in time but the fielding side delays the restart. What is the correct ruling?",
+    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
     "options": [
-      "Out Timed out",
-      "Not out Timed out",
-      "Award wicket to fielders",
-      "Dead ball"
+      "Out Run out only",
+      "No ball",
+      "Out Stumped if the other conditions are met",
+      "Not out"
     ],
-    "correct_answer": "Not out Timed out",
-    "explanation": "Timed out concerns the incoming batter's readiness, not fielding delay.",
+    "correct_answer": "Out Stumped if the other conditions are met",
+    "explanation": "The distinction between Stumped and Run out matters here.",
     "difficulty": 5,
-    "scenario_type": "timed-out"
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-071",
     "level": "state-level",
     "law_refs": [
-      "Law 20",
-      "Law 18"
+      "Law 18",
+      "Law 38"
     ],
-    "question": "At state level, the ball becomes lodged in a fielder's clothing after the striker has crossed once. What is the correct ruling?",
+    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "Dead ball; score according to completed runs and applicable law",
-      "No ball",
-      "Automatic four"
+      "Both runs count if they crossed",
+      "Award boundary four",
+      "Only the completed run counts",
+      "No runs count"
     ],
-    "correct_answer": "Dead ball; score according to completed runs and applicable law",
-    "explanation": "A lodged ball becomes dead; scoring depends on what had lawfully been completed.",
-    "difficulty": 4,
-    "scenario_type": "dead-ball"
+    "correct_answer": "Only the completed run counts",
+    "explanation": "Crossing does not equal completing a run.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-072",
     "level": "state-level",
     "law_refs": [
-      "Law 31",
-      "Law 38"
+      "Law 28"
     ],
-    "question": "At state level, a batter is short of the crease when the wicket is put down but the fielding side never appeals. What is the correct ruling?",
+    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
     "options": [
-      "Out Run out",
-      "Not out",
-      "Dead ball",
-      "Out Stumped"
+      "Play on",
+      "No ball",
+      "Five penalty runs to the batting side",
+      "Dead ball only"
     ],
-    "correct_answer": "Not out",
-    "explanation": "Dismissals require an appeal except where specifically exempted.",
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
     "difficulty": 5,
-    "scenario_type": "appeal"
+    "scenario_type": "fielding"
   },
   {
     "id": "state-073",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 19"
     ],
-    "question": "At state level, the striker deliberately handles or bats the ball away to stop a run-out chance. What is the correct ruling?",
+    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Only boundary runs count",
       "Dead ball",
-      "Out Hit wicket"
+      "No ball plus boundary runs are scored",
+      "Dismiss the striker"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "A deliberate obstructive act can lead to dismissal under Law 37.",
-    "difficulty": 4,
-    "scenario_type": "obstruction"
+    "correct_answer": "No ball plus boundary runs are scored",
+    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-074",
     "level": "state-level",
     "law_refs": [
-      "Law 21",
+      "Law 22",
       "Law 38"
     ],
-    "question": "At state level, the ball is called No ball and the striker is later run out attempting a run. What is the correct ruling?",
+    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
     "options": [
-      "Not out because of No ball",
-      "Out Run out is still possible",
+      "Only Wide stands",
       "Dead ball",
-      "Out Bowled"
+      "Wide stands and Run out may also stand",
+      "Only Run out stands"
     ],
-    "correct_answer": "Out Run out is still possible",
-    "explanation": "Run out remains a possible dismissal from a No ball.",
+    "correct_answer": "Wide stands and Run out may also stand",
+    "explanation": "Run out can still occur from a Wide.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "state-075",
     "level": "state-level",
     "law_refs": [
-      "Law 36"
+      "Law 38"
     ],
-    "question": "At state level, a batter is struck on the pad after the ball pitched outside leg stump. What is the correct ruling?",
+    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
     "options": [
-      "Out LBW",
-      "Not out LBW",
-      "Wide",
-      "Out Bowled"
+      "Not out",
+      "Automatic warning",
+      "Out Run out if appealed",
+      "Out Stumped"
     ],
-    "correct_answer": "Not out LBW",
-    "explanation": "A ball pitching outside leg stump cannot produce LBW.",
-    "difficulty": 4,
-    "scenario_type": "lbw"
+    "correct_answer": "Out Run out if appealed",
+    "explanation": "This remains a run-out under the Laws.",
+    "difficulty": 5,
+    "scenario_type": "run-out"
   },
   {
     "id": "state-076",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 33"
     ],
-    "question": "At state level, the striker fairly hits the ball and then intentionally changes course to block a throw. What is the correct ruling?",
+    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Out Caught",
       "Dead ball",
-      "Out Run out"
+      "Not out Caught",
+      "Out Bowled"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful obstruction is the key test.",
+    "correct_answer": "Not out Caught",
+    "explanation": "Caught is not a valid dismissal from a No ball.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-077",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 19"
     ],
-    "question": "At state level, a batter retires without accepted reason and without consent. What is the correct ruling?",
+    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
     "options": [
-      "Retired not out",
-      "Retired out",
-      "Absent hurt",
-      "Timed out"
+      "Out Caught",
+      "Dead ball",
+      "Boundary scored; no catch can result from that contact",
+      "Play on with no runs"
     ],
-    "correct_answer": "Retired out",
-    "explanation": "Voluntary retirement without lawful basis is Retired out.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Boundary scored; no catch can result from that contact",
+    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "difficulty": 5,
+    "scenario_type": "boundary"
   },
   {
     "id": "state-078",
     "level": "state-level",
     "law_refs": [
-      "Law 41",
-      "Law 42"
+      "Law 20"
     ],
-    "question": "At state level, a side repeatedly wastes time and ignores the umpires. What is the correct ruling?",
+    "question": "In a franchise or league match, the ball becomes lodged in the wicket-keeper's clothing after the batters crossed once. What is the correct ruling?",
     "options": [
-      "Ignore it",
-      "Apply unfair play or conduct sanctions",
-      "End the match immediately",
-      "Award six runs"
+      "Out Caught",
+      "No ball",
+      "Dead ball; count only what the Laws allow as completed",
+      "Automatic four"
     ],
-    "correct_answer": "Apply unfair play or conduct sanctions",
-    "explanation": "Serious delay is managed through the Laws on unfair play and conduct.",
+    "correct_answer": "Dead ball; count only what the Laws allow as completed",
+    "explanation": "Lodged-ball situations become dead immediately.",
     "difficulty": 5,
-    "scenario_type": "match-management"
+    "scenario_type": "dead-ball"
   },
   {
     "id": "state-079",
     "level": "state-level",
     "law_refs": [
-      "Law 27"
+      "Law 37"
     ],
-    "question": "At state level, the wicket-keeper collects the ball in front of the stumps before it reaches the striker. What is the correct ruling?",
+    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
     "options": [
-      "Legal play",
-      "Illegal fielding action",
-      "Dead ball only",
-      "Boundary four"
+      "Not out",
+      "Dead ball",
+      "Out Obstructing the field",
+      "Out Hit wicket"
     ],
-    "correct_answer": "Illegal fielding action",
-    "explanation": "The keeper has positional restrictions under the Laws.",
-    "difficulty": 4,
-    "scenario_type": "wicket-keeper"
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "difficulty": 5,
+    "scenario_type": "obstruction"
   },
   {
     "id": "state-080",
     "level": "state-level",
     "law_refs": [
-      "Law 34"
+      "Law 19",
+      "Law 42"
     ],
-    "question": "At state level, the striker uses a second hit only to protect the wicket. What is the correct ruling?",
+    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
     "options": [
-      "Out Hit the ball twice",
-      "Not out",
-      "Out Caught",
-      "Out Obstructing the field"
+      "Cancel the boundary",
+      "Restart the over",
+      "Apply Law 42 in addition to the scoring event",
+      "Ignore the conduct"
     ],
-    "correct_answer": "Not out",
-    "explanation": "A purely protective second strike is allowed.",
+    "correct_answer": "Apply Law 42 in addition to the scoring event",
+    "explanation": "Conduct sanctions are separate from the scoring result.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "conduct"
   },
   {
     "id": "state-081",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 40",
+      "Law 31"
     ],
-    "question": "At state level, a runner is not allowed but a batter asks another player to run on their behalf. What is the correct ruling?",
+    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
     "options": [
-      "Allowed if both captains agree",
-      "Not permitted",
-      "Five penalty runs",
-      "Automatic Retired not out"
+      "Not out",
+      "Automatic warning",
+      "Out Timed out if appealed",
+      "Dead ball"
     ],
-    "correct_answer": "Not permitted",
-    "explanation": "The modern Laws do not allow runners.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Out Timed out if appealed",
+    "explanation": "The same Timed out Law applies at elite level.",
+    "difficulty": 5,
+    "scenario_type": "timed-out"
   },
   {
     "id": "state-082",
     "level": "state-level",
     "law_refs": [
-      "Law 40"
+      "Law 39"
     ],
-    "question": "At state level, the incoming batter is ready in time but the fielding side delays the restart. What is the correct ruling?",
+    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
     "options": [
-      "Out Timed out",
-      "Not out Timed out",
-      "Award wicket to fielders",
-      "Dead ball"
+      "Out Run out only",
+      "No ball",
+      "Out Stumped if the other conditions are met",
+      "Not out"
     ],
-    "correct_answer": "Not out Timed out",
-    "explanation": "Timed out concerns the incoming batter's readiness, not fielding delay.",
+    "correct_answer": "Out Stumped if the other conditions are met",
+    "explanation": "The distinction between Stumped and Run out matters here.",
     "difficulty": 5,
-    "scenario_type": "timed-out"
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-083",
     "level": "state-level",
     "law_refs": [
-      "Law 20",
-      "Law 18"
+      "Law 18",
+      "Law 38"
     ],
-    "question": "At state level, the ball becomes lodged in a fielder's clothing after the striker has crossed once. What is the correct ruling?",
+    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "Dead ball; score according to completed runs and applicable law",
-      "No ball",
-      "Automatic four"
+      "Both runs count if they crossed",
+      "Award boundary four",
+      "Only the completed run counts",
+      "No runs count"
     ],
-    "correct_answer": "Dead ball; score according to completed runs and applicable law",
-    "explanation": "A lodged ball becomes dead; scoring depends on what had lawfully been completed.",
-    "difficulty": 4,
-    "scenario_type": "dead-ball"
+    "correct_answer": "Only the completed run counts",
+    "explanation": "Crossing does not equal completing a run.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-084",
     "level": "state-level",
     "law_refs": [
-      "Law 31",
-      "Law 38"
+      "Law 28"
     ],
-    "question": "At state level, a batter is short of the crease when the wicket is put down but the fielding side never appeals. What is the correct ruling?",
+    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
     "options": [
-      "Out Run out",
-      "Not out",
-      "Dead ball",
-      "Out Stumped"
+      "Play on",
+      "No ball",
+      "Five penalty runs to the batting side",
+      "Dead ball only"
     ],
-    "correct_answer": "Not out",
-    "explanation": "Dismissals require an appeal except where specifically exempted.",
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
     "difficulty": 5,
-    "scenario_type": "appeal"
+    "scenario_type": "fielding"
   },
   {
     "id": "state-085",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 19"
     ],
-    "question": "At state level, the striker deliberately handles or bats the ball away to stop a run-out chance. What is the correct ruling?",
+    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Only boundary runs count",
       "Dead ball",
-      "Out Hit wicket"
+      "No ball plus boundary runs are scored",
+      "Dismiss the striker"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "A deliberate obstructive act can lead to dismissal under Law 37.",
-    "difficulty": 4,
-    "scenario_type": "obstruction"
+    "correct_answer": "No ball plus boundary runs are scored",
+    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-086",
     "level": "state-level",
     "law_refs": [
-      "Law 21",
+      "Law 22",
       "Law 38"
     ],
-    "question": "At state level, the ball is called No ball and the striker is later run out attempting a run. What is the correct ruling?",
+    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
     "options": [
-      "Not out because of No ball",
-      "Out Run out is still possible",
+      "Only Wide stands",
       "Dead ball",
-      "Out Bowled"
+      "Wide stands and Run out may also stand",
+      "Only Run out stands"
     ],
-    "correct_answer": "Out Run out is still possible",
-    "explanation": "Run out remains a possible dismissal from a No ball.",
+    "correct_answer": "Wide stands and Run out may also stand",
+    "explanation": "Run out can still occur from a Wide.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "state-087",
     "level": "state-level",
     "law_refs": [
-      "Law 36"
+      "Law 38"
     ],
-    "question": "At state level, a batter is struck on the pad after the ball pitched outside leg stump. What is the correct ruling?",
+    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
     "options": [
-      "Out LBW",
-      "Not out LBW",
-      "Wide",
-      "Out Bowled"
+      "Not out",
+      "Automatic warning",
+      "Out Run out if appealed",
+      "Out Stumped"
     ],
-    "correct_answer": "Not out LBW",
-    "explanation": "A ball pitching outside leg stump cannot produce LBW.",
-    "difficulty": 4,
-    "scenario_type": "lbw"
+    "correct_answer": "Out Run out if appealed",
+    "explanation": "This remains a run-out under the Laws.",
+    "difficulty": 5,
+    "scenario_type": "run-out"
   },
   {
     "id": "state-088",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 33"
     ],
-    "question": "At state level, the striker fairly hits the ball and then intentionally changes course to block a throw. What is the correct ruling?",
+    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Out Caught",
       "Dead ball",
-      "Out Run out"
+      "Not out Caught",
+      "Out Bowled"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful obstruction is the key test.",
+    "correct_answer": "Not out Caught",
+    "explanation": "Caught is not a valid dismissal from a No ball.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-089",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 19"
     ],
-    "question": "At state level, a batter retires without accepted reason and without consent. What is the correct ruling?",
+    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
     "options": [
-      "Retired not out",
-      "Retired out",
-      "Absent hurt",
-      "Timed out"
+      "Out Caught",
+      "Dead ball",
+      "Boundary scored; no catch can result from that contact",
+      "Play on with no runs"
     ],
-    "correct_answer": "Retired out",
-    "explanation": "Voluntary retirement without lawful basis is Retired out.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Boundary scored; no catch can result from that contact",
+    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "difficulty": 5,
+    "scenario_type": "boundary"
   },
   {
     "id": "state-090",
     "level": "state-level",
     "law_refs": [
-      "Law 41",
-      "Law 42"
+      "Law 20"
     ],
-    "question": "At state level, a side repeatedly wastes time and ignores the umpires. What is the correct ruling?",
+    "question": "In a franchise or league match, the ball becomes lodged in the wicket-keeper's clothing after the batters crossed once. What is the correct ruling?",
     "options": [
-      "Ignore it",
-      "Apply unfair play or conduct sanctions",
-      "End the match immediately",
-      "Award six runs"
+      "Out Caught",
+      "No ball",
+      "Dead ball; count only what the Laws allow as completed",
+      "Automatic four"
     ],
-    "correct_answer": "Apply unfair play or conduct sanctions",
-    "explanation": "Serious delay is managed through the Laws on unfair play and conduct.",
+    "correct_answer": "Dead ball; count only what the Laws allow as completed",
+    "explanation": "Lodged-ball situations become dead immediately.",
     "difficulty": 5,
-    "scenario_type": "match-management"
+    "scenario_type": "dead-ball"
   },
   {
     "id": "state-091",
     "level": "state-level",
     "law_refs": [
-      "Law 27"
+      "Law 37"
     ],
-    "question": "At state level, the wicket-keeper collects the ball in front of the stumps before it reaches the striker. What is the correct ruling?",
+    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
     "options": [
-      "Legal play",
-      "Illegal fielding action",
-      "Dead ball only",
-      "Boundary four"
+      "Not out",
+      "Dead ball",
+      "Out Obstructing the field",
+      "Out Hit wicket"
     ],
-    "correct_answer": "Illegal fielding action",
-    "explanation": "The keeper has positional restrictions under the Laws.",
-    "difficulty": 4,
-    "scenario_type": "wicket-keeper"
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "difficulty": 5,
+    "scenario_type": "obstruction"
   },
   {
     "id": "state-092",
     "level": "state-level",
     "law_refs": [
-      "Law 34"
+      "Law 19",
+      "Law 42"
     ],
-    "question": "At state level, the striker uses a second hit only to protect the wicket. What is the correct ruling?",
+    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
     "options": [
-      "Out Hit the ball twice",
-      "Not out",
-      "Out Caught",
-      "Out Obstructing the field"
+      "Cancel the boundary",
+      "Restart the over",
+      "Apply Law 42 in addition to the scoring event",
+      "Ignore the conduct"
     ],
-    "correct_answer": "Not out",
-    "explanation": "A purely protective second strike is allowed.",
+    "correct_answer": "Apply Law 42 in addition to the scoring event",
+    "explanation": "Conduct sanctions are separate from the scoring result.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "conduct"
   },
   {
     "id": "state-093",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 40",
+      "Law 31"
     ],
-    "question": "At state level, a runner is not allowed but a batter asks another player to run on their behalf. What is the correct ruling?",
+    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
     "options": [
-      "Allowed if both captains agree",
-      "Not permitted",
-      "Five penalty runs",
-      "Automatic Retired not out"
+      "Not out",
+      "Automatic warning",
+      "Out Timed out if appealed",
+      "Dead ball"
     ],
-    "correct_answer": "Not permitted",
-    "explanation": "The modern Laws do not allow runners.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Out Timed out if appealed",
+    "explanation": "The same Timed out Law applies at elite level.",
+    "difficulty": 5,
+    "scenario_type": "timed-out"
   },
   {
     "id": "state-094",
     "level": "state-level",
     "law_refs": [
-      "Law 40"
+      "Law 39"
     ],
-    "question": "At state level, the incoming batter is ready in time but the fielding side delays the restart. What is the correct ruling?",
+    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
     "options": [
-      "Out Timed out",
-      "Not out Timed out",
-      "Award wicket to fielders",
-      "Dead ball"
+      "Out Run out only",
+      "No ball",
+      "Out Stumped if the other conditions are met",
+      "Not out"
     ],
-    "correct_answer": "Not out Timed out",
-    "explanation": "Timed out concerns the incoming batter's readiness, not fielding delay.",
+    "correct_answer": "Out Stumped if the other conditions are met",
+    "explanation": "The distinction between Stumped and Run out matters here.",
     "difficulty": 5,
-    "scenario_type": "timed-out"
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-095",
     "level": "state-level",
     "law_refs": [
-      "Law 20",
-      "Law 18"
+      "Law 18",
+      "Law 38"
     ],
-    "question": "At state level, the ball becomes lodged in a fielder's clothing after the striker has crossed once. What is the correct ruling?",
+    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "Dead ball; score according to completed runs and applicable law",
-      "No ball",
-      "Automatic four"
+      "Both runs count if they crossed",
+      "Award boundary four",
+      "Only the completed run counts",
+      "No runs count"
     ],
-    "correct_answer": "Dead ball; score according to completed runs and applicable law",
-    "explanation": "A lodged ball becomes dead; scoring depends on what had lawfully been completed.",
-    "difficulty": 4,
-    "scenario_type": "dead-ball"
+    "correct_answer": "Only the completed run counts",
+    "explanation": "Crossing does not equal completing a run.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-096",
     "level": "state-level",
     "law_refs": [
-      "Law 31",
-      "Law 38"
+      "Law 28"
     ],
-    "question": "At state level, a batter is short of the crease when the wicket is put down but the fielding side never appeals. What is the correct ruling?",
+    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
     "options": [
-      "Out Run out",
-      "Not out",
-      "Dead ball",
-      "Out Stumped"
+      "Play on",
+      "No ball",
+      "Five penalty runs to the batting side",
+      "Dead ball only"
     ],
-    "correct_answer": "Not out",
-    "explanation": "Dismissals require an appeal except where specifically exempted.",
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
     "difficulty": 5,
-    "scenario_type": "appeal"
+    "scenario_type": "fielding"
   },
   {
     "id": "state-097",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 19"
     ],
-    "question": "At state level, the striker deliberately handles or bats the ball away to stop a run-out chance. What is the correct ruling?",
+    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Only boundary runs count",
       "Dead ball",
-      "Out Hit wicket"
+      "No ball plus boundary runs are scored",
+      "Dismiss the striker"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "A deliberate obstructive act can lead to dismissal under Law 37.",
-    "difficulty": 4,
-    "scenario_type": "obstruction"
+    "correct_answer": "No ball plus boundary runs are scored",
+    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-098",
     "level": "state-level",
     "law_refs": [
-      "Law 21",
+      "Law 22",
       "Law 38"
     ],
-    "question": "At state level, the ball is called No ball and the striker is later run out attempting a run. What is the correct ruling?",
+    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
     "options": [
-      "Not out because of No ball",
-      "Out Run out is still possible",
+      "Only Wide stands",
       "Dead ball",
-      "Out Bowled"
+      "Wide stands and Run out may also stand",
+      "Only Run out stands"
     ],
-    "correct_answer": "Out Run out is still possible",
-    "explanation": "Run out remains a possible dismissal from a No ball.",
+    "correct_answer": "Wide stands and Run out may also stand",
+    "explanation": "Run out can still occur from a Wide.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "state-099",
     "level": "state-level",
     "law_refs": [
-      "Law 36"
+      "Law 38"
     ],
-    "question": "At state level, a batter is struck on the pad after the ball pitched outside leg stump. What is the correct ruling?",
+    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
     "options": [
-      "Out LBW",
-      "Not out LBW",
-      "Wide",
-      "Out Bowled"
+      "Not out",
+      "Automatic warning",
+      "Out Run out if appealed",
+      "Out Stumped"
     ],
-    "correct_answer": "Not out LBW",
-    "explanation": "A ball pitching outside leg stump cannot produce LBW.",
-    "difficulty": 4,
-    "scenario_type": "lbw"
+    "correct_answer": "Out Run out if appealed",
+    "explanation": "This remains a run-out under the Laws.",
+    "difficulty": 5,
+    "scenario_type": "run-out"
   },
   {
     "id": "state-100",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 33"
     ],
-    "question": "At state level, the striker fairly hits the ball and then intentionally changes course to block a throw. What is the correct ruling?",
+    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Out Caught",
       "Dead ball",
-      "Out Run out"
+      "Not out Caught",
+      "Out Bowled"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful obstruction is the key test.",
+    "correct_answer": "Not out Caught",
+    "explanation": "Caught is not a valid dismissal from a No ball.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-101",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 19"
     ],
-    "question": "At state level, a batter retires without accepted reason and without consent. What is the correct ruling?",
+    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
     "options": [
-      "Retired not out",
-      "Retired out",
-      "Absent hurt",
-      "Timed out"
+      "Out Caught",
+      "Dead ball",
+      "Boundary scored; no catch can result from that contact",
+      "Play on with no runs"
     ],
-    "correct_answer": "Retired out",
-    "explanation": "Voluntary retirement without lawful basis is Retired out.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Boundary scored; no catch can result from that contact",
+    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "difficulty": 5,
+    "scenario_type": "boundary"
   },
   {
     "id": "state-102",
     "level": "state-level",
     "law_refs": [
-      "Law 41",
-      "Law 42"
+      "Law 20"
     ],
-    "question": "At state level, a side repeatedly wastes time and ignores the umpires. What is the correct ruling?",
+    "question": "In a franchise or league match, the ball becomes lodged in the wicket-keeper's clothing after the batters crossed once. What is the correct ruling?",
     "options": [
-      "Ignore it",
-      "Apply unfair play or conduct sanctions",
-      "End the match immediately",
-      "Award six runs"
+      "Out Caught",
+      "No ball",
+      "Dead ball; count only what the Laws allow as completed",
+      "Automatic four"
     ],
-    "correct_answer": "Apply unfair play or conduct sanctions",
-    "explanation": "Serious delay is managed through the Laws on unfair play and conduct.",
+    "correct_answer": "Dead ball; count only what the Laws allow as completed",
+    "explanation": "Lodged-ball situations become dead immediately.",
     "difficulty": 5,
-    "scenario_type": "match-management"
+    "scenario_type": "dead-ball"
   },
   {
     "id": "state-103",
     "level": "state-level",
     "law_refs": [
-      "Law 27"
+      "Law 37"
     ],
-    "question": "At state level, the wicket-keeper collects the ball in front of the stumps before it reaches the striker. What is the correct ruling?",
+    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
     "options": [
-      "Legal play",
-      "Illegal fielding action",
-      "Dead ball only",
-      "Boundary four"
+      "Not out",
+      "Dead ball",
+      "Out Obstructing the field",
+      "Out Hit wicket"
     ],
-    "correct_answer": "Illegal fielding action",
-    "explanation": "The keeper has positional restrictions under the Laws.",
-    "difficulty": 4,
-    "scenario_type": "wicket-keeper"
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "difficulty": 5,
+    "scenario_type": "obstruction"
   },
   {
     "id": "state-104",
     "level": "state-level",
     "law_refs": [
-      "Law 34"
+      "Law 19",
+      "Law 42"
     ],
-    "question": "At state level, the striker uses a second hit only to protect the wicket. What is the correct ruling?",
+    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
     "options": [
-      "Out Hit the ball twice",
-      "Not out",
-      "Out Caught",
-      "Out Obstructing the field"
+      "Cancel the boundary",
+      "Restart the over",
+      "Apply Law 42 in addition to the scoring event",
+      "Ignore the conduct"
     ],
-    "correct_answer": "Not out",
-    "explanation": "A purely protective second strike is allowed.",
+    "correct_answer": "Apply Law 42 in addition to the scoring event",
+    "explanation": "Conduct sanctions are separate from the scoring result.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "conduct"
   },
   {
     "id": "state-105",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 40",
+      "Law 31"
     ],
-    "question": "At state level, a runner is not allowed but a batter asks another player to run on their behalf. What is the correct ruling?",
+    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
     "options": [
-      "Allowed if both captains agree",
-      "Not permitted",
-      "Five penalty runs",
-      "Automatic Retired not out"
+      "Not out",
+      "Automatic warning",
+      "Out Timed out if appealed",
+      "Dead ball"
     ],
-    "correct_answer": "Not permitted",
-    "explanation": "The modern Laws do not allow runners.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Out Timed out if appealed",
+    "explanation": "The same Timed out Law applies at elite level.",
+    "difficulty": 5,
+    "scenario_type": "timed-out"
   },
   {
     "id": "state-106",
     "level": "state-level",
     "law_refs": [
-      "Law 40"
+      "Law 39"
     ],
-    "question": "At state level, the incoming batter is ready in time but the fielding side delays the restart. What is the correct ruling?",
+    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
     "options": [
-      "Out Timed out",
-      "Not out Timed out",
-      "Award wicket to fielders",
-      "Dead ball"
+      "Out Run out only",
+      "No ball",
+      "Out Stumped if the other conditions are met",
+      "Not out"
     ],
-    "correct_answer": "Not out Timed out",
-    "explanation": "Timed out concerns the incoming batter's readiness, not fielding delay.",
+    "correct_answer": "Out Stumped if the other conditions are met",
+    "explanation": "The distinction between Stumped and Run out matters here.",
     "difficulty": 5,
-    "scenario_type": "timed-out"
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-107",
     "level": "state-level",
     "law_refs": [
-      "Law 20",
-      "Law 18"
+      "Law 18",
+      "Law 38"
     ],
-    "question": "At state level, the ball becomes lodged in a fielder's clothing after the striker has crossed once. What is the correct ruling?",
+    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "Dead ball; score according to completed runs and applicable law",
-      "No ball",
-      "Automatic four"
+      "Both runs count if they crossed",
+      "Award boundary four",
+      "Only the completed run counts",
+      "No runs count"
     ],
-    "correct_answer": "Dead ball; score according to completed runs and applicable law",
-    "explanation": "A lodged ball becomes dead; scoring depends on what had lawfully been completed.",
-    "difficulty": 4,
-    "scenario_type": "dead-ball"
+    "correct_answer": "Only the completed run counts",
+    "explanation": "Crossing does not equal completing a run.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-108",
     "level": "state-level",
     "law_refs": [
-      "Law 31",
-      "Law 38"
+      "Law 28"
     ],
-    "question": "At state level, a batter is short of the crease when the wicket is put down but the fielding side never appeals. What is the correct ruling?",
+    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
     "options": [
-      "Out Run out",
-      "Not out",
-      "Dead ball",
-      "Out Stumped"
+      "Play on",
+      "No ball",
+      "Five penalty runs to the batting side",
+      "Dead ball only"
     ],
-    "correct_answer": "Not out",
-    "explanation": "Dismissals require an appeal except where specifically exempted.",
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
     "difficulty": 5,
-    "scenario_type": "appeal"
+    "scenario_type": "fielding"
   },
   {
     "id": "state-109",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 19"
     ],
-    "question": "At state level, the striker deliberately handles or bats the ball away to stop a run-out chance. What is the correct ruling?",
+    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Only boundary runs count",
       "Dead ball",
-      "Out Hit wicket"
+      "No ball plus boundary runs are scored",
+      "Dismiss the striker"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "A deliberate obstructive act can lead to dismissal under Law 37.",
-    "difficulty": 4,
-    "scenario_type": "obstruction"
+    "correct_answer": "No ball plus boundary runs are scored",
+    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-110",
     "level": "state-level",
     "law_refs": [
-      "Law 21",
+      "Law 22",
       "Law 38"
     ],
-    "question": "At state level, the ball is called No ball and the striker is later run out attempting a run. What is the correct ruling?",
+    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
     "options": [
-      "Not out because of No ball",
-      "Out Run out is still possible",
+      "Only Wide stands",
       "Dead ball",
-      "Out Bowled"
+      "Wide stands and Run out may also stand",
+      "Only Run out stands"
     ],
-    "correct_answer": "Out Run out is still possible",
-    "explanation": "Run out remains a possible dismissal from a No ball.",
+    "correct_answer": "Wide stands and Run out may also stand",
+    "explanation": "Run out can still occur from a Wide.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "state-111",
     "level": "state-level",
     "law_refs": [
-      "Law 36"
+      "Law 38"
     ],
-    "question": "At state level, a batter is struck on the pad after the ball pitched outside leg stump. What is the correct ruling?",
+    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
     "options": [
-      "Out LBW",
-      "Not out LBW",
-      "Wide",
-      "Out Bowled"
+      "Not out",
+      "Automatic warning",
+      "Out Run out if appealed",
+      "Out Stumped"
     ],
-    "correct_answer": "Not out LBW",
-    "explanation": "A ball pitching outside leg stump cannot produce LBW.",
-    "difficulty": 4,
-    "scenario_type": "lbw"
+    "correct_answer": "Out Run out if appealed",
+    "explanation": "This remains a run-out under the Laws.",
+    "difficulty": 5,
+    "scenario_type": "run-out"
   },
   {
     "id": "state-112",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 33"
     ],
-    "question": "At state level, the striker fairly hits the ball and then intentionally changes course to block a throw. What is the correct ruling?",
+    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Out Caught",
       "Dead ball",
-      "Out Run out"
+      "Not out Caught",
+      "Out Bowled"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful obstruction is the key test.",
+    "correct_answer": "Not out Caught",
+    "explanation": "Caught is not a valid dismissal from a No ball.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-113",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 19"
     ],
-    "question": "At state level, a batter retires without accepted reason and without consent. What is the correct ruling?",
+    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
     "options": [
-      "Retired not out",
-      "Retired out",
-      "Absent hurt",
-      "Timed out"
+      "Out Caught",
+      "Dead ball",
+      "Boundary scored; no catch can result from that contact",
+      "Play on with no runs"
     ],
-    "correct_answer": "Retired out",
-    "explanation": "Voluntary retirement without lawful basis is Retired out.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Boundary scored; no catch can result from that contact",
+    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "difficulty": 5,
+    "scenario_type": "boundary"
   },
   {
     "id": "state-114",
     "level": "state-level",
     "law_refs": [
-      "Law 41",
-      "Law 42"
+      "Law 20"
     ],
-    "question": "At state level, a side repeatedly wastes time and ignores the umpires. What is the correct ruling?",
+    "question": "In a franchise or league match, the ball becomes lodged in the wicket-keeper's clothing after the batters crossed once. What is the correct ruling?",
     "options": [
-      "Ignore it",
-      "Apply unfair play or conduct sanctions",
-      "End the match immediately",
-      "Award six runs"
+      "Out Caught",
+      "No ball",
+      "Dead ball; count only what the Laws allow as completed",
+      "Automatic four"
     ],
-    "correct_answer": "Apply unfair play or conduct sanctions",
-    "explanation": "Serious delay is managed through the Laws on unfair play and conduct.",
+    "correct_answer": "Dead ball; count only what the Laws allow as completed",
+    "explanation": "Lodged-ball situations become dead immediately.",
     "difficulty": 5,
-    "scenario_type": "match-management"
+    "scenario_type": "dead-ball"
   },
   {
     "id": "state-115",
     "level": "state-level",
     "law_refs": [
-      "Law 27"
+      "Law 37"
     ],
-    "question": "At state level, the wicket-keeper collects the ball in front of the stumps before it reaches the striker. What is the correct ruling?",
+    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
     "options": [
-      "Legal play",
-      "Illegal fielding action",
-      "Dead ball only",
-      "Boundary four"
+      "Not out",
+      "Dead ball",
+      "Out Obstructing the field",
+      "Out Hit wicket"
     ],
-    "correct_answer": "Illegal fielding action",
-    "explanation": "The keeper has positional restrictions under the Laws.",
-    "difficulty": 4,
-    "scenario_type": "wicket-keeper"
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "difficulty": 5,
+    "scenario_type": "obstruction"
   },
   {
     "id": "state-116",
     "level": "state-level",
     "law_refs": [
-      "Law 34"
+      "Law 19",
+      "Law 42"
     ],
-    "question": "At state level, the striker uses a second hit only to protect the wicket. What is the correct ruling?",
+    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
     "options": [
-      "Out Hit the ball twice",
-      "Not out",
-      "Out Caught",
-      "Out Obstructing the field"
+      "Cancel the boundary",
+      "Restart the over",
+      "Apply Law 42 in addition to the scoring event",
+      "Ignore the conduct"
     ],
-    "correct_answer": "Not out",
-    "explanation": "A purely protective second strike is allowed.",
+    "correct_answer": "Apply Law 42 in addition to the scoring event",
+    "explanation": "Conduct sanctions are separate from the scoring result.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "conduct"
   },
   {
     "id": "state-117",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 40",
+      "Law 31"
     ],
-    "question": "At state level, a runner is not allowed but a batter asks another player to run on their behalf. What is the correct ruling?",
+    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
     "options": [
-      "Allowed if both captains agree",
-      "Not permitted",
-      "Five penalty runs",
-      "Automatic Retired not out"
+      "Not out",
+      "Automatic warning",
+      "Out Timed out if appealed",
+      "Dead ball"
     ],
-    "correct_answer": "Not permitted",
-    "explanation": "The modern Laws do not allow runners.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Out Timed out if appealed",
+    "explanation": "The same Timed out Law applies at elite level.",
+    "difficulty": 5,
+    "scenario_type": "timed-out"
   },
   {
     "id": "state-118",
     "level": "state-level",
     "law_refs": [
-      "Law 40"
+      "Law 39"
     ],
-    "question": "At state level, the incoming batter is ready in time but the fielding side delays the restart. What is the correct ruling?",
+    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
     "options": [
-      "Out Timed out",
-      "Not out Timed out",
-      "Award wicket to fielders",
-      "Dead ball"
+      "Out Run out only",
+      "No ball",
+      "Out Stumped if the other conditions are met",
+      "Not out"
     ],
-    "correct_answer": "Not out Timed out",
-    "explanation": "Timed out concerns the incoming batter's readiness, not fielding delay.",
+    "correct_answer": "Out Stumped if the other conditions are met",
+    "explanation": "The distinction between Stumped and Run out matters here.",
     "difficulty": 5,
-    "scenario_type": "timed-out"
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-119",
     "level": "state-level",
     "law_refs": [
-      "Law 20",
-      "Law 18"
+      "Law 18",
+      "Law 38"
     ],
-    "question": "At state level, the ball becomes lodged in a fielder's clothing after the striker has crossed once. What is the correct ruling?",
+    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "Dead ball; score according to completed runs and applicable law",
-      "No ball",
-      "Automatic four"
+      "Both runs count if they crossed",
+      "Award boundary four",
+      "Only the completed run counts",
+      "No runs count"
     ],
-    "correct_answer": "Dead ball; score according to completed runs and applicable law",
-    "explanation": "A lodged ball becomes dead; scoring depends on what had lawfully been completed.",
-    "difficulty": 4,
-    "scenario_type": "dead-ball"
+    "correct_answer": "Only the completed run counts",
+    "explanation": "Crossing does not equal completing a run.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-120",
     "level": "state-level",
     "law_refs": [
-      "Law 31",
-      "Law 38"
+      "Law 28"
     ],
-    "question": "At state level, a batter is short of the crease when the wicket is put down but the fielding side never appeals. What is the correct ruling?",
+    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
     "options": [
-      "Out Run out",
-      "Not out",
-      "Dead ball",
-      "Out Stumped"
+      "Play on",
+      "No ball",
+      "Five penalty runs to the batting side",
+      "Dead ball only"
     ],
-    "correct_answer": "Not out",
-    "explanation": "Dismissals require an appeal except where specifically exempted.",
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
     "difficulty": 5,
-    "scenario_type": "appeal"
+    "scenario_type": "fielding"
   },
   {
     "id": "state-121",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 19"
     ],
-    "question": "At state level, the striker deliberately handles or bats the ball away to stop a run-out chance. What is the correct ruling?",
+    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Only boundary runs count",
       "Dead ball",
-      "Out Hit wicket"
+      "No ball plus boundary runs are scored",
+      "Dismiss the striker"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "A deliberate obstructive act can lead to dismissal under Law 37.",
-    "difficulty": 4,
-    "scenario_type": "obstruction"
+    "correct_answer": "No ball plus boundary runs are scored",
+    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
   },
   {
     "id": "state-122",
     "level": "state-level",
     "law_refs": [
-      "Law 21",
+      "Law 22",
       "Law 38"
     ],
-    "question": "At state level, the ball is called No ball and the striker is later run out attempting a run. What is the correct ruling?",
+    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
     "options": [
-      "Not out because of No ball",
-      "Out Run out is still possible",
+      "Only Wide stands",
       "Dead ball",
-      "Out Bowled"
+      "Wide stands and Run out may also stand",
+      "Only Run out stands"
     ],
-    "correct_answer": "Out Run out is still possible",
-    "explanation": "Run out remains a possible dismissal from a No ball.",
+    "correct_answer": "Wide stands and Run out may also stand",
+    "explanation": "Run out can still occur from a Wide.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "state-123",
     "level": "state-level",
     "law_refs": [
-      "Law 36"
+      "Law 38"
     ],
-    "question": "At state level, a batter is struck on the pad after the ball pitched outside leg stump. What is the correct ruling?",
+    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
     "options": [
-      "Out LBW",
-      "Not out LBW",
-      "Wide",
-      "Out Bowled"
+      "Not out",
+      "Automatic warning",
+      "Out Run out if appealed",
+      "Out Stumped"
     ],
-    "correct_answer": "Not out LBW",
-    "explanation": "A ball pitching outside leg stump cannot produce LBW.",
-    "difficulty": 4,
-    "scenario_type": "lbw"
+    "correct_answer": "Out Run out if appealed",
+    "explanation": "This remains a run-out under the Laws.",
+    "difficulty": 5,
+    "scenario_type": "run-out"
   },
   {
     "id": "state-124",
     "level": "state-level",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 33"
     ],
-    "question": "At state level, the striker fairly hits the ball and then intentionally changes course to block a throw. What is the correct ruling?",
+    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Out Obstructing the field",
+      "Out Caught",
       "Dead ball",
-      "Out Run out"
+      "Not out Caught",
+      "Out Bowled"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful obstruction is the key test.",
+    "correct_answer": "Not out Caught",
+    "explanation": "Caught is not a valid dismissal from a No ball.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "dismissal"
   },
   {
     "id": "state-125",
     "level": "state-level",
     "law_refs": [
-      "Law 25"
+      "Law 19"
     ],
-    "question": "At state level, a batter retires without accepted reason and without consent. What is the correct ruling?",
+    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
     "options": [
-      "Retired not out",
-      "Retired out",
-      "Absent hurt",
-      "Timed out"
+      "Out Caught",
+      "Dead ball",
+      "Boundary scored; no catch can result from that contact",
+      "Play on with no runs"
     ],
-    "correct_answer": "Retired out",
-    "explanation": "Voluntary retirement without lawful basis is Retired out.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
+    "correct_answer": "Boundary scored; no catch can result from that contact",
+    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "difficulty": 5,
+    "scenario_type": "boundary"
   }
 ]

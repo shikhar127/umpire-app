@@ -3,21 +3,23 @@
     "id": "franchise-001",
     "level": "franchise-league",
     "law_refs": [
+      "Law 19",
       "Law 21",
       "Law 22",
-      "Law 35",
-      "Law 38",
-      "Law 39"
+      "Law 28",
+      "Law 37",
+      "Law 39",
+      "Law 40"
     ],
-    "question": "In a professional T20 scenario, a front-foot No ball is delivered, the striker misses, and the wicket-keeper runs out the striker attempting a run. What is the correct outcome?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker receives a No ball, misses it, and is then stumped by the wicket-keeper. What is the correct ruling?",
     "options": [
+      "Only the dismissal stands",
+      "Not out Stumped; No ball stands",
       "Dead ball only",
-      "Only the extra stands and the ball is cancelled",
-      "Out Run out; No ball also stands",
-      "Only the dismissal stands"
+      "No decision can be made"
     ],
-    "correct_answer": "Out Run out; No ball also stands",
-    "explanation": "Some dismissals remain possible from a No ball or Wide, while others do not. The umpire must apply both the extra and the dismissal law correctly.",
+    "correct_answer": "Not out Stumped; No ball stands",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -25,21 +27,23 @@
     "id": "franchise-002",
     "level": "franchise-league",
     "law_refs": [
+      "Law 19",
       "Law 21",
       "Law 22",
-      "Law 35",
-      "Law 38",
-      "Law 39"
+      "Law 28",
+      "Law 37",
+      "Law 39",
+      "Law 40"
     ],
-    "question": "In a professional T20 scenario, a No ball is delivered and the striker is Bowled. What is the correct outcome?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker receives a Wide and the wicket-keeper breaks the wicket with the striker out of the ground and not running. What is the correct ruling?",
     "options": [
+      "Only the dismissal stands",
+      "Out Stumped; Wide stands",
       "Dead ball only",
-      "Only the extra stands and the ball is cancelled",
-      "Not out Bowled; No ball stands",
-      "Only the dismissal stands"
+      "No decision can be made"
     ],
-    "correct_answer": "Not out Bowled; No ball stands",
-    "explanation": "Some dismissals remain possible from a No ball or Wide, while others do not. The umpire must apply both the extra and the dismissal law correctly.",
+    "correct_answer": "Out Stumped; Wide stands",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -47,21 +51,23 @@
     "id": "franchise-003",
     "level": "franchise-league",
     "law_refs": [
+      "Law 19",
       "Law 21",
       "Law 22",
-      "Law 35",
-      "Law 38",
-      "Law 39"
+      "Law 28",
+      "Law 37",
+      "Law 39",
+      "Law 40"
     ],
-    "question": "In a professional T20 scenario, a No ball is delivered and the striker is caught from the bat. What is the correct outcome?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker hits the ball and is caught, but the catcher brushed the boundary while in contact with the ball. What is the correct ruling?",
     "options": [
+      "Only the dismissal stands",
+      "Not out; boundary scored if applicable",
       "Dead ball only",
-      "Only the extra stands and the ball is cancelled",
-      "Not out Caught; No ball stands",
-      "Only the dismissal stands"
+      "No decision can be made"
     ],
-    "correct_answer": "Not out Caught; No ball stands",
-    "explanation": "Some dismissals remain possible from a No ball or Wide, while others do not. The umpire must apply both the extra and the dismissal law correctly.",
+    "correct_answer": "Not out; boundary scored if applicable",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -69,21 +75,23 @@
     "id": "franchise-004",
     "level": "franchise-league",
     "law_refs": [
+      "Law 19",
       "Law 21",
       "Law 22",
-      "Law 35",
-      "Law 38",
-      "Law 39"
+      "Law 28",
+      "Law 37",
+      "Law 39",
+      "Law 40"
     ],
-    "question": "In a professional T20 scenario, a Wide is delivered and the striker is stumped. What is the correct outcome?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the ball is hit into a helmet left on the field by the fielding side. What is the correct ruling?",
     "options": [
+      "Only the dismissal stands",
+      "Five penalty runs to the batting side",
       "Dead ball only",
-      "Only the extra stands and the ball is cancelled",
-      "Out Stumped; Wide stands",
-      "Only the dismissal stands"
+      "No decision can be made"
     ],
-    "correct_answer": "Out Stumped; Wide stands",
-    "explanation": "Some dismissals remain possible from a No ball or Wide, while others do not. The umpire must apply both the extra and the dismissal law correctly.",
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -91,21 +99,23 @@
     "id": "franchise-005",
     "level": "franchise-league",
     "law_refs": [
+      "Law 19",
       "Law 21",
       "Law 22",
-      "Law 35",
-      "Law 38",
-      "Law 39"
+      "Law 28",
+      "Law 37",
+      "Law 39",
+      "Law 40"
     ],
-    "question": "In a professional T20 scenario, a Wide is delivered and the striker is run out while attempting a run. What is the correct outcome?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the incoming batter is not ready in time after a fall of wicket and the fielding side appeals. What is the correct ruling?",
     "options": [
+      "Only the dismissal stands",
+      "Out Timed out",
       "Dead ball only",
-      "Only the extra stands and the ball is cancelled",
-      "Out Run out; Wide stands",
-      "Only the dismissal stands"
+      "No decision can be made"
     ],
-    "correct_answer": "Out Run out; Wide stands",
-    "explanation": "Some dismissals remain possible from a No ball or Wide, while others do not. The umpire must apply both the extra and the dismissal law correctly.",
+    "correct_answer": "Out Timed out",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -113,21 +123,23 @@
     "id": "franchise-006",
     "level": "franchise-league",
     "law_refs": [
+      "Law 19",
       "Law 21",
       "Law 22",
-      "Law 35",
-      "Law 38",
-      "Law 39"
+      "Law 28",
+      "Law 37",
+      "Law 39",
+      "Law 40"
     ],
-    "question": "In a professional T20 scenario, a No ball is delivered and the striker hits the wicket while playing. What is the correct outcome?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker intentionally kicks away the ball to prevent a run-out after setting off for a run. What is the correct ruling?",
     "options": [
+      "Only the dismissal stands",
+      "Out Obstructing the field",
       "Dead ball only",
-      "Only the extra stands and the ball is cancelled",
-      "Not out Hit wicket; No ball stands",
-      "Only the dismissal stands"
+      "No decision can be made"
     ],
-    "correct_answer": "Not out Hit wicket; No ball stands",
-    "explanation": "Some dismissals remain possible from a No ball or Wide, while others do not. The umpire must apply both the extra and the dismissal law correctly.",
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -135,493 +147,582 @@
     "id": "franchise-007",
     "level": "franchise-league",
     "law_refs": [
-      "Law 18",
-      "Law 19"
+      "Law 33",
+      "Law 34",
+      "Law 35",
+      "Law 36",
+      "Law 37",
+      "Law 40"
     ],
-    "question": "an overthrow reaches the boundary after one run had already been completed. How should the umpire score the play?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker deliberately hits the ball a second time to score runs. Which dismissal applies?",
     "options": [
-      "Only one run can ever be scored",
-      "Boundary cancels all previous running",
-      "Count the completed run plus boundary allowance",
-      "Automatic five penalty runs"
+      "Five penalty runs",
+      "Out Hit the ball twice",
+      "Not out",
+      "Dead ball"
     ],
-    "correct_answer": "Count the completed run plus boundary allowance",
-    "explanation": "Overthrows are scored using the combined principles of completed runs and boundary allowances.",
+    "correct_answer": "Out Hit the ball twice",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-008",
     "level": "franchise-league",
     "law_refs": [
-      "Law 18",
-      "Law 19"
+      "Law 33",
+      "Law 34",
+      "Law 35",
+      "Law 36",
+      "Law 37",
+      "Law 40"
     ],
-    "question": "an overthrow from a fielder goes directly to the boundary. How should the umpire score the play?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a batter arrives late enough after a wicket and a valid appeal is made. Which dismissal applies?",
     "options": [
-      "Only one run can ever be scored",
-      "Boundary cancels all previous running",
-      "Boundary runs are scored in addition to completed runs under the Law",
-      "Automatic five penalty runs"
+      "Five penalty runs",
+      "Out Timed out",
+      "Not out",
+      "Dead ball"
     ],
-    "correct_answer": "Boundary runs are scored in addition to completed runs under the Law",
-    "explanation": "Overthrows are scored using the combined principles of completed runs and boundary allowances.",
+    "correct_answer": "Out Timed out",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-009",
     "level": "franchise-league",
     "law_refs": [
-      "Law 18",
-      "Law 19"
+      "Law 33",
+      "Law 34",
+      "Law 35",
+      "Law 36",
+      "Law 37",
+      "Law 40"
     ],
-    "question": "the batters had not completed the first run when the overthrow reached the boundary. How should the umpire score the play?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker breaks the wicket with bat or person while setting up to receive the ball from a fair delivery. Which dismissal applies?",
     "options": [
-      "Only one run can ever be scored",
-      "Boundary cancels all previous running",
-      "Score according to the boundary and any runs completed under Law 19 and Law 18",
-      "Automatic five penalty runs"
+      "Five penalty runs",
+      "Out Hit wicket",
+      "Not out",
+      "Dead ball"
     ],
-    "correct_answer": "Score according to the boundary and any runs completed under Law 19 and Law 18",
-    "explanation": "Overthrows are scored using the combined principles of completed runs and boundary allowances.",
+    "correct_answer": "Out Hit wicket",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-010",
     "level": "franchise-league",
     "law_refs": [
-      "Law 18",
-      "Law 19"
+      "Law 33",
+      "Law 34",
+      "Law 35",
+      "Law 36",
+      "Law 37",
+      "Law 40"
     ],
-    "question": "the wicket is put down for a run-out before the overthrow can reach the boundary. How should the umpire score the play?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker deliberately obstructs a throw at the striker's end. Which dismissal applies?",
     "options": [
-      "Only one run can ever be scored",
-      "Boundary cancels all previous running",
-      "Apply the run-out first; the attempted run does not complete",
-      "Automatic five penalty runs"
+      "Five penalty runs",
+      "Out Obstructing the field",
+      "Not out",
+      "Dead ball"
     ],
-    "correct_answer": "Apply the run-out first; the attempted run does not complete",
-    "explanation": "Overthrows are scored using the combined principles of completed runs and boundary allowances.",
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-011",
     "level": "franchise-league",
     "law_refs": [
-      "Law 18",
-      "Law 19"
+      "Law 33",
+      "Law 34",
+      "Law 35",
+      "Law 36",
+      "Law 37",
+      "Law 40"
     ],
-    "question": "an overthrow deflects from the wicket-keeper and crosses the boundary. How should the umpire score the play?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker is grounded but a clean catch is taken from the bat. Which dismissal applies?",
     "options": [
-      "Only one run can ever be scored",
-      "Boundary cancels all previous running",
-      "Boundary allowance still applies",
-      "Automatic five penalty runs"
+      "Five penalty runs",
+      "Out Caught",
+      "Not out",
+      "Dead ball"
     ],
-    "correct_answer": "Boundary allowance still applies",
-    "explanation": "Overthrows are scored using the combined principles of completed runs and boundary allowances.",
+    "correct_answer": "Out Caught",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-012",
     "level": "franchise-league",
     "law_refs": [
-      "Law 18",
-      "Law 19"
+      "Law 33",
+      "Law 34",
+      "Law 35",
+      "Law 36",
+      "Law 37",
+      "Law 40"
     ],
-    "question": "the ball becomes dead before the overthrow reaches the rope. How should the umpire score the play?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker is hit on the pad first, all LBW conditions are met, and a valid appeal follows. Which dismissal applies?",
     "options": [
-      "Only one run can ever be scored",
-      "Boundary cancels all previous running",
-      "Only runs completed before dead ball can count",
-      "Automatic five penalty runs"
+      "Five penalty runs",
+      "Out LBW",
+      "Not out",
+      "Dead ball"
     ],
-    "correct_answer": "Only runs completed before dead ball can count",
-    "explanation": "Overthrows are scored using the combined principles of completed runs and boundary allowances.",
+    "correct_answer": "Out LBW",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-013",
     "level": "franchise-league",
     "law_refs": [
-      "Law 38"
+      "Law 18",
+      "Law 21",
+      "Law 22",
+      "Law 23"
     ],
-    "question": "the non-striker leaves the ground early and the bowler runs them out before releasing the ball. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the ball hits the striker's pad after an attempted shot and the batters complete three runs. What should the umpire record?",
     "options": [
-      "Automatic warning only",
-      "Out Stumped",
-      "Out Run out if the wicket is fairly put down before release",
-      "Dead ball and no decision"
+      "Five penalty runs",
+      "Three Leg byes",
+      "Dead ball",
+      "Only one run"
     ],
-    "correct_answer": "Out Run out if the wicket is fairly put down before release",
-    "explanation": "The non-striker may be run out if out of the ground before the point at which the bowler would normally be expected to release the ball and the wicket is fairly put down.",
+    "correct_answer": "Three Leg byes",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "run-out"
+    "scenario_type": "scoring"
   },
   {
     "id": "franchise-014",
     "level": "franchise-league",
     "law_refs": [
-      "Law 38"
+      "Law 18",
+      "Law 21",
+      "Law 22",
+      "Law 23"
     ],
-    "question": "the bowler completes the delivery stride and then tries to run out the non-striker after release. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the ball misses bat and body entirely and the batters complete two runs. What should the umpire record?",
     "options": [
-      "Automatic warning only",
-      "Out Stumped",
-      "Too late for that run-out attempt at the non-striker's end before delivery",
-      "Dead ball and no decision"
+      "Five penalty runs",
+      "Two Byes",
+      "Dead ball",
+      "Only one run"
     ],
-    "correct_answer": "Too late for that run-out attempt at the non-striker's end before delivery",
-    "explanation": "The non-striker may be run out if out of the ground before the point at which the bowler would normally be expected to release the ball and the wicket is fairly put down.",
+    "correct_answer": "Two Byes",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "run-out"
+    "scenario_type": "scoring"
   },
   {
     "id": "franchise-015",
     "level": "franchise-league",
     "law_refs": [
-      "Law 38"
+      "Law 18",
+      "Law 21",
+      "Law 22",
+      "Law 23"
     ],
-    "question": "the non-striker remains grounded and the bowler simply warns them. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker edges the ball fine and it reaches the boundary. What should the umpire record?",
     "options": [
-      "Automatic warning only",
-      "Out Stumped",
-      "No dismissal",
-      "Dead ball and no decision"
+      "Five penalty runs",
+      "Four to the striker",
+      "Dead ball",
+      "Only one run"
     ],
-    "correct_answer": "No dismissal",
-    "explanation": "The non-striker may be run out if out of the ground before the point at which the bowler would normally be expected to release the ball and the wicket is fairly put down.",
+    "correct_answer": "Four to the striker",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "run-out"
+    "scenario_type": "scoring"
   },
   {
     "id": "franchise-016",
     "level": "franchise-league",
     "law_refs": [
-      "Law 38"
+      "Law 18",
+      "Law 21",
+      "Law 22",
+      "Law 23"
     ],
-    "question": "the bowler removes the bails at the non-striker's end before release while the non-striker is short. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the ball is called No ball and then runs are completed from the bat. What should the umpire record?",
     "options": [
-      "Automatic warning only",
-      "Out Stumped",
-      "Out Run out if appealed",
-      "Dead ball and no decision"
+      "Five penalty runs",
+      "No ball plus the batting runs",
+      "Dead ball",
+      "Only one run"
     ],
-    "correct_answer": "Out Run out if appealed",
-    "explanation": "The non-striker may be run out if out of the ground before the point at which the bowler would normally be expected to release the ball and the wicket is fairly put down.",
+    "correct_answer": "No ball plus the batting runs",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "run-out"
+    "scenario_type": "scoring"
   },
   {
     "id": "franchise-017",
     "level": "franchise-league",
     "law_refs": [
-      "Law 38"
+      "Law 18",
+      "Law 21",
+      "Law 22",
+      "Law 23"
     ],
-    "question": "the bowler sees the non-striker leave early but continues and delivers the ball instead. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the ball is called Wide and the batters also run. What should the umpire record?",
     "options": [
-      "Automatic warning only",
-      "Out Stumped",
-      "Play proceeds on the delivery",
-      "Dead ball and no decision"
+      "Five penalty runs",
+      "Wide plus any completed runs as Wides",
+      "Dead ball",
+      "Only one run"
     ],
-    "correct_answer": "Play proceeds on the delivery",
-    "explanation": "The non-striker may be run out if out of the ground before the point at which the bowler would normally be expected to release the ball and the wicket is fairly put down.",
+    "correct_answer": "Wide plus any completed runs as Wides",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "run-out"
+    "scenario_type": "scoring"
   },
   {
     "id": "franchise-018",
     "level": "franchise-league",
     "law_refs": [
-      "Law 38"
+      "Law 18",
+      "Law 21",
+      "Law 22",
+      "Law 23"
     ],
-    "question": "the non-striker is backed up too far but regains the ground before the wicket is put down. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the ball hits the striker's body with no shot and no attempt to avoid contact, then they run. What should the umpire record?",
     "options": [
-      "Automatic warning only",
-      "Out Stumped",
-      "Not out",
-      "Dead ball and no decision"
+      "Five penalty runs",
+      "Leg byes are not allowed",
+      "Dead ball",
+      "Only one run"
     ],
-    "correct_answer": "Not out",
-    "explanation": "The non-striker may be run out if out of the ground before the point at which the bowler would normally be expected to release the ball and the wicket is fairly put down.",
+    "correct_answer": "Leg byes are not allowed",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "run-out"
+    "scenario_type": "scoring"
   },
   {
     "id": "franchise-019",
     "level": "franchise-league",
     "law_refs": [
+      "Law 11",
+      "Law 12",
+      "Law 20",
+      "Law 41",
       "Law 42"
     ],
-    "question": "a player uses threatening language toward an umpire. What is the correct umpiring response?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. bad light worsens suddenly to an unsafe level. What is the correct umpiring response?",
     "options": [
-      "Ignore the incident",
-      "Award a boundary",
-      "Apply Law 42 conduct sanctions",
-      "Call the batter out immediately"
+      "Let the captains decide alone",
+      "The umpires should suspend play",
+      "Award the batting side six runs",
+      "Change the innings immediately"
     ],
-    "correct_answer": "Apply Law 42 conduct sanctions",
-    "explanation": "Law 42 deals with player conduct and provides escalating umpire responses depending on the seriousness of the offence.",
+    "correct_answer": "The umpires should suspend play",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "conduct"
+    "scenario_type": "match-management"
   },
   {
     "id": "franchise-020",
     "level": "franchise-league",
     "law_refs": [
+      "Law 11",
+      "Law 12",
+      "Law 20",
+      "Law 41",
       "Law 42"
     ],
-    "question": "a fielder deliberately distracts the striker at the moment of shot. What is the correct umpiring response?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the fielding side wastes time repeatedly after warning. What is the correct umpiring response?",
     "options": [
-      "Ignore the incident",
-      "Award a boundary",
-      "Penalty runs to the batting side and further sanction may apply",
-      "Call the batter out immediately"
+      "Let the captains decide alone",
+      "Apply the Law on unfair play or conduct",
+      "Award the batting side six runs",
+      "Change the innings immediately"
     ],
-    "correct_answer": "Penalty runs to the batting side and further sanction may apply",
-    "explanation": "Law 42 deals with player conduct and provides escalating umpire responses depending on the seriousness of the offence.",
+    "correct_answer": "Apply the Law on unfair play or conduct",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "conduct"
+    "scenario_type": "match-management"
   },
   {
     "id": "franchise-021",
     "level": "franchise-league",
     "law_refs": [
+      "Law 11",
+      "Law 12",
+      "Law 20",
+      "Law 41",
       "Law 42"
     ],
-    "question": "a batter shows serious dissent after being given out. What is the correct umpiring response?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a player commits a Level 4 conduct offence. What is the correct umpiring response?",
     "options": [
-      "Ignore the incident",
-      "Award a boundary",
-      "The umpires should report and penalize under Law 42 if warranted",
-      "Call the batter out immediately"
+      "Let the captains decide alone",
+      "Apply the strongest conduct sanction available under Law 42",
+      "Award the batting side six runs",
+      "Change the innings immediately"
     ],
-    "correct_answer": "The umpires should report and penalize under Law 42 if warranted",
-    "explanation": "Law 42 deals with player conduct and provides escalating umpire responses depending on the seriousness of the offence.",
+    "correct_answer": "Apply the strongest conduct sanction available under Law 42",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "conduct"
+    "scenario_type": "match-management"
   },
   {
     "id": "franchise-022",
     "level": "franchise-league",
     "law_refs": [
+      "Law 11",
+      "Law 12",
+      "Law 20",
+      "Law 41",
       "Law 42"
     ],
-    "question": "a player commits a deliberate physical intimidation act. What is the correct umpiring response?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the captains disagree on whether conditions are fit but the umpire judges them unsafe. What is the correct umpiring response?",
     "options": [
-      "Ignore the incident",
-      "Award a boundary",
-      "Highest level conduct sanctions may apply",
-      "Call the batter out immediately"
+      "Let the captains decide alone",
+      "The umpire's decision controls play",
+      "Award the batting side six runs",
+      "Change the innings immediately"
     ],
-    "correct_answer": "Highest level conduct sanctions may apply",
-    "explanation": "Law 42 deals with player conduct and provides escalating umpire responses depending on the seriousness of the offence.",
+    "correct_answer": "The umpire's decision controls play",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "conduct"
+    "scenario_type": "match-management"
   },
   {
     "id": "franchise-023",
     "level": "franchise-league",
     "law_refs": [
+      "Law 11",
+      "Law 12",
+      "Law 20",
+      "Law 41",
       "Law 42"
     ],
-    "question": "a captain refuses to control team behaviour after warnings. What is the correct umpiring response?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a side asks for an unscheduled drinks break without lawful basis. What is the correct umpiring response?",
     "options": [
-      "Ignore the incident",
-      "Award a boundary",
-      "The umpires continue under Law 42 and report the matter",
-      "Call the batter out immediately"
+      "Let the captains decide alone",
+      "Refuse unless the playing conditions lawfully permit it",
+      "Award the batting side six runs",
+      "Change the innings immediately"
     ],
-    "correct_answer": "The umpires continue under Law 42 and report the matter",
-    "explanation": "Law 42 deals with player conduct and provides escalating umpire responses depending on the seriousness of the offence.",
+    "correct_answer": "Refuse unless the playing conditions lawfully permit it",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "conduct"
+    "scenario_type": "match-management"
   },
   {
     "id": "franchise-024",
     "level": "franchise-league",
     "law_refs": [
+      "Law 11",
+      "Law 12",
+      "Law 20",
+      "Law 41",
       "Law 42"
     ],
-    "question": "an exchange is minor and managed with a warning only. What is the correct umpiring response?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. rain starts during the run-up before delivery. What is the correct umpiring response?",
     "options": [
-      "Ignore the incident",
-      "Award a boundary",
-      "No automatic penalty unless the conduct threshold is reached",
-      "Call the batter out immediately"
+      "Let the captains decide alone",
+      "The umpire may intervene and call Dead ball or cease play as appropriate",
+      "Award the batting side six runs",
+      "Change the innings immediately"
     ],
-    "correct_answer": "No automatic penalty unless the conduct threshold is reached",
-    "explanation": "Law 42 deals with player conduct and provides escalating umpire responses depending on the seriousness of the offence.",
+    "correct_answer": "The umpire may intervene and call Dead ball or cease play as appropriate",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "conduct"
+    "scenario_type": "match-management"
   },
   {
     "id": "franchise-025",
     "level": "franchise-league",
     "law_refs": [
-      "Law 20"
+      "Law 18",
+      "Law 19",
+      "Law 20",
+      "Law 33",
+      "Law 38"
     ],
-    "question": "the striker is caught and the catch is completed before any attempted second run. What is the correct dead-ball outcome?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the batters cross for a second run but one is run out before the run is completed. How should the score be determined?",
     "options": [
-      "The ball must stay live until all running stops",
-      "A No ball must also be called",
-      "The ball becomes dead when the catch is complete",
-      "The batting side chooses when the ball is dead"
+      "Award five penalty runs instead",
+      "That second run does not count",
+      "Every crossed run counts",
+      "No boundary can ever be added"
     ],
-    "correct_answer": "The ball becomes dead when the catch is complete",
-    "explanation": "The exact moment the ball becomes dead can affect scoring and dismissal outcomes, so the umpire must apply Law 20 precisely.",
+    "correct_answer": "That second run does not count",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dead-ball"
+    "scenario_type": "scoring"
   },
   {
     "id": "franchise-026",
     "level": "franchise-league",
     "law_refs": [
-      "Law 20"
+      "Law 18",
+      "Law 19",
+      "Law 20",
+      "Law 33",
+      "Law 38"
     ],
-    "question": "the ball lodges in a batter's clothing while a run is being attempted. What is the correct dead-ball outcome?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the batters had completed one run before a later run-out while attempting another. How should the score be determined?",
     "options": [
-      "The ball must stay live until all running stops",
-      "A No ball must also be called",
-      "Dead ball immediately",
-      "The batting side chooses when the ball is dead"
+      "Award five penalty runs instead",
+      "The completed first run counts",
+      "Every crossed run counts",
+      "No boundary can ever be added"
     ],
-    "correct_answer": "Dead ball immediately",
-    "explanation": "The exact moment the ball becomes dead can affect scoring and dismissal outcomes, so the umpire must apply Law 20 precisely.",
+    "correct_answer": "The completed first run counts",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dead-ball"
+    "scenario_type": "scoring"
   },
   {
     "id": "franchise-027",
     "level": "franchise-league",
     "law_refs": [
-      "Law 20"
+      "Law 18",
+      "Law 19",
+      "Law 20",
+      "Law 33",
+      "Law 38"
     ],
-    "question": "a serious injury occurs while the ball is live. What is the correct dead-ball outcome?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the ball reaches the boundary during an overthrow after one run is already completed. How should the score be determined?",
     "options": [
-      "The ball must stay live until all running stops",
-      "A No ball must also be called",
-      "The umpire may call Dead ball",
-      "The batting side chooses when the ball is dead"
+      "Award five penalty runs instead",
+      "Count the completed run plus the boundary allowance",
+      "Every crossed run counts",
+      "No boundary can ever be added"
     ],
-    "correct_answer": "The umpire may call Dead ball",
-    "explanation": "The exact moment the ball becomes dead can affect scoring and dismissal outcomes, so the umpire must apply Law 20 precisely.",
+    "correct_answer": "Count the completed run plus the boundary allowance",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dead-ball"
+    "scenario_type": "scoring"
   },
   {
     "id": "franchise-028",
     "level": "franchise-league",
     "law_refs": [
-      "Law 20"
+      "Law 18",
+      "Law 19",
+      "Law 20",
+      "Law 33",
+      "Law 38"
     ],
-    "question": "a boundary is scored from an overthrow. What is the correct dead-ball outcome?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a batter is run out before either batter makes good the first run. How should the score be determined?",
     "options": [
-      "The ball must stay live until all running stops",
-      "A No ball must also be called",
-      "Dead ball once the boundary is made",
-      "The batting side chooses when the ball is dead"
+      "Award five penalty runs instead",
+      "No run is scored from that attempt",
+      "Every crossed run counts",
+      "No boundary can ever be added"
     ],
-    "correct_answer": "Dead ball once the boundary is made",
-    "explanation": "The exact moment the ball becomes dead can affect scoring and dismissal outcomes, so the umpire must apply Law 20 precisely.",
+    "correct_answer": "No run is scored from that attempt",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dead-ball"
+    "scenario_type": "scoring"
   },
   {
     "id": "franchise-029",
     "level": "franchise-league",
     "law_refs": [
-      "Law 20"
+      "Law 18",
+      "Law 19",
+      "Law 20",
+      "Law 33",
+      "Law 38"
     ],
-    "question": "the striker is bowled from a fair delivery. What is the correct dead-ball outcome?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker is caught before any attempted run is completed. How should the score be determined?",
     "options": [
-      "The ball must stay live until all running stops",
-      "A No ball must also be called",
-      "Dead ball when the dismissal is complete",
-      "The batting side chooses when the ball is dead"
+      "Award five penalty runs instead",
+      "No run can be scored from that ball unless otherwise allowed by Law",
+      "Every crossed run counts",
+      "No boundary can ever be added"
     ],
-    "correct_answer": "Dead ball when the dismissal is complete",
-    "explanation": "The exact moment the ball becomes dead can affect scoring and dismissal outcomes, so the umpire must apply Law 20 precisely.",
+    "correct_answer": "No run can be scored from that ball unless otherwise allowed by Law",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dead-ball"
+    "scenario_type": "scoring"
   },
   {
     "id": "franchise-030",
     "level": "franchise-league",
     "law_refs": [
-      "Law 20"
+      "Law 18",
+      "Law 19",
+      "Law 20",
+      "Law 33",
+      "Law 38"
     ],
-    "question": "the umpire loses sight of the ball in dangerous conditions. What is the correct dead-ball outcome?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a lodged-ball dead-ball situation occurs after only one of two attempted runs was completed. How should the score be determined?",
     "options": [
-      "The ball must stay live until all running stops",
-      "A No ball must also be called",
-      "Dead ball may be called",
-      "The batting side chooses when the ball is dead"
+      "Award five penalty runs instead",
+      "Only lawfully completed runs can count",
+      "Every crossed run counts",
+      "No boundary can ever be added"
     ],
-    "correct_answer": "Dead ball may be called",
-    "explanation": "The exact moment the ball becomes dead can affect scoring and dismissal outcomes, so the umpire must apply Law 20 precisely.",
+    "correct_answer": "Only lawfully completed runs can count",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dead-ball"
+    "scenario_type": "scoring"
   },
   {
     "id": "franchise-031",
     "level": "franchise-league",
     "law_refs": [
-      "Law 37"
+      "Law 19",
+      "Law 33"
     ],
-    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Dead ball",
-      "Out Obstructing the field",
-      "Out Hit wicket"
+      "Dead ball only",
+      "Boundary scored",
+      "Out Caught",
+      "Play on"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "correct_answer": "Boundary scored",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "boundary"
   },
   {
     "id": "franchise-032",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19",
-      "Law 42"
+      "Law 37"
     ],
-    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
     "options": [
-      "Cancel the boundary",
-      "Restart the over",
-      "Apply Law 42 in addition to the scoring event",
-      "Ignore the conduct"
+      "Dead ball",
+      "Out Obstructing the field",
+      "Not out",
+      "Out Hit the ball twice"
     ],
-    "correct_answer": "Apply Law 42 in addition to the scoring event",
-    "explanation": "Conduct sanctions are separate from the scoring result.",
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "conduct"
+    "scenario_type": "obstruction"
   },
   {
     "id": "franchise-033",
     "level": "franchise-league",
     "law_refs": [
-      "Law 40",
-      "Law 31"
+      "Law 40"
     ],
-    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
     "options": [
+      "Award five penalty runs",
+      "Out Timed out",
       "Not out",
-      "Automatic warning",
-      "Out Timed out if appealed",
       "Dead ball"
     ],
-    "correct_answer": "Out Timed out if appealed",
-    "explanation": "The same Timed out Law applies at elite level.",
+    "correct_answer": "Out Timed out",
+    "explanation": "The time limit still applies once the previous wicket falls. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "timed-out"
   },
@@ -629,17 +730,17 @@
     "id": "franchise-034",
     "level": "franchise-league",
     "law_refs": [
-      "Law 39"
+      "Law 35"
     ],
-    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
     "options": [
-      "Out Run out only",
-      "No ball",
-      "Out Stumped if the other conditions are met",
-      "Not out"
+      "Dead ball",
+      "Out Hit wicket may apply",
+      "Not out",
+      "Out Run out only"
     ],
-    "correct_answer": "Out Stumped if the other conditions are met",
-    "explanation": "The distinction between Stumped and Run out matters here.",
+    "correct_answer": "Out Hit wicket may apply",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -647,555 +748,547 @@
     "id": "franchise-035",
     "level": "franchise-league",
     "law_refs": [
-      "Law 18",
-      "Law 38"
+      "Law 36"
     ],
-    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
     "options": [
-      "Both runs count if they crossed",
-      "Award boundary four",
-      "Only the completed run counts",
-      "No runs count"
+      "Wide",
+      "Out LBW",
+      "Not out LBW",
+      "Out Bowled"
     ],
-    "correct_answer": "Only the completed run counts",
-    "explanation": "Crossing does not equal completing a run.",
+    "correct_answer": "Out LBW",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "lbw"
   },
   {
     "id": "franchise-036",
     "level": "franchise-league",
     "law_refs": [
-      "Law 28"
+      "Law 34"
     ],
-    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
     "options": [
-      "Play on",
-      "No ball",
-      "Five penalty runs to the batting side",
-      "Dead ball only"
+      "Dead ball",
+      "Not out",
+      "Out Hit the ball twice",
+      "Out Obstructing the field"
     ],
-    "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
+    "correct_answer": "Not out",
+    "explanation": "The protective exception remains valid. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "fielding"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-037",
     "level": "franchise-league",
     "law_refs": [
-      "Law 21",
-      "Law 19"
+      "Law 28"
     ],
-    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
     "options": [
-      "Only boundary runs count",
-      "Dead ball",
-      "No ball plus boundary runs are scored",
-      "Dismiss the striker"
+      "Boundary four",
+      "Five penalty runs to the batting side",
+      "Play on",
+      "No ball"
     ],
-    "correct_answer": "No ball plus boundary runs are scored",
-    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Detached equipment used to field the ball is penalized. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "fielding"
   },
   {
     "id": "franchise-038",
     "level": "franchise-league",
     "law_refs": [
-      "Law 22",
-      "Law 38"
+      "Law 12"
     ],
-    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
     "options": [
-      "Only Wide stands",
-      "Dead ball",
-      "Wide stands and Run out may also stand",
-      "Only Run out stands"
+      "The ball must be delivered",
+      "The umpire may suspend play",
+      "The striker decides",
+      "Fielding captain decides"
     ],
-    "correct_answer": "Wide stands and Run out may also stand",
-    "explanation": "Run out can still occur from a Wide.",
+    "correct_answer": "The umpire may suspend play",
+    "explanation": "Safety and fitness for play remain with the umpires. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "combined-laws"
+    "scenario_type": "match-management"
   },
   {
     "id": "franchise-039",
     "level": "franchise-league",
     "law_refs": [
-      "Law 38"
+      "Law 32"
     ],
-    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Automatic warning",
-      "Out Run out if appealed",
-      "Out Stumped"
+      "Wide",
+      "Out Bowled",
+      "Not out without appeal",
+      "Dead ball only"
     ],
-    "correct_answer": "Out Run out if appealed",
-    "explanation": "This remains a run-out under the Laws.",
+    "correct_answer": "Out Bowled",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "run-out"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-040",
     "level": "franchise-league",
     "law_refs": [
-      "Law 21",
-      "Law 33"
+      "Law 41"
     ],
-    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "Dead ball",
-      "Not out Caught",
-      "Out Bowled"
+      "Change the innings",
+      "Apply unfair play sanctions",
+      "Ignore it",
+      "Award striker six runs only"
     ],
-    "correct_answer": "Not out Caught",
-    "explanation": "Caught is not a valid dismissal from a No ball.",
+    "correct_answer": "Apply unfair play sanctions",
+    "explanation": "Ball tampering is governed by the unfair play Law. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "unfair-play"
   },
   {
     "id": "franchise-041",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19"
+      "Law 20",
+      "Law 18"
     ],
-    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
     "options": [
+      "No ball",
+      "Dead ball; completed run may count",
       "Out Caught",
-      "Dead ball",
-      "Boundary scored; no catch can result from that contact",
-      "Play on with no runs"
+      "Automatic four"
     ],
-    "correct_answer": "Boundary scored; no catch can result from that contact",
-    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "correct_answer": "Dead ball; completed run may count",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "boundary"
+    "scenario_type": "dead-ball"
   },
   {
     "id": "franchise-042",
     "level": "franchise-league",
     "law_refs": [
-      "Law 20"
+      "Law 25"
     ],
-    "question": "In a franchise or league match, the ball becomes lodged in the wicket-keeper's clothing after the batters crossed once. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "No ball",
-      "Dead ball; count only what the Laws allow as completed",
-      "Automatic four"
+      "Absent hurt only",
+      "Retired not out",
+      "Retired out",
+      "Timed out"
     ],
-    "correct_answer": "Dead ball; count only what the Laws allow as completed",
-    "explanation": "Lodged-ball situations become dead immediately.",
+    "correct_answer": "Retired not out",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dead-ball"
+    "scenario_type": "batters-innings"
   },
   {
     "id": "franchise-043",
     "level": "franchise-league",
     "law_refs": [
-      "Law 37"
+      "Law 21",
+      "Law 38"
     ],
-    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
     "options": [
-      "Not out",
       "Dead ball",
-      "Out Obstructing the field",
-      "Out Hit wicket"
+      "No ball stands and Run out may also stand",
+      "Only No ball stands",
+      "Only Run out stands"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "correct_answer": "No ball stands and Run out may also stand",
+    "explanation": "Run out is still possible from a No ball. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "franchise-044",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19",
-      "Law 42"
+      "Law 22",
+      "Law 39"
     ],
-    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
     "options": [
-      "Cancel the boundary",
-      "Restart the over",
-      "Apply Law 42 in addition to the scoring event",
-      "Ignore the conduct"
+      "Dead ball",
+      "Wide stands and Stumped may also stand",
+      "Not out because it was a Wide",
+      "Only Wide stands"
     ],
-    "correct_answer": "Apply Law 42 in addition to the scoring event",
-    "explanation": "Conduct sanctions are separate from the scoring result.",
+    "correct_answer": "Wide stands and Stumped may also stand",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "conduct"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "franchise-045",
     "level": "franchise-league",
     "law_refs": [
-      "Law 40",
-      "Law 31"
+      "Law 19",
+      "Law 33"
     ],
-    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Automatic warning",
-      "Out Timed out if appealed",
-      "Dead ball"
+      "Dead ball only",
+      "Boundary scored",
+      "Out Caught",
+      "Play on"
     ],
-    "correct_answer": "Out Timed out if appealed",
-    "explanation": "The same Timed out Law applies at elite level.",
+    "correct_answer": "Boundary scored",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "timed-out"
+    "scenario_type": "boundary"
   },
   {
     "id": "franchise-046",
     "level": "franchise-league",
     "law_refs": [
-      "Law 39"
+      "Law 37"
     ],
-    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
     "options": [
-      "Out Run out only",
-      "No ball",
-      "Out Stumped if the other conditions are met",
-      "Not out"
+      "Dead ball",
+      "Out Obstructing the field",
+      "Not out",
+      "Out Hit the ball twice"
     ],
-    "correct_answer": "Out Stumped if the other conditions are met",
-    "explanation": "The distinction between Stumped and Run out matters here.",
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "obstruction"
   },
   {
     "id": "franchise-047",
     "level": "franchise-league",
     "law_refs": [
-      "Law 18",
-      "Law 38"
+      "Law 40"
     ],
-    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
     "options": [
-      "Both runs count if they crossed",
-      "Award boundary four",
-      "Only the completed run counts",
-      "No runs count"
+      "Award five penalty runs",
+      "Out Timed out",
+      "Not out",
+      "Dead ball"
     ],
-    "correct_answer": "Only the completed run counts",
-    "explanation": "Crossing does not equal completing a run.",
+    "correct_answer": "Out Timed out",
+    "explanation": "The time limit still applies once the previous wicket falls. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "timed-out"
   },
   {
     "id": "franchise-048",
     "level": "franchise-league",
     "law_refs": [
-      "Law 28"
+      "Law 35"
     ],
-    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
     "options": [
-      "Play on",
-      "No ball",
-      "Five penalty runs to the batting side",
-      "Dead ball only"
+      "Dead ball",
+      "Out Hit wicket may apply",
+      "Not out",
+      "Out Run out only"
     ],
-    "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
+    "correct_answer": "Out Hit wicket may apply",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "fielding"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-049",
     "level": "franchise-league",
     "law_refs": [
-      "Law 21",
-      "Law 19"
+      "Law 36"
     ],
-    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
     "options": [
-      "Only boundary runs count",
-      "Dead ball",
-      "No ball plus boundary runs are scored",
-      "Dismiss the striker"
+      "Wide",
+      "Out LBW",
+      "Not out LBW",
+      "Out Bowled"
     ],
-    "correct_answer": "No ball plus boundary runs are scored",
-    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "correct_answer": "Out LBW",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "lbw"
   },
   {
     "id": "franchise-050",
     "level": "franchise-league",
     "law_refs": [
-      "Law 22",
-      "Law 38"
+      "Law 34"
     ],
-    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
     "options": [
-      "Only Wide stands",
       "Dead ball",
-      "Wide stands and Run out may also stand",
-      "Only Run out stands"
+      "Not out",
+      "Out Hit the ball twice",
+      "Out Obstructing the field"
     ],
-    "correct_answer": "Wide stands and Run out may also stand",
-    "explanation": "Run out can still occur from a Wide.",
+    "correct_answer": "Not out",
+    "explanation": "The protective exception remains valid. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "combined-laws"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-051",
     "level": "franchise-league",
     "law_refs": [
-      "Law 38"
+      "Law 28"
     ],
-    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Automatic warning",
-      "Out Run out if appealed",
-      "Out Stumped"
+      "Boundary four",
+      "Five penalty runs to the batting side",
+      "Play on",
+      "No ball"
     ],
-    "correct_answer": "Out Run out if appealed",
-    "explanation": "This remains a run-out under the Laws.",
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Detached equipment used to field the ball is penalized. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "run-out"
+    "scenario_type": "fielding"
   },
   {
     "id": "franchise-052",
     "level": "franchise-league",
     "law_refs": [
-      "Law 21",
-      "Law 33"
+      "Law 12"
     ],
-    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "Dead ball",
-      "Not out Caught",
-      "Out Bowled"
+      "The ball must be delivered",
+      "The umpire may suspend play",
+      "The striker decides",
+      "Fielding captain decides"
     ],
-    "correct_answer": "Not out Caught",
-    "explanation": "Caught is not a valid dismissal from a No ball.",
+    "correct_answer": "The umpire may suspend play",
+    "explanation": "Safety and fitness for play remain with the umpires. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "match-management"
   },
   {
     "id": "franchise-053",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19"
+      "Law 32"
     ],
-    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "Dead ball",
-      "Boundary scored; no catch can result from that contact",
-      "Play on with no runs"
+      "Wide",
+      "Out Bowled",
+      "Not out without appeal",
+      "Dead ball only"
     ],
-    "correct_answer": "Boundary scored; no catch can result from that contact",
-    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "correct_answer": "Out Bowled",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "boundary"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-054",
     "level": "franchise-league",
     "law_refs": [
-      "Law 20"
+      "Law 41"
     ],
-    "question": "In a franchise or league match, the ball becomes lodged in the wicket-keeper's clothing after the batters crossed once. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "No ball",
-      "Dead ball; count only what the Laws allow as completed",
-      "Automatic four"
+      "Change the innings",
+      "Apply unfair play sanctions",
+      "Ignore it",
+      "Award striker six runs only"
     ],
-    "correct_answer": "Dead ball; count only what the Laws allow as completed",
-    "explanation": "Lodged-ball situations become dead immediately.",
+    "correct_answer": "Apply unfair play sanctions",
+    "explanation": "Ball tampering is governed by the unfair play Law. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dead-ball"
+    "scenario_type": "unfair-play"
   },
   {
     "id": "franchise-055",
     "level": "franchise-league",
     "law_refs": [
-      "Law 37"
+      "Law 20",
+      "Law 18"
     ],
-    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Dead ball",
-      "Out Obstructing the field",
-      "Out Hit wicket"
+      "No ball",
+      "Dead ball; completed run may count",
+      "Out Caught",
+      "Automatic four"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "correct_answer": "Dead ball; completed run may count",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "dead-ball"
   },
   {
     "id": "franchise-056",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19",
-      "Law 42"
+      "Law 25"
     ],
-    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
     "options": [
-      "Cancel the boundary",
-      "Restart the over",
-      "Apply Law 42 in addition to the scoring event",
-      "Ignore the conduct"
+      "Absent hurt only",
+      "Retired not out",
+      "Retired out",
+      "Timed out"
     ],
-    "correct_answer": "Apply Law 42 in addition to the scoring event",
-    "explanation": "Conduct sanctions are separate from the scoring result.",
+    "correct_answer": "Retired not out",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "conduct"
+    "scenario_type": "batters-innings"
   },
   {
     "id": "franchise-057",
     "level": "franchise-league",
     "law_refs": [
-      "Law 40",
-      "Law 31"
+      "Law 21",
+      "Law 38"
     ],
-    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Automatic warning",
-      "Out Timed out if appealed",
-      "Dead ball"
+      "Dead ball",
+      "No ball stands and Run out may also stand",
+      "Only No ball stands",
+      "Only Run out stands"
     ],
-    "correct_answer": "Out Timed out if appealed",
-    "explanation": "The same Timed out Law applies at elite level.",
+    "correct_answer": "No ball stands and Run out may also stand",
+    "explanation": "Run out is still possible from a No ball. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "timed-out"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "franchise-058",
     "level": "franchise-league",
     "law_refs": [
+      "Law 22",
       "Law 39"
     ],
-    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
     "options": [
-      "Out Run out only",
-      "No ball",
-      "Out Stumped if the other conditions are met",
-      "Not out"
+      "Dead ball",
+      "Wide stands and Stumped may also stand",
+      "Not out because it was a Wide",
+      "Only Wide stands"
     ],
-    "correct_answer": "Out Stumped if the other conditions are met",
-    "explanation": "The distinction between Stumped and Run out matters here.",
+    "correct_answer": "Wide stands and Stumped may also stand",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "franchise-059",
     "level": "franchise-league",
     "law_refs": [
-      "Law 18",
-      "Law 38"
+      "Law 19",
+      "Law 33"
     ],
-    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
     "options": [
-      "Both runs count if they crossed",
-      "Award boundary four",
-      "Only the completed run counts",
-      "No runs count"
+      "Dead ball only",
+      "Boundary scored",
+      "Out Caught",
+      "Play on"
     ],
-    "correct_answer": "Only the completed run counts",
-    "explanation": "Crossing does not equal completing a run.",
+    "correct_answer": "Boundary scored",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "boundary"
   },
   {
     "id": "franchise-060",
     "level": "franchise-league",
     "law_refs": [
-      "Law 28"
+      "Law 37"
     ],
-    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
     "options": [
-      "Play on",
-      "No ball",
-      "Five penalty runs to the batting side",
-      "Dead ball only"
+      "Dead ball",
+      "Out Obstructing the field",
+      "Not out",
+      "Out Hit the ball twice"
     ],
-    "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "fielding"
+    "scenario_type": "obstruction"
   },
   {
     "id": "franchise-061",
     "level": "franchise-league",
     "law_refs": [
-      "Law 21",
-      "Law 19"
+      "Law 40"
     ],
-    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
     "options": [
-      "Only boundary runs count",
-      "Dead ball",
-      "No ball plus boundary runs are scored",
-      "Dismiss the striker"
+      "Award five penalty runs",
+      "Out Timed out",
+      "Not out",
+      "Dead ball"
     ],
-    "correct_answer": "No ball plus boundary runs are scored",
-    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "correct_answer": "Out Timed out",
+    "explanation": "The time limit still applies once the previous wicket falls. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "timed-out"
   },
   {
     "id": "franchise-062",
     "level": "franchise-league",
     "law_refs": [
-      "Law 22",
-      "Law 38"
+      "Law 35"
     ],
-    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
     "options": [
-      "Only Wide stands",
       "Dead ball",
-      "Wide stands and Run out may also stand",
-      "Only Run out stands"
+      "Out Hit wicket may apply",
+      "Not out",
+      "Out Run out only"
     ],
-    "correct_answer": "Wide stands and Run out may also stand",
-    "explanation": "Run out can still occur from a Wide.",
+    "correct_answer": "Out Hit wicket may apply",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "combined-laws"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-063",
     "level": "franchise-league",
     "law_refs": [
-      "Law 38"
+      "Law 36"
     ],
-    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Automatic warning",
-      "Out Run out if appealed",
-      "Out Stumped"
+      "Wide",
+      "Out LBW",
+      "Not out LBW",
+      "Out Bowled"
     ],
-    "correct_answer": "Out Run out if appealed",
-    "explanation": "This remains a run-out under the Laws.",
+    "correct_answer": "Out LBW",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "run-out"
+    "scenario_type": "lbw"
   },
   {
     "id": "franchise-064",
     "level": "franchise-league",
     "law_refs": [
-      "Law 21",
-      "Law 33"
+      "Law 34"
     ],
-    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
     "options": [
-      "Out Caught",
       "Dead ball",
-      "Not out Caught",
-      "Out Bowled"
+      "Not out",
+      "Out Hit the ball twice",
+      "Out Obstructing the field"
     ],
-    "correct_answer": "Not out Caught",
-    "explanation": "Caught is not a valid dismissal from a No ball.",
+    "correct_answer": "Not out",
+    "explanation": "The protective exception remains valid. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -1203,221 +1296,219 @@
     "id": "franchise-065",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19"
+      "Law 28"
     ],
-    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "Dead ball",
-      "Boundary scored; no catch can result from that contact",
-      "Play on with no runs"
+      "Boundary four",
+      "Five penalty runs to the batting side",
+      "Play on",
+      "No ball"
     ],
-    "correct_answer": "Boundary scored; no catch can result from that contact",
-    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Detached equipment used to field the ball is penalized. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "boundary"
+    "scenario_type": "fielding"
   },
   {
     "id": "franchise-066",
     "level": "franchise-league",
     "law_refs": [
-      "Law 20"
+      "Law 12"
     ],
-    "question": "In a franchise or league match, the ball becomes lodged in the wicket-keeper's clothing after the batters crossed once. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "No ball",
-      "Dead ball; count only what the Laws allow as completed",
-      "Automatic four"
+      "The ball must be delivered",
+      "The umpire may suspend play",
+      "The striker decides",
+      "Fielding captain decides"
     ],
-    "correct_answer": "Dead ball; count only what the Laws allow as completed",
-    "explanation": "Lodged-ball situations become dead immediately.",
+    "correct_answer": "The umpire may suspend play",
+    "explanation": "Safety and fitness for play remain with the umpires. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dead-ball"
+    "scenario_type": "match-management"
   },
   {
     "id": "franchise-067",
     "level": "franchise-league",
     "law_refs": [
-      "Law 37"
+      "Law 32"
     ],
-    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Dead ball",
-      "Out Obstructing the field",
-      "Out Hit wicket"
+      "Wide",
+      "Out Bowled",
+      "Not out without appeal",
+      "Dead ball only"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "correct_answer": "Out Bowled",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-068",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19",
-      "Law 42"
+      "Law 41"
     ],
-    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
     "options": [
-      "Cancel the boundary",
-      "Restart the over",
-      "Apply Law 42 in addition to the scoring event",
-      "Ignore the conduct"
+      "Change the innings",
+      "Apply unfair play sanctions",
+      "Ignore it",
+      "Award striker six runs only"
     ],
-    "correct_answer": "Apply Law 42 in addition to the scoring event",
-    "explanation": "Conduct sanctions are separate from the scoring result.",
+    "correct_answer": "Apply unfair play sanctions",
+    "explanation": "Ball tampering is governed by the unfair play Law. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "conduct"
+    "scenario_type": "unfair-play"
   },
   {
     "id": "franchise-069",
     "level": "franchise-league",
     "law_refs": [
-      "Law 40",
-      "Law 31"
+      "Law 20",
+      "Law 18"
     ],
-    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Automatic warning",
-      "Out Timed out if appealed",
-      "Dead ball"
+      "No ball",
+      "Dead ball; completed run may count",
+      "Out Caught",
+      "Automatic four"
     ],
-    "correct_answer": "Out Timed out if appealed",
-    "explanation": "The same Timed out Law applies at elite level.",
+    "correct_answer": "Dead ball; completed run may count",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "timed-out"
+    "scenario_type": "dead-ball"
   },
   {
     "id": "franchise-070",
     "level": "franchise-league",
     "law_refs": [
-      "Law 39"
+      "Law 25"
     ],
-    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
     "options": [
-      "Out Run out only",
-      "No ball",
-      "Out Stumped if the other conditions are met",
-      "Not out"
+      "Absent hurt only",
+      "Retired not out",
+      "Retired out",
+      "Timed out"
     ],
-    "correct_answer": "Out Stumped if the other conditions are met",
-    "explanation": "The distinction between Stumped and Run out matters here.",
+    "correct_answer": "Retired not out",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "batters-innings"
   },
   {
     "id": "franchise-071",
     "level": "franchise-league",
     "law_refs": [
-      "Law 18",
+      "Law 21",
       "Law 38"
     ],
-    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
     "options": [
-      "Both runs count if they crossed",
-      "Award boundary four",
-      "Only the completed run counts",
-      "No runs count"
+      "Dead ball",
+      "No ball stands and Run out may also stand",
+      "Only No ball stands",
+      "Only Run out stands"
     ],
-    "correct_answer": "Only the completed run counts",
-    "explanation": "Crossing does not equal completing a run.",
+    "correct_answer": "No ball stands and Run out may also stand",
+    "explanation": "Run out is still possible from a No ball. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "franchise-072",
     "level": "franchise-league",
     "law_refs": [
-      "Law 28"
+      "Law 22",
+      "Law 39"
     ],
-    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
     "options": [
-      "Play on",
-      "No ball",
-      "Five penalty runs to the batting side",
-      "Dead ball only"
+      "Dead ball",
+      "Wide stands and Stumped may also stand",
+      "Not out because it was a Wide",
+      "Only Wide stands"
     ],
-    "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
+    "correct_answer": "Wide stands and Stumped may also stand",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "fielding"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "franchise-073",
     "level": "franchise-league",
     "law_refs": [
-      "Law 21",
-      "Law 19"
+      "Law 19",
+      "Law 33"
     ],
-    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
     "options": [
-      "Only boundary runs count",
-      "Dead ball",
-      "No ball plus boundary runs are scored",
-      "Dismiss the striker"
+      "Dead ball only",
+      "Boundary scored",
+      "Out Caught",
+      "Play on"
     ],
-    "correct_answer": "No ball plus boundary runs are scored",
-    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "correct_answer": "Boundary scored",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "boundary"
   },
   {
     "id": "franchise-074",
     "level": "franchise-league",
     "law_refs": [
-      "Law 22",
-      "Law 38"
+      "Law 37"
     ],
-    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
     "options": [
-      "Only Wide stands",
       "Dead ball",
-      "Wide stands and Run out may also stand",
-      "Only Run out stands"
+      "Out Obstructing the field",
+      "Not out",
+      "Out Hit the ball twice"
     ],
-    "correct_answer": "Wide stands and Run out may also stand",
-    "explanation": "Run out can still occur from a Wide.",
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "combined-laws"
+    "scenario_type": "obstruction"
   },
   {
     "id": "franchise-075",
     "level": "franchise-league",
     "law_refs": [
-      "Law 38"
+      "Law 40"
     ],
-    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
     "options": [
+      "Award five penalty runs",
+      "Out Timed out",
       "Not out",
-      "Automatic warning",
-      "Out Run out if appealed",
-      "Out Stumped"
+      "Dead ball"
     ],
-    "correct_answer": "Out Run out if appealed",
-    "explanation": "This remains a run-out under the Laws.",
+    "correct_answer": "Out Timed out",
+    "explanation": "The time limit still applies once the previous wicket falls. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "run-out"
+    "scenario_type": "timed-out"
   },
   {
     "id": "franchise-076",
     "level": "franchise-league",
     "law_refs": [
-      "Law 21",
-      "Law 33"
+      "Law 35"
     ],
-    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
     "options": [
-      "Out Caught",
       "Dead ball",
-      "Not out Caught",
-      "Out Bowled"
+      "Out Hit wicket may apply",
+      "Not out",
+      "Out Run out only"
     ],
-    "correct_answer": "Not out Caught",
-    "explanation": "Caught is not a valid dismissal from a No ball.",
+    "correct_answer": "Out Hit wicket may apply",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -1425,184 +1516,182 @@
     "id": "franchise-077",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19"
+      "Law 36"
     ],
-    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "Dead ball",
-      "Boundary scored; no catch can result from that contact",
-      "Play on with no runs"
+      "Wide",
+      "Out LBW",
+      "Not out LBW",
+      "Out Bowled"
     ],
-    "correct_answer": "Boundary scored; no catch can result from that contact",
-    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "correct_answer": "Out LBW",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "boundary"
+    "scenario_type": "lbw"
   },
   {
     "id": "franchise-078",
     "level": "franchise-league",
     "law_refs": [
-      "Law 20"
+      "Law 34"
     ],
-    "question": "In a franchise or league match, the ball becomes lodged in the wicket-keeper's clothing after the batters crossed once. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "No ball",
-      "Dead ball; count only what the Laws allow as completed",
-      "Automatic four"
+      "Dead ball",
+      "Not out",
+      "Out Hit the ball twice",
+      "Out Obstructing the field"
     ],
-    "correct_answer": "Dead ball; count only what the Laws allow as completed",
-    "explanation": "Lodged-ball situations become dead immediately.",
+    "correct_answer": "Not out",
+    "explanation": "The protective exception remains valid. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dead-ball"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-079",
     "level": "franchise-league",
     "law_refs": [
-      "Law 37"
+      "Law 28"
     ],
-    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Dead ball",
-      "Out Obstructing the field",
-      "Out Hit wicket"
+      "Boundary four",
+      "Five penalty runs to the batting side",
+      "Play on",
+      "No ball"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Detached equipment used to field the ball is penalized. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "fielding"
   },
   {
     "id": "franchise-080",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19",
-      "Law 42"
+      "Law 12"
     ],
-    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
     "options": [
-      "Cancel the boundary",
-      "Restart the over",
-      "Apply Law 42 in addition to the scoring event",
-      "Ignore the conduct"
+      "The ball must be delivered",
+      "The umpire may suspend play",
+      "The striker decides",
+      "Fielding captain decides"
     ],
-    "correct_answer": "Apply Law 42 in addition to the scoring event",
-    "explanation": "Conduct sanctions are separate from the scoring result.",
+    "correct_answer": "The umpire may suspend play",
+    "explanation": "Safety and fitness for play remain with the umpires. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "conduct"
+    "scenario_type": "match-management"
   },
   {
     "id": "franchise-081",
     "level": "franchise-league",
     "law_refs": [
-      "Law 40",
-      "Law 31"
+      "Law 32"
     ],
-    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Automatic warning",
-      "Out Timed out if appealed",
-      "Dead ball"
+      "Wide",
+      "Out Bowled",
+      "Not out without appeal",
+      "Dead ball only"
     ],
-    "correct_answer": "Out Timed out if appealed",
-    "explanation": "The same Timed out Law applies at elite level.",
+    "correct_answer": "Out Bowled",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "timed-out"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-082",
     "level": "franchise-league",
     "law_refs": [
-      "Law 39"
+      "Law 41"
     ],
-    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
     "options": [
-      "Out Run out only",
-      "No ball",
-      "Out Stumped if the other conditions are met",
-      "Not out"
+      "Change the innings",
+      "Apply unfair play sanctions",
+      "Ignore it",
+      "Award striker six runs only"
     ],
-    "correct_answer": "Out Stumped if the other conditions are met",
-    "explanation": "The distinction between Stumped and Run out matters here.",
+    "correct_answer": "Apply unfair play sanctions",
+    "explanation": "Ball tampering is governed by the unfair play Law. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "unfair-play"
   },
   {
     "id": "franchise-083",
     "level": "franchise-league",
     "law_refs": [
-      "Law 18",
-      "Law 38"
+      "Law 20",
+      "Law 18"
     ],
-    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
     "options": [
-      "Both runs count if they crossed",
-      "Award boundary four",
-      "Only the completed run counts",
-      "No runs count"
+      "No ball",
+      "Dead ball; completed run may count",
+      "Out Caught",
+      "Automatic four"
     ],
-    "correct_answer": "Only the completed run counts",
-    "explanation": "Crossing does not equal completing a run.",
+    "correct_answer": "Dead ball; completed run may count",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "dead-ball"
   },
   {
     "id": "franchise-084",
     "level": "franchise-league",
     "law_refs": [
-      "Law 28"
+      "Law 25"
     ],
-    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
     "options": [
-      "Play on",
-      "No ball",
-      "Five penalty runs to the batting side",
-      "Dead ball only"
+      "Absent hurt only",
+      "Retired not out",
+      "Retired out",
+      "Timed out"
     ],
-    "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
+    "correct_answer": "Retired not out",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "fielding"
+    "scenario_type": "batters-innings"
   },
   {
     "id": "franchise-085",
     "level": "franchise-league",
     "law_refs": [
       "Law 21",
-      "Law 19"
+      "Law 38"
     ],
-    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
     "options": [
-      "Only boundary runs count",
       "Dead ball",
-      "No ball plus boundary runs are scored",
-      "Dismiss the striker"
+      "No ball stands and Run out may also stand",
+      "Only No ball stands",
+      "Only Run out stands"
     ],
-    "correct_answer": "No ball plus boundary runs are scored",
-    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "correct_answer": "No ball stands and Run out may also stand",
+    "explanation": "Run out is still possible from a No ball. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "franchise-086",
     "level": "franchise-league",
     "law_refs": [
       "Law 22",
-      "Law 38"
+      "Law 39"
     ],
-    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
     "options": [
-      "Only Wide stands",
       "Dead ball",
-      "Wide stands and Run out may also stand",
-      "Only Run out stands"
+      "Wide stands and Stumped may also stand",
+      "Not out because it was a Wide",
+      "Only Wide stands"
     ],
-    "correct_answer": "Wide stands and Run out may also stand",
-    "explanation": "Run out can still occur from a Wide.",
+    "correct_answer": "Wide stands and Stumped may also stand",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -1610,276 +1699,274 @@
     "id": "franchise-087",
     "level": "franchise-league",
     "law_refs": [
-      "Law 38"
+      "Law 19",
+      "Law 33"
     ],
-    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Automatic warning",
-      "Out Run out if appealed",
-      "Out Stumped"
+      "Dead ball only",
+      "Boundary scored",
+      "Out Caught",
+      "Play on"
     ],
-    "correct_answer": "Out Run out if appealed",
-    "explanation": "This remains a run-out under the Laws.",
+    "correct_answer": "Boundary scored",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "run-out"
+    "scenario_type": "boundary"
   },
   {
     "id": "franchise-088",
     "level": "franchise-league",
     "law_refs": [
-      "Law 21",
-      "Law 33"
+      "Law 37"
     ],
-    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
     "options": [
-      "Out Caught",
       "Dead ball",
-      "Not out Caught",
-      "Out Bowled"
+      "Out Obstructing the field",
+      "Not out",
+      "Out Hit the ball twice"
     ],
-    "correct_answer": "Not out Caught",
-    "explanation": "Caught is not a valid dismissal from a No ball.",
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "obstruction"
   },
   {
     "id": "franchise-089",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19"
+      "Law 40"
     ],
-    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "Dead ball",
-      "Boundary scored; no catch can result from that contact",
-      "Play on with no runs"
+      "Award five penalty runs",
+      "Out Timed out",
+      "Not out",
+      "Dead ball"
     ],
-    "correct_answer": "Boundary scored; no catch can result from that contact",
-    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "correct_answer": "Out Timed out",
+    "explanation": "The time limit still applies once the previous wicket falls. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "boundary"
+    "scenario_type": "timed-out"
   },
   {
     "id": "franchise-090",
     "level": "franchise-league",
     "law_refs": [
-      "Law 20"
+      "Law 35"
     ],
-    "question": "In a franchise or league match, the ball becomes lodged in the wicket-keeper's clothing after the batters crossed once. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "No ball",
-      "Dead ball; count only what the Laws allow as completed",
-      "Automatic four"
+      "Dead ball",
+      "Out Hit wicket may apply",
+      "Not out",
+      "Out Run out only"
     ],
-    "correct_answer": "Dead ball; count only what the Laws allow as completed",
-    "explanation": "Lodged-ball situations become dead immediately.",
+    "correct_answer": "Out Hit wicket may apply",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dead-ball"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-091",
     "level": "franchise-league",
     "law_refs": [
-      "Law 37"
+      "Law 36"
     ],
-    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Dead ball",
-      "Out Obstructing the field",
-      "Out Hit wicket"
+      "Wide",
+      "Out LBW",
+      "Not out LBW",
+      "Out Bowled"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "correct_answer": "Out LBW",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "lbw"
   },
   {
     "id": "franchise-092",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19",
-      "Law 42"
+      "Law 34"
     ],
-    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
     "options": [
-      "Cancel the boundary",
-      "Restart the over",
-      "Apply Law 42 in addition to the scoring event",
-      "Ignore the conduct"
+      "Dead ball",
+      "Not out",
+      "Out Hit the ball twice",
+      "Out Obstructing the field"
     ],
-    "correct_answer": "Apply Law 42 in addition to the scoring event",
-    "explanation": "Conduct sanctions are separate from the scoring result.",
+    "correct_answer": "Not out",
+    "explanation": "The protective exception remains valid. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "conduct"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-093",
     "level": "franchise-league",
     "law_refs": [
-      "Law 40",
-      "Law 31"
+      "Law 28"
     ],
-    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Automatic warning",
-      "Out Timed out if appealed",
-      "Dead ball"
+      "Boundary four",
+      "Five penalty runs to the batting side",
+      "Play on",
+      "No ball"
     ],
-    "correct_answer": "Out Timed out if appealed",
-    "explanation": "The same Timed out Law applies at elite level.",
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Detached equipment used to field the ball is penalized. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "timed-out"
+    "scenario_type": "fielding"
   },
   {
     "id": "franchise-094",
     "level": "franchise-league",
     "law_refs": [
-      "Law 39"
+      "Law 12"
     ],
-    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
     "options": [
-      "Out Run out only",
-      "No ball",
-      "Out Stumped if the other conditions are met",
-      "Not out"
+      "The ball must be delivered",
+      "The umpire may suspend play",
+      "The striker decides",
+      "Fielding captain decides"
     ],
-    "correct_answer": "Out Stumped if the other conditions are met",
-    "explanation": "The distinction between Stumped and Run out matters here.",
+    "correct_answer": "The umpire may suspend play",
+    "explanation": "Safety and fitness for play remain with the umpires. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "match-management"
   },
   {
     "id": "franchise-095",
     "level": "franchise-league",
     "law_refs": [
-      "Law 18",
-      "Law 38"
+      "Law 32"
     ],
-    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
     "options": [
-      "Both runs count if they crossed",
-      "Award boundary four",
-      "Only the completed run counts",
-      "No runs count"
+      "Wide",
+      "Out Bowled",
+      "Not out without appeal",
+      "Dead ball only"
     ],
-    "correct_answer": "Only the completed run counts",
-    "explanation": "Crossing does not equal completing a run.",
+    "correct_answer": "Out Bowled",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-096",
     "level": "franchise-league",
     "law_refs": [
-      "Law 28"
+      "Law 41"
     ],
-    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
     "options": [
-      "Play on",
-      "No ball",
-      "Five penalty runs to the batting side",
-      "Dead ball only"
+      "Change the innings",
+      "Apply unfair play sanctions",
+      "Ignore it",
+      "Award striker six runs only"
     ],
-    "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
+    "correct_answer": "Apply unfair play sanctions",
+    "explanation": "Ball tampering is governed by the unfair play Law. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "fielding"
+    "scenario_type": "unfair-play"
   },
   {
     "id": "franchise-097",
     "level": "franchise-league",
     "law_refs": [
-      "Law 21",
-      "Law 19"
+      "Law 20",
+      "Law 18"
     ],
-    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
     "options": [
-      "Only boundary runs count",
-      "Dead ball",
-      "No ball plus boundary runs are scored",
-      "Dismiss the striker"
+      "No ball",
+      "Dead ball; completed run may count",
+      "Out Caught",
+      "Automatic four"
     ],
-    "correct_answer": "No ball plus boundary runs are scored",
-    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "correct_answer": "Dead ball; completed run may count",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "dead-ball"
   },
   {
     "id": "franchise-098",
     "level": "franchise-league",
     "law_refs": [
-      "Law 22",
-      "Law 38"
+      "Law 25"
     ],
-    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
     "options": [
-      "Only Wide stands",
-      "Dead ball",
-      "Wide stands and Run out may also stand",
-      "Only Run out stands"
+      "Absent hurt only",
+      "Retired not out",
+      "Retired out",
+      "Timed out"
     ],
-    "correct_answer": "Wide stands and Run out may also stand",
-    "explanation": "Run out can still occur from a Wide.",
+    "correct_answer": "Retired not out",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "combined-laws"
+    "scenario_type": "batters-innings"
   },
   {
     "id": "franchise-099",
     "level": "franchise-league",
     "law_refs": [
+      "Law 21",
       "Law 38"
     ],
-    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Automatic warning",
-      "Out Run out if appealed",
-      "Out Stumped"
+      "Dead ball",
+      "No ball stands and Run out may also stand",
+      "Only No ball stands",
+      "Only Run out stands"
     ],
-    "correct_answer": "Out Run out if appealed",
-    "explanation": "This remains a run-out under the Laws.",
+    "correct_answer": "No ball stands and Run out may also stand",
+    "explanation": "Run out is still possible from a No ball. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "run-out"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "franchise-100",
     "level": "franchise-league",
     "law_refs": [
-      "Law 21",
-      "Law 33"
+      "Law 22",
+      "Law 39"
     ],
-    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
     "options": [
-      "Out Caught",
       "Dead ball",
-      "Not out Caught",
-      "Out Bowled"
+      "Wide stands and Stumped may also stand",
+      "Not out because it was a Wide",
+      "Only Wide stands"
     ],
-    "correct_answer": "Not out Caught",
-    "explanation": "Caught is not a valid dismissal from a No ball.",
+    "correct_answer": "Wide stands and Stumped may also stand",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "franchise-101",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19"
+      "Law 19",
+      "Law 33"
     ],
-    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
     "options": [
+      "Dead ball only",
+      "Boundary scored",
       "Out Caught",
-      "Dead ball",
-      "Boundary scored; no catch can result from that contact",
-      "Play on with no runs"
+      "Play on"
     ],
-    "correct_answer": "Boundary scored; no catch can result from that contact",
-    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "correct_answer": "Boundary scored",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "boundary"
   },
@@ -1887,91 +1974,89 @@
     "id": "franchise-102",
     "level": "franchise-league",
     "law_refs": [
-      "Law 20"
+      "Law 37"
     ],
-    "question": "In a franchise or league match, the ball becomes lodged in the wicket-keeper's clothing after the batters crossed once. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "No ball",
-      "Dead ball; count only what the Laws allow as completed",
-      "Automatic four"
+      "Dead ball",
+      "Out Obstructing the field",
+      "Not out",
+      "Out Hit the ball twice"
     ],
-    "correct_answer": "Dead ball; count only what the Laws allow as completed",
-    "explanation": "Lodged-ball situations become dead immediately.",
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dead-ball"
+    "scenario_type": "obstruction"
   },
   {
     "id": "franchise-103",
     "level": "franchise-league",
     "law_refs": [
-      "Law 37"
+      "Law 40"
     ],
-    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
     "options": [
+      "Award five penalty runs",
+      "Out Timed out",
       "Not out",
-      "Dead ball",
-      "Out Obstructing the field",
-      "Out Hit wicket"
+      "Dead ball"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "correct_answer": "Out Timed out",
+    "explanation": "The time limit still applies once the previous wicket falls. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "timed-out"
   },
   {
     "id": "franchise-104",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19",
-      "Law 42"
+      "Law 35"
     ],
-    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
     "options": [
-      "Cancel the boundary",
-      "Restart the over",
-      "Apply Law 42 in addition to the scoring event",
-      "Ignore the conduct"
+      "Dead ball",
+      "Out Hit wicket may apply",
+      "Not out",
+      "Out Run out only"
     ],
-    "correct_answer": "Apply Law 42 in addition to the scoring event",
-    "explanation": "Conduct sanctions are separate from the scoring result.",
+    "correct_answer": "Out Hit wicket may apply",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "conduct"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-105",
     "level": "franchise-league",
     "law_refs": [
-      "Law 40",
-      "Law 31"
+      "Law 36"
     ],
-    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Automatic warning",
-      "Out Timed out if appealed",
-      "Dead ball"
+      "Wide",
+      "Out LBW",
+      "Not out LBW",
+      "Out Bowled"
     ],
-    "correct_answer": "Out Timed out if appealed",
-    "explanation": "The same Timed out Law applies at elite level.",
+    "correct_answer": "Out LBW",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "timed-out"
+    "scenario_type": "lbw"
   },
   {
     "id": "franchise-106",
     "level": "franchise-league",
     "law_refs": [
-      "Law 39"
+      "Law 34"
     ],
-    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
     "options": [
-      "Out Run out only",
-      "No ball",
-      "Out Stumped if the other conditions are met",
-      "Not out"
+      "Dead ball",
+      "Not out",
+      "Out Hit the ball twice",
+      "Out Obstructing the field"
     ],
-    "correct_answer": "Out Stumped if the other conditions are met",
-    "explanation": "The distinction between Stumped and Run out matters here.",
+    "correct_answer": "Not out",
+    "explanation": "The protective exception remains valid. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -1979,203 +2064,201 @@
     "id": "franchise-107",
     "level": "franchise-league",
     "law_refs": [
-      "Law 18",
-      "Law 38"
+      "Law 28"
     ],
-    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
     "options": [
-      "Both runs count if they crossed",
-      "Award boundary four",
-      "Only the completed run counts",
-      "No runs count"
+      "Boundary four",
+      "Five penalty runs to the batting side",
+      "Play on",
+      "No ball"
     ],
-    "correct_answer": "Only the completed run counts",
-    "explanation": "Crossing does not equal completing a run.",
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Detached equipment used to field the ball is penalized. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "fielding"
   },
   {
     "id": "franchise-108",
     "level": "franchise-league",
     "law_refs": [
-      "Law 28"
+      "Law 12"
     ],
-    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
     "options": [
-      "Play on",
-      "No ball",
-      "Five penalty runs to the batting side",
-      "Dead ball only"
+      "The ball must be delivered",
+      "The umpire may suspend play",
+      "The striker decides",
+      "Fielding captain decides"
     ],
-    "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
+    "correct_answer": "The umpire may suspend play",
+    "explanation": "Safety and fitness for play remain with the umpires. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "fielding"
+    "scenario_type": "match-management"
   },
   {
     "id": "franchise-109",
     "level": "franchise-league",
     "law_refs": [
-      "Law 21",
-      "Law 19"
+      "Law 32"
     ],
-    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
     "options": [
-      "Only boundary runs count",
-      "Dead ball",
-      "No ball plus boundary runs are scored",
-      "Dismiss the striker"
+      "Wide",
+      "Out Bowled",
+      "Not out without appeal",
+      "Dead ball only"
     ],
-    "correct_answer": "No ball plus boundary runs are scored",
-    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "correct_answer": "Out Bowled",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-110",
     "level": "franchise-league",
     "law_refs": [
-      "Law 22",
-      "Law 38"
+      "Law 41"
     ],
-    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
     "options": [
-      "Only Wide stands",
-      "Dead ball",
-      "Wide stands and Run out may also stand",
-      "Only Run out stands"
+      "Change the innings",
+      "Apply unfair play sanctions",
+      "Ignore it",
+      "Award striker six runs only"
     ],
-    "correct_answer": "Wide stands and Run out may also stand",
-    "explanation": "Run out can still occur from a Wide.",
+    "correct_answer": "Apply unfair play sanctions",
+    "explanation": "Ball tampering is governed by the unfair play Law. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "combined-laws"
+    "scenario_type": "unfair-play"
   },
   {
     "id": "franchise-111",
     "level": "franchise-league",
     "law_refs": [
-      "Law 38"
+      "Law 20",
+      "Law 18"
     ],
-    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Automatic warning",
-      "Out Run out if appealed",
-      "Out Stumped"
+      "No ball",
+      "Dead ball; completed run may count",
+      "Out Caught",
+      "Automatic four"
     ],
-    "correct_answer": "Out Run out if appealed",
-    "explanation": "This remains a run-out under the Laws.",
+    "correct_answer": "Dead ball; completed run may count",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "run-out"
+    "scenario_type": "dead-ball"
   },
   {
     "id": "franchise-112",
     "level": "franchise-league",
     "law_refs": [
-      "Law 21",
-      "Law 33"
+      "Law 25"
     ],
-    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "Dead ball",
-      "Not out Caught",
-      "Out Bowled"
+      "Absent hurt only",
+      "Retired not out",
+      "Retired out",
+      "Timed out"
     ],
-    "correct_answer": "Not out Caught",
-    "explanation": "Caught is not a valid dismissal from a No ball.",
+    "correct_answer": "Retired not out",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "batters-innings"
   },
   {
     "id": "franchise-113",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19"
+      "Law 21",
+      "Law 38"
     ],
-    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
     "options": [
-      "Out Caught",
       "Dead ball",
-      "Boundary scored; no catch can result from that contact",
-      "Play on with no runs"
+      "No ball stands and Run out may also stand",
+      "Only No ball stands",
+      "Only Run out stands"
     ],
-    "correct_answer": "Boundary scored; no catch can result from that contact",
-    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "correct_answer": "No ball stands and Run out may also stand",
+    "explanation": "Run out is still possible from a No ball. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "boundary"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "franchise-114",
     "level": "franchise-league",
     "law_refs": [
-      "Law 20"
+      "Law 22",
+      "Law 39"
     ],
-    "question": "In a franchise or league match, the ball becomes lodged in the wicket-keeper's clothing after the batters crossed once. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "No ball",
-      "Dead ball; count only what the Laws allow as completed",
-      "Automatic four"
+      "Dead ball",
+      "Wide stands and Stumped may also stand",
+      "Not out because it was a Wide",
+      "Only Wide stands"
     ],
-    "correct_answer": "Dead ball; count only what the Laws allow as completed",
-    "explanation": "Lodged-ball situations become dead immediately.",
+    "correct_answer": "Wide stands and Stumped may also stand",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dead-ball"
+    "scenario_type": "combined-laws"
   },
   {
     "id": "franchise-115",
     "level": "franchise-league",
     "law_refs": [
-      "Law 37"
+      "Law 19",
+      "Law 33"
     ],
-    "question": "In a franchise or league match, a batter deliberately uses words to distract a fielder's throw. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Dead ball",
-      "Out Obstructing the field",
-      "Out Hit wicket"
+      "Dead ball only",
+      "Boundary scored",
+      "Out Caught",
+      "Play on"
     ],
-    "correct_answer": "Out Obstructing the field",
-    "explanation": "Wilful verbal distraction can amount to obstructing the field.",
+    "correct_answer": "Boundary scored",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "obstruction"
+    "scenario_type": "boundary"
   },
   {
     "id": "franchise-116",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19",
-      "Law 42"
+      "Law 37"
     ],
-    "question": "In a franchise or league match, a player commits a serious conduct breach after a boundary is scored. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
     "options": [
-      "Cancel the boundary",
-      "Restart the over",
-      "Apply Law 42 in addition to the scoring event",
-      "Ignore the conduct"
+      "Dead ball",
+      "Out Obstructing the field",
+      "Not out",
+      "Out Hit the ball twice"
     ],
-    "correct_answer": "Apply Law 42 in addition to the scoring event",
-    "explanation": "Conduct sanctions are separate from the scoring result.",
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "conduct"
+    "scenario_type": "obstruction"
   },
   {
     "id": "franchise-117",
     "level": "franchise-league",
     "law_refs": [
-      "Law 40",
-      "Law 31"
+      "Law 40"
     ],
-    "question": "In a franchise or league match, the incoming batter fails to be ready in time after a wicket in a fast-paced match. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
     "options": [
+      "Award five penalty runs",
+      "Out Timed out",
       "Not out",
-      "Automatic warning",
-      "Out Timed out if appealed",
       "Dead ball"
     ],
-    "correct_answer": "Out Timed out if appealed",
-    "explanation": "The same Timed out Law applies at elite level.",
+    "correct_answer": "Out Timed out",
+    "explanation": "The time limit still applies once the previous wicket falls. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "timed-out"
   },
@@ -2183,17 +2266,17 @@
     "id": "franchise-118",
     "level": "franchise-league",
     "law_refs": [
-      "Law 39"
+      "Law 35"
     ],
-    "question": "In a franchise or league match, the striker is out of the crease from a fair ball, not running, and the keeper breaks the wicket. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
     "options": [
-      "Out Run out only",
-      "No ball",
-      "Out Stumped if the other conditions are met",
-      "Not out"
+      "Dead ball",
+      "Out Hit wicket may apply",
+      "Not out",
+      "Out Run out only"
     ],
-    "correct_answer": "Out Stumped if the other conditions are met",
-    "explanation": "The distinction between Stumped and Run out matters here.",
+    "correct_answer": "Out Hit wicket may apply",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -2201,130 +2284,127 @@
     "id": "franchise-119",
     "level": "franchise-league",
     "law_refs": [
-      "Law 18",
-      "Law 38"
+      "Law 36"
     ],
-    "question": "In a franchise or league match, the batters complete one run and then attempt a second on which a wicket falls. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
     "options": [
-      "Both runs count if they crossed",
-      "Award boundary four",
-      "Only the completed run counts",
-      "No runs count"
+      "Wide",
+      "Out LBW",
+      "Not out LBW",
+      "Out Bowled"
     ],
-    "correct_answer": "Only the completed run counts",
-    "explanation": "Crossing does not equal completing a run.",
+    "correct_answer": "Out LBW",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "lbw"
   },
   {
     "id": "franchise-120",
     "level": "franchise-league",
     "law_refs": [
-      "Law 28"
+      "Law 34"
     ],
-    "question": "In a franchise or league match, the wicket-keeper fields the ball with a dropped glove. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
     "options": [
-      "Play on",
-      "No ball",
-      "Five penalty runs to the batting side",
-      "Dead ball only"
+      "Dead ball",
+      "Not out",
+      "Out Hit the ball twice",
+      "Out Obstructing the field"
     ],
-    "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Illegal use of equipment by a fielder carries penalty runs.",
+    "correct_answer": "Not out",
+    "explanation": "The protective exception remains valid. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "fielding"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-121",
     "level": "franchise-league",
     "law_refs": [
-      "Law 21",
-      "Law 19"
+      "Law 28"
     ],
-    "question": "In a franchise or league match, a No ball is struck to the boundary. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
     "options": [
-      "Only boundary runs count",
-      "Dead ball",
-      "No ball plus boundary runs are scored",
-      "Dismiss the striker"
+      "Boundary four",
+      "Five penalty runs to the batting side",
+      "Play on",
+      "No ball"
     ],
-    "correct_answer": "No ball plus boundary runs are scored",
-    "explanation": "A No ball remains an extra and batting or boundary runs are added as appropriate.",
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Detached equipment used to field the ball is penalized. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "scoring"
+    "scenario_type": "fielding"
   },
   {
     "id": "franchise-122",
     "level": "franchise-league",
     "law_refs": [
-      "Law 22",
-      "Law 38"
+      "Law 12"
     ],
-    "question": "In a franchise or league match, a Wide is delivered and the striker attempts a run but is run out. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
     "options": [
-      "Only Wide stands",
-      "Dead ball",
-      "Wide stands and Run out may also stand",
-      "Only Run out stands"
+      "The ball must be delivered",
+      "The umpire may suspend play",
+      "The striker decides",
+      "Fielding captain decides"
     ],
-    "correct_answer": "Wide stands and Run out may also stand",
-    "explanation": "Run out can still occur from a Wide.",
+    "correct_answer": "The umpire may suspend play",
+    "explanation": "Safety and fitness for play remain with the umpires. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "combined-laws"
+    "scenario_type": "match-management"
   },
   {
     "id": "franchise-123",
     "level": "franchise-league",
     "law_refs": [
-      "Law 38"
+      "Law 32"
     ],
-    "question": "In a franchise or league match, the bowler legally runs out the non-striker backing up before release. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
     "options": [
-      "Not out",
-      "Automatic warning",
-      "Out Run out if appealed",
-      "Out Stumped"
+      "Wide",
+      "Out Bowled",
+      "Not out without appeal",
+      "Dead ball only"
     ],
-    "correct_answer": "Out Run out if appealed",
-    "explanation": "This remains a run-out under the Laws.",
+    "correct_answer": "Out Bowled",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "run-out"
+    "scenario_type": "dismissal"
   },
   {
     "id": "franchise-124",
     "level": "franchise-league",
     "law_refs": [
-      "Law 21",
-      "Law 33"
+      "Law 41"
     ],
-    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
     "options": [
-      "Out Caught",
-      "Dead ball",
-      "Not out Caught",
-      "Out Bowled"
+      "Change the innings",
+      "Apply unfair play sanctions",
+      "Ignore it",
+      "Award striker six runs only"
     ],
-    "correct_answer": "Not out Caught",
-    "explanation": "Caught is not a valid dismissal from a No ball.",
+    "correct_answer": "Apply unfair play sanctions",
+    "explanation": "Ball tampering is governed by the unfair play Law. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "dismissal"
+    "scenario_type": "unfair-play"
   },
   {
     "id": "franchise-125",
     "level": "franchise-league",
     "law_refs": [
-      "Law 19"
+      "Law 20",
+      "Law 18"
     ],
-    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
+    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
     "options": [
+      "No ball",
+      "Dead ball; completed run may count",
       "Out Caught",
-      "Dead ball",
-      "Boundary scored; no catch can result from that contact",
-      "Play on with no runs"
+      "Automatic four"
     ],
-    "correct_answer": "Boundary scored; no catch can result from that contact",
-    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
+    "correct_answer": "Dead ball; completed run may count",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
-    "scenario_type": "boundary"
+    "scenario_type": "dead-ball"
   }
 ]

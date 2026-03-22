@@ -11,7 +11,7 @@
       "Law 39",
       "Law 40"
     ],
-    "question": "At international level, the striker receives a No ball, misses it, and is then stumped by the wicket-keeper. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker receives a No ball, misses it, and is then stumped by the wicket-keeper. What is the correct ruling?",
     "options": [
       "Only the dismissal stands",
       "Not out Stumped; No ball stands",
@@ -19,7 +19,7 @@
       "No decision can be made"
     ],
     "correct_answer": "Not out Stumped; No ball stands",
-    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation.",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -35,7 +35,7 @@
       "Law 39",
       "Law 40"
     ],
-    "question": "At international level, the striker receives a Wide and the wicket-keeper breaks the wicket with the striker out of the ground and not running. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker receives a Wide and the wicket-keeper breaks the wicket with the striker out of the ground and not running. What is the correct ruling?",
     "options": [
       "Only the dismissal stands",
       "Out Stumped; Wide stands",
@@ -43,7 +43,7 @@
       "No decision can be made"
     ],
     "correct_answer": "Out Stumped; Wide stands",
-    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation.",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -59,7 +59,7 @@
       "Law 39",
       "Law 40"
     ],
-    "question": "At international level, the striker hits the ball and is caught, but the catcher brushed the boundary while in contact with the ball. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker hits the ball and is caught, but the catcher brushed the boundary while in contact with the ball. What is the correct ruling?",
     "options": [
       "Only the dismissal stands",
       "Not out; boundary scored if applicable",
@@ -67,7 +67,7 @@
       "No decision can be made"
     ],
     "correct_answer": "Not out; boundary scored if applicable",
-    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation.",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -83,7 +83,7 @@
       "Law 39",
       "Law 40"
     ],
-    "question": "At international level, the ball is hit into a helmet left on the field by the fielding side. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the ball is hit into a helmet left on the field by the fielding side. What is the correct ruling?",
     "options": [
       "Only the dismissal stands",
       "Five penalty runs to the batting side",
@@ -91,7 +91,7 @@
       "No decision can be made"
     ],
     "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation.",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -107,7 +107,7 @@
       "Law 39",
       "Law 40"
     ],
-    "question": "At international level, the incoming batter is not ready in time after a fall of wicket and the fielding side appeals. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the incoming batter is not ready in time after a fall of wicket and the fielding side appeals. What is the correct ruling?",
     "options": [
       "Only the dismissal stands",
       "Out Timed out",
@@ -115,7 +115,7 @@
       "No decision can be made"
     ],
     "correct_answer": "Out Timed out",
-    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation.",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -131,7 +131,7 @@
       "Law 39",
       "Law 40"
     ],
-    "question": "At international level, the striker intentionally kicks away the ball to prevent a run-out after setting off for a run. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker intentionally kicks away the ball to prevent a run-out after setting off for a run. What is the correct ruling?",
     "options": [
       "Only the dismissal stands",
       "Out Obstructing the field",
@@ -139,7 +139,7 @@
       "No decision can be made"
     ],
     "correct_answer": "Out Obstructing the field",
-    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation.",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -154,7 +154,7 @@
       "Law 37",
       "Law 40"
     ],
-    "question": "the striker deliberately hits the ball a second time to score runs. Which dismissal applies?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker deliberately hits the ball a second time to score runs. Which dismissal applies?",
     "options": [
       "Five penalty runs",
       "Out Hit the ball twice",
@@ -162,7 +162,7 @@
       "Dead ball"
     ],
     "correct_answer": "Out Hit the ball twice",
-    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it.",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -177,7 +177,7 @@
       "Law 37",
       "Law 40"
     ],
-    "question": "a batter arrives late enough after a wicket and a valid appeal is made. Which dismissal applies?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a batter arrives late enough after a wicket and a valid appeal is made. Which dismissal applies?",
     "options": [
       "Five penalty runs",
       "Out Timed out",
@@ -185,7 +185,7 @@
       "Dead ball"
     ],
     "correct_answer": "Out Timed out",
-    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it.",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -200,7 +200,7 @@
       "Law 37",
       "Law 40"
     ],
-    "question": "the striker breaks the wicket with bat or person while setting up to receive the ball from a fair delivery. Which dismissal applies?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker breaks the wicket with bat or person while setting up to receive the ball from a fair delivery. Which dismissal applies?",
     "options": [
       "Five penalty runs",
       "Out Hit wicket",
@@ -208,7 +208,7 @@
       "Dead ball"
     ],
     "correct_answer": "Out Hit wicket",
-    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it.",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -223,7 +223,7 @@
       "Law 37",
       "Law 40"
     ],
-    "question": "the striker deliberately obstructs a throw at the striker's end. Which dismissal applies?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker deliberately obstructs a throw at the striker's end. Which dismissal applies?",
     "options": [
       "Five penalty runs",
       "Out Obstructing the field",
@@ -231,7 +231,7 @@
       "Dead ball"
     ],
     "correct_answer": "Out Obstructing the field",
-    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it.",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -246,7 +246,7 @@
       "Law 37",
       "Law 40"
     ],
-    "question": "the striker is grounded but a clean catch is taken from the bat. Which dismissal applies?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker is grounded but a clean catch is taken from the bat. Which dismissal applies?",
     "options": [
       "Five penalty runs",
       "Out Caught",
@@ -254,7 +254,7 @@
       "Dead ball"
     ],
     "correct_answer": "Out Caught",
-    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it.",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -269,7 +269,7 @@
       "Law 37",
       "Law 40"
     ],
-    "question": "the striker is hit on the pad first, all LBW conditions are met, and a valid appeal follows. Which dismissal applies?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker is hit on the pad first, all LBW conditions are met, and a valid appeal follows. Which dismissal applies?",
     "options": [
       "Five penalty runs",
       "Out LBW",
@@ -277,7 +277,7 @@
       "Dead ball"
     ],
     "correct_answer": "Out LBW",
-    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it.",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -290,7 +290,7 @@
       "Law 22",
       "Law 23"
     ],
-    "question": "the ball hits the striker's pad after an attempted shot and the batters complete three runs. What should the umpire record?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the ball hits the striker's pad after an attempted shot and the batters complete three runs. What should the umpire record?",
     "options": [
       "Five penalty runs",
       "Three Leg byes",
@@ -298,7 +298,7 @@
       "Only one run"
     ],
     "correct_answer": "Three Leg byes",
-    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker.",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "scoring"
   },
@@ -311,7 +311,7 @@
       "Law 22",
       "Law 23"
     ],
-    "question": "the ball misses bat and body entirely and the batters complete two runs. What should the umpire record?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the ball misses bat and body entirely and the batters complete two runs. What should the umpire record?",
     "options": [
       "Five penalty runs",
       "Two Byes",
@@ -319,7 +319,7 @@
       "Only one run"
     ],
     "correct_answer": "Two Byes",
-    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker.",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "scoring"
   },
@@ -332,7 +332,7 @@
       "Law 22",
       "Law 23"
     ],
-    "question": "the striker edges the ball fine and it reaches the boundary. What should the umpire record?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker edges the ball fine and it reaches the boundary. What should the umpire record?",
     "options": [
       "Five penalty runs",
       "Four to the striker",
@@ -340,7 +340,7 @@
       "Only one run"
     ],
     "correct_answer": "Four to the striker",
-    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker.",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "scoring"
   },
@@ -353,7 +353,7 @@
       "Law 22",
       "Law 23"
     ],
-    "question": "the ball is called No ball and then runs are completed from the bat. What should the umpire record?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the ball is called No ball and then runs are completed from the bat. What should the umpire record?",
     "options": [
       "Five penalty runs",
       "No ball plus the batting runs",
@@ -361,7 +361,7 @@
       "Only one run"
     ],
     "correct_answer": "No ball plus the batting runs",
-    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker.",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "scoring"
   },
@@ -374,7 +374,7 @@
       "Law 22",
       "Law 23"
     ],
-    "question": "the ball is called Wide and the batters also run. What should the umpire record?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the ball is called Wide and the batters also run. What should the umpire record?",
     "options": [
       "Five penalty runs",
       "Wide plus any completed runs as Wides",
@@ -382,7 +382,7 @@
       "Only one run"
     ],
     "correct_answer": "Wide plus any completed runs as Wides",
-    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker.",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "scoring"
   },
@@ -395,7 +395,7 @@
       "Law 22",
       "Law 23"
     ],
-    "question": "the ball hits the striker's body with no shot and no attempt to avoid contact, then they run. What should the umpire record?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the ball hits the striker's body with no shot and no attempt to avoid contact, then they run. What should the umpire record?",
     "options": [
       "Five penalty runs",
       "Leg byes are not allowed",
@@ -403,7 +403,7 @@
       "Only one run"
     ],
     "correct_answer": "Leg byes are not allowed",
-    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker.",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "scoring"
   },
@@ -417,7 +417,7 @@
       "Law 41",
       "Law 42"
     ],
-    "question": "bad light worsens suddenly to an unsafe level. What is the correct umpiring response?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. bad light worsens suddenly to an unsafe level. What is the correct umpiring response?",
     "options": [
       "Let the captains decide alone",
       "The umpires should suspend play",
@@ -425,7 +425,7 @@
       "Change the innings immediately"
     ],
     "correct_answer": "The umpires should suspend play",
-    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself.",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "match-management"
   },
@@ -439,7 +439,7 @@
       "Law 41",
       "Law 42"
     ],
-    "question": "the fielding side wastes time repeatedly after warning. What is the correct umpiring response?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the fielding side wastes time repeatedly after warning. What is the correct umpiring response?",
     "options": [
       "Let the captains decide alone",
       "Apply the Law on unfair play or conduct",
@@ -447,7 +447,7 @@
       "Change the innings immediately"
     ],
     "correct_answer": "Apply the Law on unfair play or conduct",
-    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself.",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "match-management"
   },
@@ -461,7 +461,7 @@
       "Law 41",
       "Law 42"
     ],
-    "question": "a player commits a Level 4 conduct offence. What is the correct umpiring response?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a player commits a Level 4 conduct offence. What is the correct umpiring response?",
     "options": [
       "Let the captains decide alone",
       "Apply the strongest conduct sanction available under Law 42",
@@ -469,7 +469,7 @@
       "Change the innings immediately"
     ],
     "correct_answer": "Apply the strongest conduct sanction available under Law 42",
-    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself.",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "match-management"
   },
@@ -483,7 +483,7 @@
       "Law 41",
       "Law 42"
     ],
-    "question": "the captains disagree on whether conditions are fit but the umpire judges them unsafe. What is the correct umpiring response?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the captains disagree on whether conditions are fit but the umpire judges them unsafe. What is the correct umpiring response?",
     "options": [
       "Let the captains decide alone",
       "The umpire's decision controls play",
@@ -491,7 +491,7 @@
       "Change the innings immediately"
     ],
     "correct_answer": "The umpire's decision controls play",
-    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself.",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "match-management"
   },
@@ -505,7 +505,7 @@
       "Law 41",
       "Law 42"
     ],
-    "question": "a side asks for an unscheduled drinks break without lawful basis. What is the correct umpiring response?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a side asks for an unscheduled drinks break without lawful basis. What is the correct umpiring response?",
     "options": [
       "Let the captains decide alone",
       "Refuse unless the playing conditions lawfully permit it",
@@ -513,7 +513,7 @@
       "Change the innings immediately"
     ],
     "correct_answer": "Refuse unless the playing conditions lawfully permit it",
-    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself.",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "match-management"
   },
@@ -527,7 +527,7 @@
       "Law 41",
       "Law 42"
     ],
-    "question": "rain starts during the run-up before delivery. What is the correct umpiring response?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. rain starts during the run-up before delivery. What is the correct umpiring response?",
     "options": [
       "Let the captains decide alone",
       "The umpire may intervene and call Dead ball or cease play as appropriate",
@@ -535,7 +535,7 @@
       "Change the innings immediately"
     ],
     "correct_answer": "The umpire may intervene and call Dead ball or cease play as appropriate",
-    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself.",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "match-management"
   },
@@ -549,7 +549,7 @@
       "Law 33",
       "Law 38"
     ],
-    "question": "the batters cross for a second run but one is run out before the run is completed. How should the score be determined?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the batters cross for a second run but one is run out before the run is completed. How should the score be determined?",
     "options": [
       "Award five penalty runs instead",
       "That second run does not count",
@@ -557,7 +557,7 @@
       "No boundary can ever be added"
     ],
     "correct_answer": "That second run does not count",
-    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events.",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "scoring"
   },
@@ -571,7 +571,7 @@
       "Law 33",
       "Law 38"
     ],
-    "question": "the batters had completed one run before a later run-out while attempting another. How should the score be determined?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the batters had completed one run before a later run-out while attempting another. How should the score be determined?",
     "options": [
       "Award five penalty runs instead",
       "The completed first run counts",
@@ -579,7 +579,7 @@
       "No boundary can ever be added"
     ],
     "correct_answer": "The completed first run counts",
-    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events.",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "scoring"
   },
@@ -593,7 +593,7 @@
       "Law 33",
       "Law 38"
     ],
-    "question": "the ball reaches the boundary during an overthrow after one run is already completed. How should the score be determined?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the ball reaches the boundary during an overthrow after one run is already completed. How should the score be determined?",
     "options": [
       "Award five penalty runs instead",
       "Count the completed run plus the boundary allowance",
@@ -601,7 +601,7 @@
       "No boundary can ever be added"
     ],
     "correct_answer": "Count the completed run plus the boundary allowance",
-    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events.",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "scoring"
   },
@@ -615,7 +615,7 @@
       "Law 33",
       "Law 38"
     ],
-    "question": "a batter is run out before either batter makes good the first run. How should the score be determined?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a batter is run out before either batter makes good the first run. How should the score be determined?",
     "options": [
       "Award five penalty runs instead",
       "No run is scored from that attempt",
@@ -623,7 +623,7 @@
       "No boundary can ever be added"
     ],
     "correct_answer": "No run is scored from that attempt",
-    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events.",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "scoring"
   },
@@ -637,7 +637,7 @@
       "Law 33",
       "Law 38"
     ],
-    "question": "the striker is caught before any attempted run is completed. How should the score be determined?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker is caught before any attempted run is completed. How should the score be determined?",
     "options": [
       "Award five penalty runs instead",
       "No run can be scored from that ball unless otherwise allowed by Law",
@@ -645,7 +645,7 @@
       "No boundary can ever be added"
     ],
     "correct_answer": "No run can be scored from that ball unless otherwise allowed by Law",
-    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events.",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "scoring"
   },
@@ -659,7 +659,7 @@
       "Law 33",
       "Law 38"
     ],
-    "question": "a lodged-ball dead-ball situation occurs after only one of two attempted runs was completed. How should the score be determined?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a lodged-ball dead-ball situation occurs after only one of two attempted runs was completed. How should the score be determined?",
     "options": [
       "Award five penalty runs instead",
       "Only lawfully completed runs can count",
@@ -667,7 +667,7 @@
       "No boundary can ever be added"
     ],
     "correct_answer": "Only lawfully completed runs can count",
-    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events.",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "scoring"
   },
@@ -678,7 +678,7 @@
       "Law 19",
       "Law 33"
     ],
-    "question": "At international level, a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
     "options": [
       "Dead ball only",
       "Boundary scored",
@@ -686,7 +686,7 @@
       "Play on"
     ],
     "correct_answer": "Boundary scored",
-    "explanation": "A fielder in contact with the boundary cannot complete a valid catch.",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "boundary"
   },
@@ -696,7 +696,7 @@
     "law_refs": [
       "Law 37"
     ],
-    "question": "At international level, the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Out Obstructing the field",
@@ -704,7 +704,7 @@
       "Out Hit the ball twice"
     ],
     "correct_answer": "Out Obstructing the field",
-    "explanation": "Deliberate interference with the fielding side can fall under Law 37.",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "obstruction"
   },
@@ -714,7 +714,7 @@
     "law_refs": [
       "Law 40"
     ],
-    "question": "At international level, the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
     "options": [
       "Award five penalty runs",
       "Out Timed out",
@@ -722,7 +722,7 @@
       "Dead ball"
     ],
     "correct_answer": "Out Timed out",
-    "explanation": "The time limit still applies once the previous wicket falls.",
+    "explanation": "The time limit still applies once the previous wicket falls. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "timed-out"
   },
@@ -732,7 +732,7 @@
     "law_refs": [
       "Law 35"
     ],
-    "question": "At international level, the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Out Hit wicket may apply",
@@ -740,7 +740,7 @@
       "Out Run out only"
     ],
     "correct_answer": "Out Hit wicket may apply",
-    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act.",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -750,7 +750,7 @@
     "law_refs": [
       "Law 36"
     ],
-    "question": "At international level, the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
     "options": [
       "Wide",
       "Out LBW",
@@ -758,7 +758,7 @@
       "Out Bowled"
     ],
     "correct_answer": "Out LBW",
-    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met.",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "lbw"
   },
@@ -768,7 +768,7 @@
     "law_refs": [
       "Law 34"
     ],
-    "question": "At international level, the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Not out",
@@ -776,7 +776,7 @@
       "Out Obstructing the field"
     ],
     "correct_answer": "Not out",
-    "explanation": "The protective exception remains valid.",
+    "explanation": "The protective exception remains valid. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -786,7 +786,7 @@
     "law_refs": [
       "Law 28"
     ],
-    "question": "At international level, the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
     "options": [
       "Boundary four",
       "Five penalty runs to the batting side",
@@ -794,7 +794,7 @@
       "No ball"
     ],
     "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Detached equipment used to field the ball is penalized.",
+    "explanation": "Detached equipment used to field the ball is penalized. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "fielding"
   },
@@ -804,7 +804,7 @@
     "law_refs": [
       "Law 12"
     ],
-    "question": "At international level, bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
     "options": [
       "The ball must be delivered",
       "The umpire may suspend play",
@@ -812,7 +812,7 @@
       "Fielding captain decides"
     ],
     "correct_answer": "The umpire may suspend play",
-    "explanation": "Safety and fitness for play remain with the umpires.",
+    "explanation": "Safety and fitness for play remain with the umpires. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "match-management"
   },
@@ -822,7 +822,7 @@
     "law_refs": [
       "Law 32"
     ],
-    "question": "At international level, the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
     "options": [
       "Wide",
       "Out Bowled",
@@ -830,7 +830,7 @@
       "Dead ball only"
     ],
     "correct_answer": "Out Bowled",
-    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics.",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -840,7 +840,7 @@
     "law_refs": [
       "Law 41"
     ],
-    "question": "At international level, a side repeatedly tampers with the ball after warning. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
     "options": [
       "Change the innings",
       "Apply unfair play sanctions",
@@ -848,7 +848,7 @@
       "Award striker six runs only"
     ],
     "correct_answer": "Apply unfair play sanctions",
-    "explanation": "Ball tampering is governed by the unfair play Law.",
+    "explanation": "Ball tampering is governed by the unfair play Law. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "unfair-play"
   },
@@ -859,7 +859,7 @@
       "Law 20",
       "Law 18"
     ],
-    "question": "At international level, the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
     "options": [
       "No ball",
       "Dead ball; completed run may count",
@@ -867,7 +867,7 @@
       "Automatic four"
     ],
     "correct_answer": "Dead ball; completed run may count",
-    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws.",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dead-ball"
   },
@@ -877,7 +877,7 @@
     "law_refs": [
       "Law 25"
     ],
-    "question": "At international level, the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
     "options": [
       "Absent hurt only",
       "Retired not out",
@@ -885,7 +885,7 @@
       "Timed out"
     ],
     "correct_answer": "Retired not out",
-    "explanation": "An injured retirement is normally not out and the batter may return with permission.",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "batters-innings"
   },
@@ -896,7 +896,7 @@
       "Law 21",
       "Law 38"
     ],
-    "question": "At international level, a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
     "options": [
       "Dead ball",
       "No ball stands and Run out may also stand",
@@ -904,7 +904,7 @@
       "Only Run out stands"
     ],
     "correct_answer": "No ball stands and Run out may also stand",
-    "explanation": "Run out is still possible from a No ball.",
+    "explanation": "Run out is still possible from a No ball. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -915,7 +915,7 @@
       "Law 22",
       "Law 39"
     ],
-    "question": "At international level, a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Wide stands and Stumped may also stand",
@@ -923,7 +923,7 @@
       "Only Wide stands"
     ],
     "correct_answer": "Wide stands and Stumped may also stand",
-    "explanation": "Stumped remains possible from a Wide but not from a No ball.",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -934,7 +934,7 @@
       "Law 19",
       "Law 33"
     ],
-    "question": "At international level, a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
     "options": [
       "Dead ball only",
       "Boundary scored",
@@ -942,7 +942,7 @@
       "Play on"
     ],
     "correct_answer": "Boundary scored",
-    "explanation": "A fielder in contact with the boundary cannot complete a valid catch.",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "boundary"
   },
@@ -952,7 +952,7 @@
     "law_refs": [
       "Law 37"
     ],
-    "question": "At international level, the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Out Obstructing the field",
@@ -960,7 +960,7 @@
       "Out Hit the ball twice"
     ],
     "correct_answer": "Out Obstructing the field",
-    "explanation": "Deliberate interference with the fielding side can fall under Law 37.",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "obstruction"
   },
@@ -970,7 +970,7 @@
     "law_refs": [
       "Law 40"
     ],
-    "question": "At international level, the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
     "options": [
       "Award five penalty runs",
       "Out Timed out",
@@ -978,7 +978,7 @@
       "Dead ball"
     ],
     "correct_answer": "Out Timed out",
-    "explanation": "The time limit still applies once the previous wicket falls.",
+    "explanation": "The time limit still applies once the previous wicket falls. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "timed-out"
   },
@@ -988,7 +988,7 @@
     "law_refs": [
       "Law 35"
     ],
-    "question": "At international level, the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Out Hit wicket may apply",
@@ -996,7 +996,7 @@
       "Out Run out only"
     ],
     "correct_answer": "Out Hit wicket may apply",
-    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act.",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -1006,7 +1006,7 @@
     "law_refs": [
       "Law 36"
     ],
-    "question": "At international level, the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
     "options": [
       "Wide",
       "Out LBW",
@@ -1014,7 +1014,7 @@
       "Out Bowled"
     ],
     "correct_answer": "Out LBW",
-    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met.",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "lbw"
   },
@@ -1024,7 +1024,7 @@
     "law_refs": [
       "Law 34"
     ],
-    "question": "At international level, the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Not out",
@@ -1032,7 +1032,7 @@
       "Out Obstructing the field"
     ],
     "correct_answer": "Not out",
-    "explanation": "The protective exception remains valid.",
+    "explanation": "The protective exception remains valid. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -1042,7 +1042,7 @@
     "law_refs": [
       "Law 28"
     ],
-    "question": "At international level, the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
     "options": [
       "Boundary four",
       "Five penalty runs to the batting side",
@@ -1050,7 +1050,7 @@
       "No ball"
     ],
     "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Detached equipment used to field the ball is penalized.",
+    "explanation": "Detached equipment used to field the ball is penalized. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "fielding"
   },
@@ -1060,7 +1060,7 @@
     "law_refs": [
       "Law 12"
     ],
-    "question": "At international level, bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
     "options": [
       "The ball must be delivered",
       "The umpire may suspend play",
@@ -1068,7 +1068,7 @@
       "Fielding captain decides"
     ],
     "correct_answer": "The umpire may suspend play",
-    "explanation": "Safety and fitness for play remain with the umpires.",
+    "explanation": "Safety and fitness for play remain with the umpires. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "match-management"
   },
@@ -1078,7 +1078,7 @@
     "law_refs": [
       "Law 32"
     ],
-    "question": "At international level, the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
     "options": [
       "Wide",
       "Out Bowled",
@@ -1086,7 +1086,7 @@
       "Dead ball only"
     ],
     "correct_answer": "Out Bowled",
-    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics.",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -1096,7 +1096,7 @@
     "law_refs": [
       "Law 41"
     ],
-    "question": "At international level, a side repeatedly tampers with the ball after warning. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
     "options": [
       "Change the innings",
       "Apply unfair play sanctions",
@@ -1104,7 +1104,7 @@
       "Award striker six runs only"
     ],
     "correct_answer": "Apply unfair play sanctions",
-    "explanation": "Ball tampering is governed by the unfair play Law.",
+    "explanation": "Ball tampering is governed by the unfair play Law. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "unfair-play"
   },
@@ -1115,7 +1115,7 @@
       "Law 20",
       "Law 18"
     ],
-    "question": "At international level, the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
     "options": [
       "No ball",
       "Dead ball; completed run may count",
@@ -1123,7 +1123,7 @@
       "Automatic four"
     ],
     "correct_answer": "Dead ball; completed run may count",
-    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws.",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dead-ball"
   },
@@ -1133,7 +1133,7 @@
     "law_refs": [
       "Law 25"
     ],
-    "question": "At international level, the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
     "options": [
       "Absent hurt only",
       "Retired not out",
@@ -1141,7 +1141,7 @@
       "Timed out"
     ],
     "correct_answer": "Retired not out",
-    "explanation": "An injured retirement is normally not out and the batter may return with permission.",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "batters-innings"
   },
@@ -1152,7 +1152,7 @@
       "Law 21",
       "Law 38"
     ],
-    "question": "At international level, a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
     "options": [
       "Dead ball",
       "No ball stands and Run out may also stand",
@@ -1160,7 +1160,7 @@
       "Only Run out stands"
     ],
     "correct_answer": "No ball stands and Run out may also stand",
-    "explanation": "Run out is still possible from a No ball.",
+    "explanation": "Run out is still possible from a No ball. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -1171,7 +1171,7 @@
       "Law 22",
       "Law 39"
     ],
-    "question": "At international level, a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Wide stands and Stumped may also stand",
@@ -1179,7 +1179,7 @@
       "Only Wide stands"
     ],
     "correct_answer": "Wide stands and Stumped may also stand",
-    "explanation": "Stumped remains possible from a Wide but not from a No ball.",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -1190,7 +1190,7 @@
       "Law 19",
       "Law 33"
     ],
-    "question": "At international level, a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
     "options": [
       "Dead ball only",
       "Boundary scored",
@@ -1198,7 +1198,7 @@
       "Play on"
     ],
     "correct_answer": "Boundary scored",
-    "explanation": "A fielder in contact with the boundary cannot complete a valid catch.",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "boundary"
   },
@@ -1208,7 +1208,7 @@
     "law_refs": [
       "Law 37"
     ],
-    "question": "At international level, the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Out Obstructing the field",
@@ -1216,7 +1216,7 @@
       "Out Hit the ball twice"
     ],
     "correct_answer": "Out Obstructing the field",
-    "explanation": "Deliberate interference with the fielding side can fall under Law 37.",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "obstruction"
   },
@@ -1226,7 +1226,7 @@
     "law_refs": [
       "Law 40"
     ],
-    "question": "At international level, the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
     "options": [
       "Award five penalty runs",
       "Out Timed out",
@@ -1234,7 +1234,7 @@
       "Dead ball"
     ],
     "correct_answer": "Out Timed out",
-    "explanation": "The time limit still applies once the previous wicket falls.",
+    "explanation": "The time limit still applies once the previous wicket falls. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "timed-out"
   },
@@ -1244,7 +1244,7 @@
     "law_refs": [
       "Law 35"
     ],
-    "question": "At international level, the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Out Hit wicket may apply",
@@ -1252,7 +1252,7 @@
       "Out Run out only"
     ],
     "correct_answer": "Out Hit wicket may apply",
-    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act.",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -1262,7 +1262,7 @@
     "law_refs": [
       "Law 36"
     ],
-    "question": "At international level, the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
     "options": [
       "Wide",
       "Out LBW",
@@ -1270,7 +1270,7 @@
       "Out Bowled"
     ],
     "correct_answer": "Out LBW",
-    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met.",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "lbw"
   },
@@ -1280,7 +1280,7 @@
     "law_refs": [
       "Law 34"
     ],
-    "question": "At international level, the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Not out",
@@ -1288,7 +1288,7 @@
       "Out Obstructing the field"
     ],
     "correct_answer": "Not out",
-    "explanation": "The protective exception remains valid.",
+    "explanation": "The protective exception remains valid. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -1298,7 +1298,7 @@
     "law_refs": [
       "Law 28"
     ],
-    "question": "At international level, the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
     "options": [
       "Boundary four",
       "Five penalty runs to the batting side",
@@ -1306,7 +1306,7 @@
       "No ball"
     ],
     "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Detached equipment used to field the ball is penalized.",
+    "explanation": "Detached equipment used to field the ball is penalized. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "fielding"
   },
@@ -1316,7 +1316,7 @@
     "law_refs": [
       "Law 12"
     ],
-    "question": "At international level, bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
     "options": [
       "The ball must be delivered",
       "The umpire may suspend play",
@@ -1324,7 +1324,7 @@
       "Fielding captain decides"
     ],
     "correct_answer": "The umpire may suspend play",
-    "explanation": "Safety and fitness for play remain with the umpires.",
+    "explanation": "Safety and fitness for play remain with the umpires. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "match-management"
   },
@@ -1334,7 +1334,7 @@
     "law_refs": [
       "Law 32"
     ],
-    "question": "At international level, the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
     "options": [
       "Wide",
       "Out Bowled",
@@ -1342,7 +1342,7 @@
       "Dead ball only"
     ],
     "correct_answer": "Out Bowled",
-    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics.",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -1352,7 +1352,7 @@
     "law_refs": [
       "Law 41"
     ],
-    "question": "At international level, a side repeatedly tampers with the ball after warning. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
     "options": [
       "Change the innings",
       "Apply unfair play sanctions",
@@ -1360,7 +1360,7 @@
       "Award striker six runs only"
     ],
     "correct_answer": "Apply unfair play sanctions",
-    "explanation": "Ball tampering is governed by the unfair play Law.",
+    "explanation": "Ball tampering is governed by the unfair play Law. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "unfair-play"
   },
@@ -1371,7 +1371,7 @@
       "Law 20",
       "Law 18"
     ],
-    "question": "At international level, the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
     "options": [
       "No ball",
       "Dead ball; completed run may count",
@@ -1379,7 +1379,7 @@
       "Automatic four"
     ],
     "correct_answer": "Dead ball; completed run may count",
-    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws.",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dead-ball"
   },
@@ -1389,7 +1389,7 @@
     "law_refs": [
       "Law 25"
     ],
-    "question": "At international level, the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
     "options": [
       "Absent hurt only",
       "Retired not out",
@@ -1397,7 +1397,7 @@
       "Timed out"
     ],
     "correct_answer": "Retired not out",
-    "explanation": "An injured retirement is normally not out and the batter may return with permission.",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "batters-innings"
   },
@@ -1408,7 +1408,7 @@
       "Law 21",
       "Law 38"
     ],
-    "question": "At international level, a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
     "options": [
       "Dead ball",
       "No ball stands and Run out may also stand",
@@ -1416,7 +1416,7 @@
       "Only Run out stands"
     ],
     "correct_answer": "No ball stands and Run out may also stand",
-    "explanation": "Run out is still possible from a No ball.",
+    "explanation": "Run out is still possible from a No ball. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -1427,7 +1427,7 @@
       "Law 22",
       "Law 39"
     ],
-    "question": "At international level, a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Wide stands and Stumped may also stand",
@@ -1435,7 +1435,7 @@
       "Only Wide stands"
     ],
     "correct_answer": "Wide stands and Stumped may also stand",
-    "explanation": "Stumped remains possible from a Wide but not from a No ball.",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -1446,7 +1446,7 @@
       "Law 19",
       "Law 33"
     ],
-    "question": "At international level, a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
     "options": [
       "Dead ball only",
       "Boundary scored",
@@ -1454,7 +1454,7 @@
       "Play on"
     ],
     "correct_answer": "Boundary scored",
-    "explanation": "A fielder in contact with the boundary cannot complete a valid catch.",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "boundary"
   },
@@ -1464,7 +1464,7 @@
     "law_refs": [
       "Law 37"
     ],
-    "question": "At international level, the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Out Obstructing the field",
@@ -1472,7 +1472,7 @@
       "Out Hit the ball twice"
     ],
     "correct_answer": "Out Obstructing the field",
-    "explanation": "Deliberate interference with the fielding side can fall under Law 37.",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "obstruction"
   },
@@ -1482,7 +1482,7 @@
     "law_refs": [
       "Law 40"
     ],
-    "question": "At international level, the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
     "options": [
       "Award five penalty runs",
       "Out Timed out",
@@ -1490,7 +1490,7 @@
       "Dead ball"
     ],
     "correct_answer": "Out Timed out",
-    "explanation": "The time limit still applies once the previous wicket falls.",
+    "explanation": "The time limit still applies once the previous wicket falls. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "timed-out"
   },
@@ -1500,7 +1500,7 @@
     "law_refs": [
       "Law 35"
     ],
-    "question": "At international level, the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Out Hit wicket may apply",
@@ -1508,7 +1508,7 @@
       "Out Run out only"
     ],
     "correct_answer": "Out Hit wicket may apply",
-    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act.",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -1518,7 +1518,7 @@
     "law_refs": [
       "Law 36"
     ],
-    "question": "At international level, the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
     "options": [
       "Wide",
       "Out LBW",
@@ -1526,7 +1526,7 @@
       "Out Bowled"
     ],
     "correct_answer": "Out LBW",
-    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met.",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "lbw"
   },
@@ -1536,7 +1536,7 @@
     "law_refs": [
       "Law 34"
     ],
-    "question": "At international level, the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Not out",
@@ -1544,7 +1544,7 @@
       "Out Obstructing the field"
     ],
     "correct_answer": "Not out",
-    "explanation": "The protective exception remains valid.",
+    "explanation": "The protective exception remains valid. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -1554,7 +1554,7 @@
     "law_refs": [
       "Law 28"
     ],
-    "question": "At international level, the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
     "options": [
       "Boundary four",
       "Five penalty runs to the batting side",
@@ -1562,7 +1562,7 @@
       "No ball"
     ],
     "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Detached equipment used to field the ball is penalized.",
+    "explanation": "Detached equipment used to field the ball is penalized. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "fielding"
   },
@@ -1572,7 +1572,7 @@
     "law_refs": [
       "Law 12"
     ],
-    "question": "At international level, bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
     "options": [
       "The ball must be delivered",
       "The umpire may suspend play",
@@ -1580,7 +1580,7 @@
       "Fielding captain decides"
     ],
     "correct_answer": "The umpire may suspend play",
-    "explanation": "Safety and fitness for play remain with the umpires.",
+    "explanation": "Safety and fitness for play remain with the umpires. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "match-management"
   },
@@ -1590,7 +1590,7 @@
     "law_refs": [
       "Law 32"
     ],
-    "question": "At international level, the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
     "options": [
       "Wide",
       "Out Bowled",
@@ -1598,7 +1598,7 @@
       "Dead ball only"
     ],
     "correct_answer": "Out Bowled",
-    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics.",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -1608,7 +1608,7 @@
     "law_refs": [
       "Law 41"
     ],
-    "question": "At international level, a side repeatedly tampers with the ball after warning. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
     "options": [
       "Change the innings",
       "Apply unfair play sanctions",
@@ -1616,7 +1616,7 @@
       "Award striker six runs only"
     ],
     "correct_answer": "Apply unfair play sanctions",
-    "explanation": "Ball tampering is governed by the unfair play Law.",
+    "explanation": "Ball tampering is governed by the unfair play Law. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "unfair-play"
   },
@@ -1627,7 +1627,7 @@
       "Law 20",
       "Law 18"
     ],
-    "question": "At international level, the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
     "options": [
       "No ball",
       "Dead ball; completed run may count",
@@ -1635,7 +1635,7 @@
       "Automatic four"
     ],
     "correct_answer": "Dead ball; completed run may count",
-    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws.",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dead-ball"
   },
@@ -1645,7 +1645,7 @@
     "law_refs": [
       "Law 25"
     ],
-    "question": "At international level, the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
     "options": [
       "Absent hurt only",
       "Retired not out",
@@ -1653,7 +1653,7 @@
       "Timed out"
     ],
     "correct_answer": "Retired not out",
-    "explanation": "An injured retirement is normally not out and the batter may return with permission.",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "batters-innings"
   },
@@ -1664,7 +1664,7 @@
       "Law 21",
       "Law 38"
     ],
-    "question": "At international level, a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
     "options": [
       "Dead ball",
       "No ball stands and Run out may also stand",
@@ -1672,7 +1672,7 @@
       "Only Run out stands"
     ],
     "correct_answer": "No ball stands and Run out may also stand",
-    "explanation": "Run out is still possible from a No ball.",
+    "explanation": "Run out is still possible from a No ball. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -1683,7 +1683,7 @@
       "Law 22",
       "Law 39"
     ],
-    "question": "At international level, a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Wide stands and Stumped may also stand",
@@ -1691,7 +1691,7 @@
       "Only Wide stands"
     ],
     "correct_answer": "Wide stands and Stumped may also stand",
-    "explanation": "Stumped remains possible from a Wide but not from a No ball.",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -1702,7 +1702,7 @@
       "Law 19",
       "Law 33"
     ],
-    "question": "At international level, a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
     "options": [
       "Dead ball only",
       "Boundary scored",
@@ -1710,7 +1710,7 @@
       "Play on"
     ],
     "correct_answer": "Boundary scored",
-    "explanation": "A fielder in contact with the boundary cannot complete a valid catch.",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "boundary"
   },
@@ -1720,7 +1720,7 @@
     "law_refs": [
       "Law 37"
     ],
-    "question": "At international level, the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Out Obstructing the field",
@@ -1728,7 +1728,7 @@
       "Out Hit the ball twice"
     ],
     "correct_answer": "Out Obstructing the field",
-    "explanation": "Deliberate interference with the fielding side can fall under Law 37.",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "obstruction"
   },
@@ -1738,7 +1738,7 @@
     "law_refs": [
       "Law 40"
     ],
-    "question": "At international level, the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
     "options": [
       "Award five penalty runs",
       "Out Timed out",
@@ -1746,7 +1746,7 @@
       "Dead ball"
     ],
     "correct_answer": "Out Timed out",
-    "explanation": "The time limit still applies once the previous wicket falls.",
+    "explanation": "The time limit still applies once the previous wicket falls. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "timed-out"
   },
@@ -1756,7 +1756,7 @@
     "law_refs": [
       "Law 35"
     ],
-    "question": "At international level, the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Out Hit wicket may apply",
@@ -1764,7 +1764,7 @@
       "Out Run out only"
     ],
     "correct_answer": "Out Hit wicket may apply",
-    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act.",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -1774,7 +1774,7 @@
     "law_refs": [
       "Law 36"
     ],
-    "question": "At international level, the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
     "options": [
       "Wide",
       "Out LBW",
@@ -1782,7 +1782,7 @@
       "Out Bowled"
     ],
     "correct_answer": "Out LBW",
-    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met.",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "lbw"
   },
@@ -1792,7 +1792,7 @@
     "law_refs": [
       "Law 34"
     ],
-    "question": "At international level, the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Not out",
@@ -1800,7 +1800,7 @@
       "Out Obstructing the field"
     ],
     "correct_answer": "Not out",
-    "explanation": "The protective exception remains valid.",
+    "explanation": "The protective exception remains valid. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -1810,7 +1810,7 @@
     "law_refs": [
       "Law 28"
     ],
-    "question": "At international level, the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
     "options": [
       "Boundary four",
       "Five penalty runs to the batting side",
@@ -1818,7 +1818,7 @@
       "No ball"
     ],
     "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Detached equipment used to field the ball is penalized.",
+    "explanation": "Detached equipment used to field the ball is penalized. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "fielding"
   },
@@ -1828,7 +1828,7 @@
     "law_refs": [
       "Law 12"
     ],
-    "question": "At international level, bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
     "options": [
       "The ball must be delivered",
       "The umpire may suspend play",
@@ -1836,7 +1836,7 @@
       "Fielding captain decides"
     ],
     "correct_answer": "The umpire may suspend play",
-    "explanation": "Safety and fitness for play remain with the umpires.",
+    "explanation": "Safety and fitness for play remain with the umpires. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "match-management"
   },
@@ -1846,7 +1846,7 @@
     "law_refs": [
       "Law 32"
     ],
-    "question": "At international level, the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
     "options": [
       "Wide",
       "Out Bowled",
@@ -1854,7 +1854,7 @@
       "Dead ball only"
     ],
     "correct_answer": "Out Bowled",
-    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics.",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -1864,7 +1864,7 @@
     "law_refs": [
       "Law 41"
     ],
-    "question": "At international level, a side repeatedly tampers with the ball after warning. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
     "options": [
       "Change the innings",
       "Apply unfair play sanctions",
@@ -1872,7 +1872,7 @@
       "Award striker six runs only"
     ],
     "correct_answer": "Apply unfair play sanctions",
-    "explanation": "Ball tampering is governed by the unfair play Law.",
+    "explanation": "Ball tampering is governed by the unfair play Law. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "unfair-play"
   },
@@ -1883,7 +1883,7 @@
       "Law 20",
       "Law 18"
     ],
-    "question": "At international level, the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
     "options": [
       "No ball",
       "Dead ball; completed run may count",
@@ -1891,7 +1891,7 @@
       "Automatic four"
     ],
     "correct_answer": "Dead ball; completed run may count",
-    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws.",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dead-ball"
   },
@@ -1901,7 +1901,7 @@
     "law_refs": [
       "Law 25"
     ],
-    "question": "At international level, the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
     "options": [
       "Absent hurt only",
       "Retired not out",
@@ -1909,7 +1909,7 @@
       "Timed out"
     ],
     "correct_answer": "Retired not out",
-    "explanation": "An injured retirement is normally not out and the batter may return with permission.",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "batters-innings"
   },
@@ -1920,7 +1920,7 @@
       "Law 21",
       "Law 38"
     ],
-    "question": "At international level, a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
     "options": [
       "Dead ball",
       "No ball stands and Run out may also stand",
@@ -1928,7 +1928,7 @@
       "Only Run out stands"
     ],
     "correct_answer": "No ball stands and Run out may also stand",
-    "explanation": "Run out is still possible from a No ball.",
+    "explanation": "Run out is still possible from a No ball. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -1939,7 +1939,7 @@
       "Law 22",
       "Law 39"
     ],
-    "question": "At international level, a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Wide stands and Stumped may also stand",
@@ -1947,7 +1947,7 @@
       "Only Wide stands"
     ],
     "correct_answer": "Wide stands and Stumped may also stand",
-    "explanation": "Stumped remains possible from a Wide but not from a No ball.",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -1958,7 +1958,7 @@
       "Law 19",
       "Law 33"
     ],
-    "question": "At international level, a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
     "options": [
       "Dead ball only",
       "Boundary scored",
@@ -1966,7 +1966,7 @@
       "Play on"
     ],
     "correct_answer": "Boundary scored",
-    "explanation": "A fielder in contact with the boundary cannot complete a valid catch.",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "boundary"
   },
@@ -1976,7 +1976,7 @@
     "law_refs": [
       "Law 37"
     ],
-    "question": "At international level, the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Out Obstructing the field",
@@ -1984,7 +1984,7 @@
       "Out Hit the ball twice"
     ],
     "correct_answer": "Out Obstructing the field",
-    "explanation": "Deliberate interference with the fielding side can fall under Law 37.",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "obstruction"
   },
@@ -1994,7 +1994,7 @@
     "law_refs": [
       "Law 40"
     ],
-    "question": "At international level, the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
     "options": [
       "Award five penalty runs",
       "Out Timed out",
@@ -2002,7 +2002,7 @@
       "Dead ball"
     ],
     "correct_answer": "Out Timed out",
-    "explanation": "The time limit still applies once the previous wicket falls.",
+    "explanation": "The time limit still applies once the previous wicket falls. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "timed-out"
   },
@@ -2012,7 +2012,7 @@
     "law_refs": [
       "Law 35"
     ],
-    "question": "At international level, the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Out Hit wicket may apply",
@@ -2020,7 +2020,7 @@
       "Out Run out only"
     ],
     "correct_answer": "Out Hit wicket may apply",
-    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act.",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -2030,7 +2030,7 @@
     "law_refs": [
       "Law 36"
     ],
-    "question": "At international level, the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
     "options": [
       "Wide",
       "Out LBW",
@@ -2038,7 +2038,7 @@
       "Out Bowled"
     ],
     "correct_answer": "Out LBW",
-    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met.",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "lbw"
   },
@@ -2048,7 +2048,7 @@
     "law_refs": [
       "Law 34"
     ],
-    "question": "At international level, the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Not out",
@@ -2056,7 +2056,7 @@
       "Out Obstructing the field"
     ],
     "correct_answer": "Not out",
-    "explanation": "The protective exception remains valid.",
+    "explanation": "The protective exception remains valid. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -2066,7 +2066,7 @@
     "law_refs": [
       "Law 28"
     ],
-    "question": "At international level, the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
     "options": [
       "Boundary four",
       "Five penalty runs to the batting side",
@@ -2074,7 +2074,7 @@
       "No ball"
     ],
     "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Detached equipment used to field the ball is penalized.",
+    "explanation": "Detached equipment used to field the ball is penalized. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "fielding"
   },
@@ -2084,7 +2084,7 @@
     "law_refs": [
       "Law 12"
     ],
-    "question": "At international level, bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
     "options": [
       "The ball must be delivered",
       "The umpire may suspend play",
@@ -2092,7 +2092,7 @@
       "Fielding captain decides"
     ],
     "correct_answer": "The umpire may suspend play",
-    "explanation": "Safety and fitness for play remain with the umpires.",
+    "explanation": "Safety and fitness for play remain with the umpires. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "match-management"
   },
@@ -2102,7 +2102,7 @@
     "law_refs": [
       "Law 32"
     ],
-    "question": "At international level, the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
     "options": [
       "Wide",
       "Out Bowled",
@@ -2110,7 +2110,7 @@
       "Dead ball only"
     ],
     "correct_answer": "Out Bowled",
-    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics.",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -2120,7 +2120,7 @@
     "law_refs": [
       "Law 41"
     ],
-    "question": "At international level, a side repeatedly tampers with the ball after warning. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
     "options": [
       "Change the innings",
       "Apply unfair play sanctions",
@@ -2128,7 +2128,7 @@
       "Award striker six runs only"
     ],
     "correct_answer": "Apply unfair play sanctions",
-    "explanation": "Ball tampering is governed by the unfair play Law.",
+    "explanation": "Ball tampering is governed by the unfair play Law. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "unfair-play"
   },
@@ -2139,7 +2139,7 @@
       "Law 20",
       "Law 18"
     ],
-    "question": "At international level, the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
     "options": [
       "No ball",
       "Dead ball; completed run may count",
@@ -2147,7 +2147,7 @@
       "Automatic four"
     ],
     "correct_answer": "Dead ball; completed run may count",
-    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws.",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dead-ball"
   },
@@ -2157,7 +2157,7 @@
     "law_refs": [
       "Law 25"
     ],
-    "question": "At international level, the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
     "options": [
       "Absent hurt only",
       "Retired not out",
@@ -2165,7 +2165,7 @@
       "Timed out"
     ],
     "correct_answer": "Retired not out",
-    "explanation": "An injured retirement is normally not out and the batter may return with permission.",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "batters-innings"
   },
@@ -2176,7 +2176,7 @@
       "Law 21",
       "Law 38"
     ],
-    "question": "At international level, a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
     "options": [
       "Dead ball",
       "No ball stands and Run out may also stand",
@@ -2184,7 +2184,7 @@
       "Only Run out stands"
     ],
     "correct_answer": "No ball stands and Run out may also stand",
-    "explanation": "Run out is still possible from a No ball.",
+    "explanation": "Run out is still possible from a No ball. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -2195,7 +2195,7 @@
       "Law 22",
       "Law 39"
     ],
-    "question": "At international level, a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Wide stands and Stumped may also stand",
@@ -2203,7 +2203,7 @@
       "Only Wide stands"
     ],
     "correct_answer": "Wide stands and Stumped may also stand",
-    "explanation": "Stumped remains possible from a Wide but not from a No ball.",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "combined-laws"
   },
@@ -2214,7 +2214,7 @@
       "Law 19",
       "Law 33"
     ],
-    "question": "At international level, a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
     "options": [
       "Dead ball only",
       "Boundary scored",
@@ -2222,7 +2222,7 @@
       "Play on"
     ],
     "correct_answer": "Boundary scored",
-    "explanation": "A fielder in contact with the boundary cannot complete a valid catch.",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "boundary"
   },
@@ -2232,7 +2232,7 @@
     "law_refs": [
       "Law 37"
     ],
-    "question": "At international level, the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Out Obstructing the field",
@@ -2240,7 +2240,7 @@
       "Out Hit the ball twice"
     ],
     "correct_answer": "Out Obstructing the field",
-    "explanation": "Deliberate interference with the fielding side can fall under Law 37.",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "obstruction"
   },
@@ -2250,7 +2250,7 @@
     "law_refs": [
       "Law 40"
     ],
-    "question": "At international level, the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
     "options": [
       "Award five penalty runs",
       "Out Timed out",
@@ -2258,7 +2258,7 @@
       "Dead ball"
     ],
     "correct_answer": "Out Timed out",
-    "explanation": "The time limit still applies once the previous wicket falls.",
+    "explanation": "The time limit still applies once the previous wicket falls. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "timed-out"
   },
@@ -2268,7 +2268,7 @@
     "law_refs": [
       "Law 35"
     ],
-    "question": "At international level, the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Out Hit wicket may apply",
@@ -2276,7 +2276,7 @@
       "Out Run out only"
     ],
     "correct_answer": "Out Hit wicket may apply",
-    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act.",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -2286,7 +2286,7 @@
     "law_refs": [
       "Law 36"
     ],
-    "question": "At international level, the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
     "options": [
       "Wide",
       "Out LBW",
@@ -2294,7 +2294,7 @@
       "Out Bowled"
     ],
     "correct_answer": "Out LBW",
-    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met.",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "lbw"
   },
@@ -2304,7 +2304,7 @@
     "law_refs": [
       "Law 34"
     ],
-    "question": "At international level, the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
     "options": [
       "Dead ball",
       "Not out",
@@ -2312,7 +2312,7 @@
       "Out Obstructing the field"
     ],
     "correct_answer": "Not out",
-    "explanation": "The protective exception remains valid.",
+    "explanation": "The protective exception remains valid. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -2322,7 +2322,7 @@
     "law_refs": [
       "Law 28"
     ],
-    "question": "At international level, the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
     "options": [
       "Boundary four",
       "Five penalty runs to the batting side",
@@ -2330,7 +2330,7 @@
       "No ball"
     ],
     "correct_answer": "Five penalty runs to the batting side",
-    "explanation": "Detached equipment used to field the ball is penalized.",
+    "explanation": "Detached equipment used to field the ball is penalized. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "fielding"
   },
@@ -2340,7 +2340,7 @@
     "law_refs": [
       "Law 12"
     ],
-    "question": "At international level, bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
     "options": [
       "The ball must be delivered",
       "The umpire may suspend play",
@@ -2348,7 +2348,7 @@
       "Fielding captain decides"
     ],
     "correct_answer": "The umpire may suspend play",
-    "explanation": "Safety and fitness for play remain with the umpires.",
+    "explanation": "Safety and fitness for play remain with the umpires. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "match-management"
   },
@@ -2358,7 +2358,7 @@
     "law_refs": [
       "Law 32"
     ],
-    "question": "At international level, the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
     "options": [
       "Wide",
       "Out Bowled",
@@ -2366,7 +2366,7 @@
       "Dead ball only"
     ],
     "correct_answer": "Out Bowled",
-    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics.",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dismissal"
   },
@@ -2376,7 +2376,7 @@
     "law_refs": [
       "Law 41"
     ],
-    "question": "At international level, a side repeatedly tampers with the ball after warning. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
     "options": [
       "Change the innings",
       "Apply unfair play sanctions",
@@ -2384,7 +2384,7 @@
       "Award striker six runs only"
     ],
     "correct_answer": "Apply unfair play sanctions",
-    "explanation": "Ball tampering is governed by the unfair play Law.",
+    "explanation": "Ball tampering is governed by the unfair play Law. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "unfair-play"
   },
@@ -2395,7 +2395,7 @@
       "Law 20",
       "Law 18"
     ],
-    "question": "At international level, the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
+    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
     "options": [
       "No ball",
       "Dead ball; completed run may count",
@@ -2403,7 +2403,7 @@
       "Automatic four"
     ],
     "correct_answer": "Dead ball; completed run may count",
-    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws.",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "dead-ball"
   }

@@ -72,7 +72,7 @@ export default function QuestionCard({
             </button>
           </div>
         ) : (
-          <p className="hint">Select an answer to see the ruling and explanation.</p>
+          <p className="hint">Select one option. The ruling and law explanation appear immediately.</p>
         )}
       </div>
     </section>
