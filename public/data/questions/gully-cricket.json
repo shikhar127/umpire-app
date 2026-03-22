@@ -1,0 +1,2630 @@
+[
+  {
+    "id": "gully-001",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 21"
+    ],
+    "question": "In a local match, the bowler delivers a ball and front foot over the popping crease. What should the umpire call immediately?",
+    "options": [
+      "Wide only",
+      "No ball only",
+      "Play on",
+      "Dead ball"
+    ],
+    "correct_answer": "No ball only",
+    "explanation": "A delivery with a front-foot overstep must be called No ball.",
+    "difficulty": 1,
+    "scenario_type": "bowling"
+  },
+  {
+    "id": "gully-002",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 21"
+    ],
+    "question": "In a local match, the bowler delivers a ball and back foot lands outside the return crease. What should the umpire call immediately?",
+    "options": [
+      "Wide only",
+      "No ball only",
+      "Play on",
+      "Dead ball"
+    ],
+    "correct_answer": "No ball only",
+    "explanation": "A delivery is No ball if the bowler's back foot lands outside the return crease.",
+    "difficulty": 2,
+    "scenario_type": "bowling"
+  },
+  {
+    "id": "gully-003",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 21"
+    ],
+    "question": "In a local match, the bowler delivers a ball and ball bounces twice before reaching the striker. What should the umpire call immediately?",
+    "options": [
+      "Wide only",
+      "No ball only",
+      "Play on",
+      "Dead ball"
+    ],
+    "correct_answer": "No ball only",
+    "explanation": "A ball that bounces more than once before reaching the striker is a No ball.",
+    "difficulty": 1,
+    "scenario_type": "bowling"
+  },
+  {
+    "id": "gully-004",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 21"
+    ],
+    "question": "In a local match, the bowler delivers a ball and ball rolls along the ground before reaching the striker. What should the umpire call immediately?",
+    "options": [
+      "Wide only",
+      "No ball only",
+      "Play on",
+      "Dead ball"
+    ],
+    "correct_answer": "No ball only",
+    "explanation": "A ball delivered rolling along the ground must be called No ball.",
+    "difficulty": 2,
+    "scenario_type": "bowling"
+  },
+  {
+    "id": "gully-005",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 21"
+    ],
+    "question": "In a local match, the bowler delivers a ball and ball comes to rest in front of the striker's wicket. What should the umpire call immediately?",
+    "options": [
+      "Wide only",
+      "No ball only",
+      "Play on",
+      "Dead ball"
+    ],
+    "correct_answer": "No ball only",
+    "explanation": "If the ball comes to rest before reaching the striker's wicket, it is a No ball.",
+    "difficulty": 1,
+    "scenario_type": "bowling"
+  },
+  {
+    "id": "gully-006",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 21"
+    ],
+    "question": "In a local match, the bowler delivers a ball and delivery reaches the striker above waist height without bouncing. What should the umpire call immediately?",
+    "options": [
+      "Wide only",
+      "No ball only",
+      "Play on",
+      "Dead ball"
+    ],
+    "correct_answer": "No ball only",
+    "explanation": "A full toss above waist height is called No ball under the Laws.",
+    "difficulty": 2,
+    "scenario_type": "bowling"
+  },
+  {
+    "id": "gully-007",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 22"
+    ],
+    "question": "A delivery passes so far outside off stump that the striker cannot reach it with a normal cricket stroke. What is the correct call?",
+    "options": [
+      "No ball only",
+      "Wide only",
+      "Dead ball",
+      "Bye"
+    ],
+    "correct_answer": "Wide only",
+    "explanation": "A delivery that is outside the striker's normal reach and not a No ball should be called Wide.",
+    "difficulty": 1,
+    "scenario_type": "wide-ball"
+  },
+  {
+    "id": "gully-008",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 22"
+    ],
+    "question": "A delivery passes well down the leg side of the striker and cannot reasonably be played. What is the correct call?",
+    "options": [
+      "No ball only",
+      "Wide only",
+      "Dead ball",
+      "Bye"
+    ],
+    "correct_answer": "Wide only",
+    "explanation": "A delivery that is outside the striker's normal reach and not a No ball should be called Wide.",
+    "difficulty": 2,
+    "scenario_type": "wide-ball"
+  },
+  {
+    "id": "gully-009",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 22"
+    ],
+    "question": "A delivery goes over the striker's head after pitching and is out of normal reach. What is the correct call?",
+    "options": [
+      "No ball only",
+      "Wide only",
+      "Dead ball",
+      "Bye"
+    ],
+    "correct_answer": "Wide only",
+    "explanation": "A delivery that is outside the striker's normal reach and not a No ball should be called Wide.",
+    "difficulty": 1,
+    "scenario_type": "wide-ball"
+  },
+  {
+    "id": "gully-010",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 22"
+    ],
+    "question": "A delivery passes far from the striker's reach while the striker remains in a normal guard position. What is the correct call?",
+    "options": [
+      "No ball only",
+      "Wide only",
+      "Dead ball",
+      "Bye"
+    ],
+    "correct_answer": "Wide only",
+    "explanation": "A delivery that is outside the striker's normal reach and not a No ball should be called Wide.",
+    "difficulty": 2,
+    "scenario_type": "wide-ball"
+  },
+  {
+    "id": "gully-011",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 22"
+    ],
+    "question": "A delivery is not hit and is clearly beyond normal reach on the off side. What is the correct call?",
+    "options": [
+      "No ball only",
+      "Wide only",
+      "Dead ball",
+      "Bye"
+    ],
+    "correct_answer": "Wide only",
+    "explanation": "A delivery that is outside the striker's normal reach and not a No ball should be called Wide.",
+    "difficulty": 1,
+    "scenario_type": "wide-ball"
+  },
+  {
+    "id": "gully-012",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 22"
+    ],
+    "question": "A delivery is not a No ball and is out of reach after bouncing over the striker. What is the correct call?",
+    "options": [
+      "No ball only",
+      "Wide only",
+      "Dead ball",
+      "Bye"
+    ],
+    "correct_answer": "Wide only",
+    "explanation": "A delivery that is outside the striker's normal reach and not a No ball should be called Wide.",
+    "difficulty": 2,
+    "scenario_type": "wide-ball"
+  },
+  {
+    "id": "gully-013",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 21",
+      "Law 22"
+    ],
+    "question": "A bowler oversteps the front crease and also passes far outside off stump. Which signal is correct?",
+    "options": [
+      "Wide only",
+      "No ball only",
+      "Dead ball",
+      "No ball and Wide"
+    ],
+    "correct_answer": "No ball only",
+    "explanation": "Under the Laws, a delivery called No ball cannot also be called Wide.",
+    "difficulty": 2,
+    "scenario_type": "bowling"
+  },
+  {
+    "id": "gully-014",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 21",
+      "Law 22"
+    ],
+    "question": "A bowler is a high full toss and also goes well down leg side. Which signal is correct?",
+    "options": [
+      "Wide only",
+      "No ball only",
+      "Dead ball",
+      "No ball and Wide"
+    ],
+    "correct_answer": "No ball only",
+    "explanation": "Under the Laws, a delivery called No ball cannot also be called Wide.",
+    "difficulty": 2,
+    "scenario_type": "bowling"
+  },
+  {
+    "id": "gully-015",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 21",
+      "Law 22"
+    ],
+    "question": "A bowler bounces twice and also finishes out of normal reach. Which signal is correct?",
+    "options": [
+      "Wide only",
+      "No ball only",
+      "Dead ball",
+      "No ball and Wide"
+    ],
+    "correct_answer": "No ball only",
+    "explanation": "Under the Laws, a delivery called No ball cannot also be called Wide.",
+    "difficulty": 2,
+    "scenario_type": "bowling"
+  },
+  {
+    "id": "gully-016",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 21",
+      "Law 22"
+    ],
+    "question": "A bowler rolls along the ground and also passes outside the wide guideline. Which signal is correct?",
+    "options": [
+      "Wide only",
+      "No ball only",
+      "Dead ball",
+      "No ball and Wide"
+    ],
+    "correct_answer": "No ball only",
+    "explanation": "Under the Laws, a delivery called No ball cannot also be called Wide.",
+    "difficulty": 2,
+    "scenario_type": "bowling"
+  },
+  {
+    "id": "gully-017",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 21",
+      "Law 22"
+    ],
+    "question": "A bowler comes to the striker above waist height and outside off stump. Which signal is correct?",
+    "options": [
+      "Wide only",
+      "No ball only",
+      "Dead ball",
+      "No ball and Wide"
+    ],
+    "correct_answer": "No ball only",
+    "explanation": "Under the Laws, a delivery called No ball cannot also be called Wide.",
+    "difficulty": 2,
+    "scenario_type": "bowling"
+  },
+  {
+    "id": "gully-018",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 21",
+      "Law 22"
+    ],
+    "question": "A bowler has the bowler's back foot outside the return crease and is also far from reach. Which signal is correct?",
+    "options": [
+      "Wide only",
+      "No ball only",
+      "Dead ball",
+      "No ball and Wide"
+    ],
+    "correct_answer": "No ball only",
+    "explanation": "Under the Laws, a delivery called No ball cannot also be called Wide.",
+    "difficulty": 2,
+    "scenario_type": "bowling"
+  },
+  {
+    "id": "gully-019",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 19"
+    ],
+    "question": "The striker plays a shot and the ball reaches and touches the boundary rope along the ground. How many runs are scored from the boundary result?",
+    "options": [
+      "One",
+      "Four",
+      "Five penalty runs",
+      "Two"
+    ],
+    "correct_answer": "Four",
+    "explanation": "A ball reaching the boundary after touching the ground scores 4 runs.",
+    "difficulty": 1,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "gully-020",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 19"
+    ],
+    "question": "The striker plays a shot and the ball crosses the boundary after bouncing inside the field. How many runs are scored from the boundary result?",
+    "options": [
+      "One",
+      "Four",
+      "Five penalty runs",
+      "Two"
+    ],
+    "correct_answer": "Four",
+    "explanation": "A ball reaching the boundary after touching the ground scores 4 runs.",
+    "difficulty": 2,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "gully-021",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 19"
+    ],
+    "question": "The striker plays a shot and the striker hits the ball cleanly over the boundary without it touching the ground first. How many runs are scored from the boundary result?",
+    "options": [
+      "One",
+      "Six",
+      "Five penalty runs",
+      "Two"
+    ],
+    "correct_answer": "Six",
+    "explanation": "A ball that crosses the boundary without first touching the ground scores 6 runs.",
+    "difficulty": 1,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "gully-022",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 19"
+    ],
+    "question": "The striker plays a shot and the ball lands inside the field and then rolls to the boundary. How many runs are scored from the boundary result?",
+    "options": [
+      "One",
+      "Four",
+      "Five penalty runs",
+      "Two"
+    ],
+    "correct_answer": "Four",
+    "explanation": "A ball reaching the boundary after touching the ground scores 4 runs.",
+    "difficulty": 2,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "gully-023",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 19"
+    ],
+    "question": "The striker plays a shot and the ball clears the boundary on the full. How many runs are scored from the boundary result?",
+    "options": [
+      "One",
+      "Six",
+      "Five penalty runs",
+      "Two"
+    ],
+    "correct_answer": "Six",
+    "explanation": "A ball that crosses the boundary without first touching the ground scores 6 runs.",
+    "difficulty": 1,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "gully-024",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 19"
+    ],
+    "question": "The striker plays a shot and the fielder misfields and the ball runs into the boundary. How many runs are scored from the boundary result?",
+    "options": [
+      "One",
+      "Four",
+      "Five penalty runs",
+      "Two"
+    ],
+    "correct_answer": "Four",
+    "explanation": "A ball reaching the boundary after touching the ground scores 4 runs.",
+    "difficulty": 2,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "gully-025",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 23"
+    ],
+    "question": "A ball misses bat and body completely, then the batters run. What should the umpire record?",
+    "options": [
+      "Wide",
+      "Bye",
+      "Four to the batter",
+      "No ball"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "Runs completed when the ball was not hit and did not touch the batter's body are Byes.",
+    "difficulty": 1,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "gully-026",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 23"
+    ],
+    "question": "A ball misses the bat, strikes the striker's pad, and the striker had tried to play the ball before the batters run. What should the umpire record?",
+    "options": [
+      "Wide",
+      "Leg bye",
+      "Four to the batter",
+      "No ball"
+    ],
+    "correct_answer": "Leg bye",
+    "explanation": "If the ball hits the body and the striker attempted a stroke or tried to avoid being hit, runs may be Leg byes.",
+    "difficulty": 2,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "gully-027",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 23"
+    ],
+    "question": "A ball misses the bat, strikes the striker's pad, and the striker had made no genuine attempt to play or avoid the ball. What should the umpire record?",
+    "options": [
+      "Wide",
+      "No runs allowed as leg byes",
+      "Four to the batter",
+      "No ball"
+    ],
+    "correct_answer": "No runs allowed as leg byes",
+    "explanation": "If the striker neither attempted a shot nor tried to avoid being hit, Leg byes are not allowed.",
+    "difficulty": 1,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "gully-028",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 23"
+    ],
+    "question": "A ball goes straight through the wicket-keeper after missing bat and body and the batters complete one run. What should the umpire record?",
+    "options": [
+      "Wide",
+      "Bye",
+      "Four to the batter",
+      "No ball"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "A completed run after a ball misses bat and body is a Bye.",
+    "difficulty": 2,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "gully-029",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 23"
+    ],
+    "question": "A ball deflects from the striker's thigh after an attempted shot and the batters run two. What should the umpire record?",
+    "options": [
+      "Wide",
+      "Leg bye",
+      "Four to the batter",
+      "No ball"
+    ],
+    "correct_answer": "Leg bye",
+    "explanation": "Body contact plus an attempt to play the ball allows Leg byes.",
+    "difficulty": 1,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "gully-030",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 23"
+    ],
+    "question": "A ball hits the striker on the body after the striker tries to evade it, and the batters run. What should the umpire record?",
+    "options": [
+      "Wide",
+      "Leg bye",
+      "Four to the batter",
+      "No ball"
+    ],
+    "correct_answer": "Leg bye",
+    "explanation": "Leg byes are permitted if the striker tried to avoid being hit.",
+    "difficulty": 2,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "gully-031",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 32"
+    ],
+    "question": "Which dismissal applies if the ball hits the stumps directly from a fair delivery before touching bat or body?",
+    "options": [
+      "Timed out",
+      "Bowled",
+      "Not out",
+      "Obstructing the field"
+    ],
+    "correct_answer": "Bowled",
+    "explanation": "The striker is Bowled if a fair delivery puts down the wicket.",
+    "difficulty": 2,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "gully-032",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 33"
+    ],
+    "question": "Which dismissal applies if a fielder catches the ball cleanly before it touches the ground?",
+    "options": [
+      "Timed out",
+      "Caught",
+      "Not out",
+      "Obstructing the field"
+    ],
+    "correct_answer": "Caught",
+    "explanation": "A clean catch before the ball touches the ground dismisses the striker Caught.",
+    "difficulty": 2,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "gully-033",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 38"
+    ],
+    "question": "Which dismissal applies if the wicket is put down by a fielder while the batter is short of the crease and trying to complete a run?",
+    "options": [
+      "Timed out",
+      "Run out",
+      "Not out",
+      "Obstructing the field"
+    ],
+    "correct_answer": "Run out",
+    "explanation": "A batter out of the ground when the wicket is fairly put down while running is Run out.",
+    "difficulty": 2,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "gully-034",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 39"
+    ],
+    "question": "Which dismissal applies if the wicket-keeper puts down the wicket while the striker is out of the ground and not attempting a run after a fair delivery?",
+    "options": [
+      "Timed out",
+      "Stumped",
+      "Not out",
+      "Obstructing the field"
+    ],
+    "correct_answer": "Stumped",
+    "explanation": "If the striker is out of the ground, not attempting a run, and the wicket-keeper puts the wicket down from a fair ball, the striker is Stumped.",
+    "difficulty": 2,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "gully-035",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 35"
+    ],
+    "question": "Which dismissal applies if the striker breaks their own wicket with bat or person while setting off to play a shot?",
+    "options": [
+      "Timed out",
+      "Hit wicket",
+      "Not out",
+      "Obstructing the field"
+    ],
+    "correct_answer": "Hit wicket",
+    "explanation": "Breaking the wicket during the act of receiving the ball can result in Hit wicket.",
+    "difficulty": 2,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "gully-036",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "Which dismissal applies if the striker is hit on the pad first and all the conditions for leg before wicket are satisfied?",
+    "options": [
+      "Timed out",
+      "Leg before wicket",
+      "Not out",
+      "Obstructing the field"
+    ],
+    "correct_answer": "Leg before wicket",
+    "explanation": "If the LBW conditions are met, the striker is out LBW.",
+    "difficulty": 2,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "gully-037",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17"
+    ],
+    "question": "During an over, six valid balls have been bowled in the over. What should the umpire do about the over count?",
+    "options": [
+      "Immediately change ends",
+      "Call Over",
+      "Award five penalty runs",
+      "Signal Dead ball only"
+    ],
+    "correct_answer": "Call Over",
+    "explanation": "An over is complete after six valid balls.",
+    "difficulty": 2,
+    "scenario_type": "over"
+  },
+  {
+    "id": "gully-038",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17"
+    ],
+    "question": "During an over, the bowler sends down a No ball as the sixth ball of the over. What should the umpire do about the over count?",
+    "options": [
+      "Immediately change ends",
+      "Do not call Over yet",
+      "Award five penalty runs",
+      "Signal Dead ball only"
+    ],
+    "correct_answer": "Do not call Over yet",
+    "explanation": "A No ball does not count as one of the six valid balls in the over.",
+    "difficulty": 2,
+    "scenario_type": "over"
+  },
+  {
+    "id": "gully-039",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17"
+    ],
+    "question": "During an over, the sixth delivery is called Wide. What should the umpire do about the over count?",
+    "options": [
+      "Immediately change ends",
+      "Do not call Over yet",
+      "Award five penalty runs",
+      "Signal Dead ball only"
+    ],
+    "correct_answer": "Do not call Over yet",
+    "explanation": "A Wide does not count in the over.",
+    "difficulty": 2,
+    "scenario_type": "over"
+  },
+  {
+    "id": "gully-040",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17"
+    ],
+    "question": "During an over, the sixth valid ball results in the striker being dismissed. What should the umpire do about the over count?",
+    "options": [
+      "Immediately change ends",
+      "Call Over once the ball is dead",
+      "Award five penalty runs",
+      "Signal Dead ball only"
+    ],
+    "correct_answer": "Call Over once the ball is dead",
+    "explanation": "The over is complete after the sixth valid ball when the ball becomes dead.",
+    "difficulty": 2,
+    "scenario_type": "over"
+  },
+  {
+    "id": "gully-041",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17"
+    ],
+    "question": "During an over, only five valid balls have been delivered because one earlier ball was a No ball. What should the umpire do about the over count?",
+    "options": [
+      "Immediately change ends",
+      "One valid ball still remains",
+      "Award five penalty runs",
+      "Signal Dead ball only"
+    ],
+    "correct_answer": "One valid ball still remains",
+    "explanation": "Only valid balls count toward the over total.",
+    "difficulty": 2,
+    "scenario_type": "over"
+  },
+  {
+    "id": "gully-042",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17"
+    ],
+    "question": "During an over, the striker is stumped from a Wide on what would otherwise have been the sixth legal ball count. What should the umpire do about the over count?",
+    "options": [
+      "Immediately change ends",
+      "The over still continues",
+      "Award five penalty runs",
+      "Signal Dead ball only"
+    ],
+    "correct_answer": "The over still continues",
+    "explanation": "A Wide does not count as a valid ball even if a wicket falls.",
+    "difficulty": 2,
+    "scenario_type": "over"
+  },
+  {
+    "id": "gully-043",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 31"
+    ],
+    "question": "the fielding side does not appeal after the wicket is put down. What is the correct umpiring response?",
+    "options": [
+      "Automatically call Dead ball",
+      "Not out",
+      "Call Over",
+      "Award four runs"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "A batter cannot be given out without an appeal, except in special retired situations.",
+    "difficulty": 2,
+    "scenario_type": "appeal"
+  },
+  {
+    "id": "gully-044",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 31"
+    ],
+    "question": "the fielding side appeals for Caught after a clean catch. What is the correct umpiring response?",
+    "options": [
+      "Automatically call Dead ball",
+      "The umpire may give the striker out",
+      "Call Over",
+      "Award four runs"
+    ],
+    "correct_answer": "The umpire may give the striker out",
+    "explanation": "A valid appeal allows the umpire to decide on the dismissal.",
+    "difficulty": 2,
+    "scenario_type": "appeal"
+  },
+  {
+    "id": "gully-045",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 31"
+    ],
+    "question": "a loud appeal is made before the ball becomes dead. What is the correct umpiring response?",
+    "options": [
+      "Automatically call Dead ball",
+      "The umpire should answer the appeal when able",
+      "Call Over",
+      "Award four runs"
+    ],
+    "correct_answer": "The umpire should answer the appeal when able",
+    "explanation": "The umpire must respond to a proper appeal.",
+    "difficulty": 2,
+    "scenario_type": "appeal"
+  },
+  {
+    "id": "gully-046",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 31"
+    ],
+    "question": "the fielders appeal after a run-out chance and the batter was short of the ground. What is the correct umpiring response?",
+    "options": [
+      "Automatically call Dead ball",
+      "The umpire may give Run out",
+      "Call Over",
+      "Award four runs"
+    ],
+    "correct_answer": "The umpire may give Run out",
+    "explanation": "A run-out decision still needs an appeal.",
+    "difficulty": 2,
+    "scenario_type": "appeal"
+  },
+  {
+    "id": "gully-047",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 31"
+    ],
+    "question": "the wicket is broken but no one appeals at all. What is the correct umpiring response?",
+    "options": [
+      "Automatically call Dead ball",
+      "The batter remains not out",
+      "Call Over",
+      "Award four runs"
+    ],
+    "correct_answer": "The batter remains not out",
+    "explanation": "No appeal means no dismissal decision.",
+    "difficulty": 2,
+    "scenario_type": "appeal"
+  },
+  {
+    "id": "gully-048",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 31"
+    ],
+    "question": "the fielding side clearly asks 'How's that?' after an LBW shout. What is the correct umpiring response?",
+    "options": [
+      "Automatically call Dead ball",
+      "The umpire must decide the appeal",
+      "Call Over",
+      "Award four runs"
+    ],
+    "correct_answer": "The umpire must decide the appeal",
+    "explanation": "An appeal can be made in conventional words or any clear request.",
+    "difficulty": 2,
+    "scenario_type": "appeal"
+  },
+  {
+    "id": "gully-049",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 20"
+    ],
+    "question": "When the ball is finally settled in the wicket-keeper's hands and no further play is possible, what is the status of the ball?",
+    "options": [
+      "Still in play",
+      "Dead ball",
+      "Free hit",
+      "Wide"
+    ],
+    "correct_answer": "Dead ball",
+    "explanation": "The ball becomes dead when play is complete and no further action is imminent.",
+    "difficulty": 1,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "gully-050",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 20"
+    ],
+    "question": "When a boundary is scored, what is the status of the ball?",
+    "options": [
+      "Still in play",
+      "Dead ball",
+      "Free hit",
+      "Wide"
+    ],
+    "correct_answer": "Dead ball",
+    "explanation": "The ball becomes dead when a boundary is scored.",
+    "difficulty": 2,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "gully-051",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 20"
+    ],
+    "question": "When the striker is dismissed and no further run can be attempted, what is the status of the ball?",
+    "options": [
+      "Still in play",
+      "Dead ball",
+      "Free hit",
+      "Wide"
+    ],
+    "correct_answer": "Dead ball",
+    "explanation": "Once the dismissal is complete, the ball becomes dead.",
+    "difficulty": 1,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "gully-052",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 20"
+    ],
+    "question": "When the ball lodges in the clothing of the umpire or a fielder, what is the status of the ball?",
+    "options": [
+      "Still in play",
+      "Dead ball",
+      "Free hit",
+      "Wide"
+    ],
+    "correct_answer": "Dead ball",
+    "explanation": "A ball lodged in clothing or equipment is dead under the Laws.",
+    "difficulty": 2,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "gully-053",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 20"
+    ],
+    "question": "When the umpire intervenes because a serious injury occurs during play, what is the status of the ball?",
+    "options": [
+      "Still in play",
+      "Dead ball",
+      "Free hit",
+      "Wide"
+    ],
+    "correct_answer": "Dead ball",
+    "explanation": "The umpire may call and signal Dead ball for a serious incident.",
+    "difficulty": 1,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "gully-054",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 20"
+    ],
+    "question": "When the ball comes to rest before reaching the striker's wicket, what is the status of the ball?",
+    "options": [
+      "Still in play",
+      "Dead ball after the No ball call",
+      "Free hit",
+      "Wide"
+    ],
+    "correct_answer": "Dead ball after the No ball call",
+    "explanation": "The delivery is a No ball and the ball then becomes dead when play has ceased.",
+    "difficulty": 2,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "gully-055",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball misses everything and the batters complete two runs. What is the correct ruling?",
+    "options": [
+      "Leg bye",
+      "Bye",
+      "Runs to the striker",
+      "No ball"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball misses bat and body, completed runs are Byes.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-056",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker is safely grounded when the wicket is put down. What is the correct ruling?",
+    "options": [
+      "Run out",
+      "Not out",
+      "Bowled",
+      "Stumped"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "A batter grounded in their crease is not out merely because the wicket is put down.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-057",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the sixth legal ball is followed by a completed single. What is the correct ruling?",
+    "options": [
+      "Keep bowling",
+      "Call Over when the ball is dead",
+      "Change the ball",
+      "Award a boundary"
+    ],
+    "correct_answer": "Call Over when the ball is dead",
+    "explanation": "The over ends after six valid balls once the ball is dead.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-058",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball reaches the boundary after touching the batter's bat. What is the correct ruling?",
+    "options": [
+      "Four Byes",
+      "Four to the striker",
+      "Dead ball",
+      "Leg byes"
+    ],
+    "correct_answer": "Four to the striker",
+    "explanation": "If the ball has touched the bat, boundary runs are credited to the striker.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-059",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the bowler delivers from the wrong side of the wicket and it is otherwise fair. What is the correct ruling?",
+    "options": [
+      "Automatic No ball",
+      "Dead ball and reset if the umpire intervenes before delivery",
+      "Free hit",
+      "Wide"
+    ],
+    "correct_answer": "Dead ball and reset if the umpire intervenes before delivery",
+    "explanation": "The umpire should manage an incorrect mode of delivery before completion if required.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-060",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the umpire is satisfied that the striker was within reach of the ball. What is the correct ruling?",
+    "options": [
+      "Call Wide",
+      "Do not call Wide",
+      "Call Dead ball",
+      "Call No ball"
+    ],
+    "correct_answer": "Do not call Wide",
+    "explanation": "If the striker could reach the ball in a normal stance, it should not be called Wide.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-061",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker leaves the crease early but no wicket is put down. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Play continues",
+      "Timed out",
+      "Run out"
+    ],
+    "correct_answer": "Play continues",
+    "explanation": "No dismissal occurs unless the wicket is fairly put down under the correct Law.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-062",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the non-striker backs up but no attempt is made to run them out. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Play continues",
+      "No ball",
+      "Five penalty runs"
+    ],
+    "correct_answer": "Play continues",
+    "explanation": "Backing up alone is not an offence unless a valid dismissal attempt is completed under the Law.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-063",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball deflects off the wicket-keeper's glove and the batters run one. What is the correct ruling?",
+    "options": [
+      "Leg bye",
+      "Bye",
+      "No ball",
+      "Wide"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball did not hit the bat and runs are completed, they are Byes.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-064",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker hits the ball into the ground and it stops near the pitch. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Still in play",
+      "Six",
+      "Wide"
+    ],
+    "correct_answer": "Still in play",
+    "explanation": "A ball remains live until it becomes dead under the Laws.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-065",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the wicket-keeper cleanly collects a Wide and no run is attempted. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Wide",
+      "Dead ball",
+      "No ball"
+    ],
+    "correct_answer": "Wide",
+    "explanation": "If a delivery is called Wide, that is the scoring classification for the extra.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-066",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball touches the striker's bat and then rolls to point. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Runs to the striker",
+      "Wide",
+      "Leg bye"
+    ],
+    "correct_answer": "Runs to the striker",
+    "explanation": "Runs from a ball that touched the bat are credited to the striker.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-067",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball misses everything and the batters complete two runs. What is the correct ruling?",
+    "options": [
+      "Leg bye",
+      "Bye",
+      "Runs to the striker",
+      "No ball"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball misses bat and body, completed runs are Byes.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-068",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker is safely grounded when the wicket is put down. What is the correct ruling?",
+    "options": [
+      "Run out",
+      "Not out",
+      "Bowled",
+      "Stumped"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "A batter grounded in their crease is not out merely because the wicket is put down.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-069",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the sixth legal ball is followed by a completed single. What is the correct ruling?",
+    "options": [
+      "Keep bowling",
+      "Call Over when the ball is dead",
+      "Change the ball",
+      "Award a boundary"
+    ],
+    "correct_answer": "Call Over when the ball is dead",
+    "explanation": "The over ends after six valid balls once the ball is dead.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-070",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball reaches the boundary after touching the batter's bat. What is the correct ruling?",
+    "options": [
+      "Four Byes",
+      "Four to the striker",
+      "Dead ball",
+      "Leg byes"
+    ],
+    "correct_answer": "Four to the striker",
+    "explanation": "If the ball has touched the bat, boundary runs are credited to the striker.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-071",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the bowler delivers from the wrong side of the wicket and it is otherwise fair. What is the correct ruling?",
+    "options": [
+      "Automatic No ball",
+      "Dead ball and reset if the umpire intervenes before delivery",
+      "Free hit",
+      "Wide"
+    ],
+    "correct_answer": "Dead ball and reset if the umpire intervenes before delivery",
+    "explanation": "The umpire should manage an incorrect mode of delivery before completion if required.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-072",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the umpire is satisfied that the striker was within reach of the ball. What is the correct ruling?",
+    "options": [
+      "Call Wide",
+      "Do not call Wide",
+      "Call Dead ball",
+      "Call No ball"
+    ],
+    "correct_answer": "Do not call Wide",
+    "explanation": "If the striker could reach the ball in a normal stance, it should not be called Wide.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-073",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker leaves the crease early but no wicket is put down. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Play continues",
+      "Timed out",
+      "Run out"
+    ],
+    "correct_answer": "Play continues",
+    "explanation": "No dismissal occurs unless the wicket is fairly put down under the correct Law.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-074",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the non-striker backs up but no attempt is made to run them out. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Play continues",
+      "No ball",
+      "Five penalty runs"
+    ],
+    "correct_answer": "Play continues",
+    "explanation": "Backing up alone is not an offence unless a valid dismissal attempt is completed under the Law.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-075",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball deflects off the wicket-keeper's glove and the batters run one. What is the correct ruling?",
+    "options": [
+      "Leg bye",
+      "Bye",
+      "No ball",
+      "Wide"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball did not hit the bat and runs are completed, they are Byes.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-076",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker hits the ball into the ground and it stops near the pitch. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Still in play",
+      "Six",
+      "Wide"
+    ],
+    "correct_answer": "Still in play",
+    "explanation": "A ball remains live until it becomes dead under the Laws.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-077",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the wicket-keeper cleanly collects a Wide and no run is attempted. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Wide",
+      "Dead ball",
+      "No ball"
+    ],
+    "correct_answer": "Wide",
+    "explanation": "If a delivery is called Wide, that is the scoring classification for the extra.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-078",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball touches the striker's bat and then rolls to point. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Runs to the striker",
+      "Wide",
+      "Leg bye"
+    ],
+    "correct_answer": "Runs to the striker",
+    "explanation": "Runs from a ball that touched the bat are credited to the striker.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-079",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball misses everything and the batters complete two runs. What is the correct ruling?",
+    "options": [
+      "Leg bye",
+      "Bye",
+      "Runs to the striker",
+      "No ball"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball misses bat and body, completed runs are Byes.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-080",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker is safely grounded when the wicket is put down. What is the correct ruling?",
+    "options": [
+      "Run out",
+      "Not out",
+      "Bowled",
+      "Stumped"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "A batter grounded in their crease is not out merely because the wicket is put down.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-081",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the sixth legal ball is followed by a completed single. What is the correct ruling?",
+    "options": [
+      "Keep bowling",
+      "Call Over when the ball is dead",
+      "Change the ball",
+      "Award a boundary"
+    ],
+    "correct_answer": "Call Over when the ball is dead",
+    "explanation": "The over ends after six valid balls once the ball is dead.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-082",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball reaches the boundary after touching the batter's bat. What is the correct ruling?",
+    "options": [
+      "Four Byes",
+      "Four to the striker",
+      "Dead ball",
+      "Leg byes"
+    ],
+    "correct_answer": "Four to the striker",
+    "explanation": "If the ball has touched the bat, boundary runs are credited to the striker.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-083",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the bowler delivers from the wrong side of the wicket and it is otherwise fair. What is the correct ruling?",
+    "options": [
+      "Automatic No ball",
+      "Dead ball and reset if the umpire intervenes before delivery",
+      "Free hit",
+      "Wide"
+    ],
+    "correct_answer": "Dead ball and reset if the umpire intervenes before delivery",
+    "explanation": "The umpire should manage an incorrect mode of delivery before completion if required.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-084",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the umpire is satisfied that the striker was within reach of the ball. What is the correct ruling?",
+    "options": [
+      "Call Wide",
+      "Do not call Wide",
+      "Call Dead ball",
+      "Call No ball"
+    ],
+    "correct_answer": "Do not call Wide",
+    "explanation": "If the striker could reach the ball in a normal stance, it should not be called Wide.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-085",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker leaves the crease early but no wicket is put down. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Play continues",
+      "Timed out",
+      "Run out"
+    ],
+    "correct_answer": "Play continues",
+    "explanation": "No dismissal occurs unless the wicket is fairly put down under the correct Law.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-086",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the non-striker backs up but no attempt is made to run them out. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Play continues",
+      "No ball",
+      "Five penalty runs"
+    ],
+    "correct_answer": "Play continues",
+    "explanation": "Backing up alone is not an offence unless a valid dismissal attempt is completed under the Law.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-087",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball deflects off the wicket-keeper's glove and the batters run one. What is the correct ruling?",
+    "options": [
+      "Leg bye",
+      "Bye",
+      "No ball",
+      "Wide"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball did not hit the bat and runs are completed, they are Byes.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-088",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker hits the ball into the ground and it stops near the pitch. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Still in play",
+      "Six",
+      "Wide"
+    ],
+    "correct_answer": "Still in play",
+    "explanation": "A ball remains live until it becomes dead under the Laws.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-089",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the wicket-keeper cleanly collects a Wide and no run is attempted. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Wide",
+      "Dead ball",
+      "No ball"
+    ],
+    "correct_answer": "Wide",
+    "explanation": "If a delivery is called Wide, that is the scoring classification for the extra.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-090",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball touches the striker's bat and then rolls to point. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Runs to the striker",
+      "Wide",
+      "Leg bye"
+    ],
+    "correct_answer": "Runs to the striker",
+    "explanation": "Runs from a ball that touched the bat are credited to the striker.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-091",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball misses everything and the batters complete two runs. What is the correct ruling?",
+    "options": [
+      "Leg bye",
+      "Bye",
+      "Runs to the striker",
+      "No ball"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball misses bat and body, completed runs are Byes.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-092",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker is safely grounded when the wicket is put down. What is the correct ruling?",
+    "options": [
+      "Run out",
+      "Not out",
+      "Bowled",
+      "Stumped"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "A batter grounded in their crease is not out merely because the wicket is put down.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-093",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the sixth legal ball is followed by a completed single. What is the correct ruling?",
+    "options": [
+      "Keep bowling",
+      "Call Over when the ball is dead",
+      "Change the ball",
+      "Award a boundary"
+    ],
+    "correct_answer": "Call Over when the ball is dead",
+    "explanation": "The over ends after six valid balls once the ball is dead.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-094",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball reaches the boundary after touching the batter's bat. What is the correct ruling?",
+    "options": [
+      "Four Byes",
+      "Four to the striker",
+      "Dead ball",
+      "Leg byes"
+    ],
+    "correct_answer": "Four to the striker",
+    "explanation": "If the ball has touched the bat, boundary runs are credited to the striker.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-095",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the bowler delivers from the wrong side of the wicket and it is otherwise fair. What is the correct ruling?",
+    "options": [
+      "Automatic No ball",
+      "Dead ball and reset if the umpire intervenes before delivery",
+      "Free hit",
+      "Wide"
+    ],
+    "correct_answer": "Dead ball and reset if the umpire intervenes before delivery",
+    "explanation": "The umpire should manage an incorrect mode of delivery before completion if required.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-096",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the umpire is satisfied that the striker was within reach of the ball. What is the correct ruling?",
+    "options": [
+      "Call Wide",
+      "Do not call Wide",
+      "Call Dead ball",
+      "Call No ball"
+    ],
+    "correct_answer": "Do not call Wide",
+    "explanation": "If the striker could reach the ball in a normal stance, it should not be called Wide.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-097",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker leaves the crease early but no wicket is put down. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Play continues",
+      "Timed out",
+      "Run out"
+    ],
+    "correct_answer": "Play continues",
+    "explanation": "No dismissal occurs unless the wicket is fairly put down under the correct Law.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-098",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the non-striker backs up but no attempt is made to run them out. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Play continues",
+      "No ball",
+      "Five penalty runs"
+    ],
+    "correct_answer": "Play continues",
+    "explanation": "Backing up alone is not an offence unless a valid dismissal attempt is completed under the Law.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-099",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball deflects off the wicket-keeper's glove and the batters run one. What is the correct ruling?",
+    "options": [
+      "Leg bye",
+      "Bye",
+      "No ball",
+      "Wide"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball did not hit the bat and runs are completed, they are Byes.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-100",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker hits the ball into the ground and it stops near the pitch. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Still in play",
+      "Six",
+      "Wide"
+    ],
+    "correct_answer": "Still in play",
+    "explanation": "A ball remains live until it becomes dead under the Laws.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-101",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the wicket-keeper cleanly collects a Wide and no run is attempted. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Wide",
+      "Dead ball",
+      "No ball"
+    ],
+    "correct_answer": "Wide",
+    "explanation": "If a delivery is called Wide, that is the scoring classification for the extra.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-102",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball touches the striker's bat and then rolls to point. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Runs to the striker",
+      "Wide",
+      "Leg bye"
+    ],
+    "correct_answer": "Runs to the striker",
+    "explanation": "Runs from a ball that touched the bat are credited to the striker.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-103",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball misses everything and the batters complete two runs. What is the correct ruling?",
+    "options": [
+      "Leg bye",
+      "Bye",
+      "Runs to the striker",
+      "No ball"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball misses bat and body, completed runs are Byes.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-104",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker is safely grounded when the wicket is put down. What is the correct ruling?",
+    "options": [
+      "Run out",
+      "Not out",
+      "Bowled",
+      "Stumped"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "A batter grounded in their crease is not out merely because the wicket is put down.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-105",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the sixth legal ball is followed by a completed single. What is the correct ruling?",
+    "options": [
+      "Keep bowling",
+      "Call Over when the ball is dead",
+      "Change the ball",
+      "Award a boundary"
+    ],
+    "correct_answer": "Call Over when the ball is dead",
+    "explanation": "The over ends after six valid balls once the ball is dead.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-106",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball reaches the boundary after touching the batter's bat. What is the correct ruling?",
+    "options": [
+      "Four Byes",
+      "Four to the striker",
+      "Dead ball",
+      "Leg byes"
+    ],
+    "correct_answer": "Four to the striker",
+    "explanation": "If the ball has touched the bat, boundary runs are credited to the striker.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-107",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the bowler delivers from the wrong side of the wicket and it is otherwise fair. What is the correct ruling?",
+    "options": [
+      "Automatic No ball",
+      "Dead ball and reset if the umpire intervenes before delivery",
+      "Free hit",
+      "Wide"
+    ],
+    "correct_answer": "Dead ball and reset if the umpire intervenes before delivery",
+    "explanation": "The umpire should manage an incorrect mode of delivery before completion if required.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-108",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the umpire is satisfied that the striker was within reach of the ball. What is the correct ruling?",
+    "options": [
+      "Call Wide",
+      "Do not call Wide",
+      "Call Dead ball",
+      "Call No ball"
+    ],
+    "correct_answer": "Do not call Wide",
+    "explanation": "If the striker could reach the ball in a normal stance, it should not be called Wide.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-109",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker leaves the crease early but no wicket is put down. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Play continues",
+      "Timed out",
+      "Run out"
+    ],
+    "correct_answer": "Play continues",
+    "explanation": "No dismissal occurs unless the wicket is fairly put down under the correct Law.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-110",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the non-striker backs up but no attempt is made to run them out. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Play continues",
+      "No ball",
+      "Five penalty runs"
+    ],
+    "correct_answer": "Play continues",
+    "explanation": "Backing up alone is not an offence unless a valid dismissal attempt is completed under the Law.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-111",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball deflects off the wicket-keeper's glove and the batters run one. What is the correct ruling?",
+    "options": [
+      "Leg bye",
+      "Bye",
+      "No ball",
+      "Wide"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball did not hit the bat and runs are completed, they are Byes.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-112",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker hits the ball into the ground and it stops near the pitch. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Still in play",
+      "Six",
+      "Wide"
+    ],
+    "correct_answer": "Still in play",
+    "explanation": "A ball remains live until it becomes dead under the Laws.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-113",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the wicket-keeper cleanly collects a Wide and no run is attempted. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Wide",
+      "Dead ball",
+      "No ball"
+    ],
+    "correct_answer": "Wide",
+    "explanation": "If a delivery is called Wide, that is the scoring classification for the extra.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-114",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball touches the striker's bat and then rolls to point. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Runs to the striker",
+      "Wide",
+      "Leg bye"
+    ],
+    "correct_answer": "Runs to the striker",
+    "explanation": "Runs from a ball that touched the bat are credited to the striker.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-115",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball misses everything and the batters complete two runs. What is the correct ruling?",
+    "options": [
+      "Leg bye",
+      "Bye",
+      "Runs to the striker",
+      "No ball"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball misses bat and body, completed runs are Byes.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-116",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the striker is safely grounded when the wicket is put down. What is the correct ruling?",
+    "options": [
+      "Run out",
+      "Not out",
+      "Bowled",
+      "Stumped"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "A batter grounded in their crease is not out merely because the wicket is put down.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-117",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the sixth legal ball is followed by a completed single. What is the correct ruling?",
+    "options": [
+      "Keep bowling",
+      "Call Over when the ball is dead",
+      "Change the ball",
+      "Award a boundary"
+    ],
+    "correct_answer": "Call Over when the ball is dead",
+    "explanation": "The over ends after six valid balls once the ball is dead.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-118",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the ball reaches the boundary after touching the batter's bat. What is the correct ruling?",
+    "options": [
+      "Four Byes",
+      "Four to the striker",
+      "Dead ball",
+      "Leg byes"
+    ],
+    "correct_answer": "Four to the striker",
+    "explanation": "If the ball has touched the bat, boundary runs are credited to the striker.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-119",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the bowler delivers from the wrong side of the wicket and it is otherwise fair. What is the correct ruling?",
+    "options": [
+      "Automatic No ball",
+      "Dead ball and reset if the umpire intervenes before delivery",
+      "Free hit",
+      "Wide"
+    ],
+    "correct_answer": "Dead ball and reset if the umpire intervenes before delivery",
+    "explanation": "The umpire should manage an incorrect mode of delivery before completion if required.",
+    "difficulty": 1,
+    "scenario_type": "general-play"
+  },
+  {
+    "id": "gully-120",
+    "level": "gully-cricket",
+    "law_refs": [
+      "Law 17",
+      "Law 18",
+      "Law 20",
+      "Law 21",
+      "Law 22",
+      "Law 23",
+      "Law 31",
+      "Law 38"
+    ],
+    "question": "In a grassroots match, the umpire is satisfied that the striker was within reach of the ball. What is the correct ruling?",
+    "options": [
+      "Call Wide",
+      "Do not call Wide",
+      "Call Dead ball",
+      "Call No ball"
+    ],
+    "correct_answer": "Do not call Wide",
+    "explanation": "If the striker could reach the ball in a normal stance, it should not be called Wide.",
+    "difficulty": 2,
+    "scenario_type": "general-play"
+  }
+]

@@ -1,0 +1,2410 @@
+[
+  {
+    "id": "international-001",
+    "level": "international-level",
+    "law_refs": [
+      "Law 19",
+      "Law 21",
+      "Law 22",
+      "Law 28",
+      "Law 37",
+      "Law 39",
+      "Law 40"
+    ],
+    "question": "At international level, the striker receives a No ball, misses it, and is then stumped by the wicket-keeper. What is the correct ruling?",
+    "options": [
+      "Only the dismissal stands",
+      "Not out Stumped; No ball stands",
+      "Dead ball only",
+      "No decision can be made"
+    ],
+    "correct_answer": "Not out Stumped; No ball stands",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-002",
+    "level": "international-level",
+    "law_refs": [
+      "Law 19",
+      "Law 21",
+      "Law 22",
+      "Law 28",
+      "Law 37",
+      "Law 39",
+      "Law 40"
+    ],
+    "question": "At international level, the striker receives a Wide and the wicket-keeper breaks the wicket with the striker out of the ground and not running. What is the correct ruling?",
+    "options": [
+      "Only the dismissal stands",
+      "Out Stumped; Wide stands",
+      "Dead ball only",
+      "No decision can be made"
+    ],
+    "correct_answer": "Out Stumped; Wide stands",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-003",
+    "level": "international-level",
+    "law_refs": [
+      "Law 19",
+      "Law 21",
+      "Law 22",
+      "Law 28",
+      "Law 37",
+      "Law 39",
+      "Law 40"
+    ],
+    "question": "At international level, the striker hits the ball and is caught, but the catcher brushed the boundary while in contact with the ball. What is the correct ruling?",
+    "options": [
+      "Only the dismissal stands",
+      "Not out; boundary scored if applicable",
+      "Dead ball only",
+      "No decision can be made"
+    ],
+    "correct_answer": "Not out; boundary scored if applicable",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-004",
+    "level": "international-level",
+    "law_refs": [
+      "Law 19",
+      "Law 21",
+      "Law 22",
+      "Law 28",
+      "Law 37",
+      "Law 39",
+      "Law 40"
+    ],
+    "question": "At international level, the ball is hit into a helmet left on the field by the fielding side. What is the correct ruling?",
+    "options": [
+      "Only the dismissal stands",
+      "Five penalty runs to the batting side",
+      "Dead ball only",
+      "No decision can be made"
+    ],
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-005",
+    "level": "international-level",
+    "law_refs": [
+      "Law 19",
+      "Law 21",
+      "Law 22",
+      "Law 28",
+      "Law 37",
+      "Law 39",
+      "Law 40"
+    ],
+    "question": "At international level, the incoming batter is not ready in time after a fall of wicket and the fielding side appeals. What is the correct ruling?",
+    "options": [
+      "Only the dismissal stands",
+      "Out Timed out",
+      "Dead ball only",
+      "No decision can be made"
+    ],
+    "correct_answer": "Out Timed out",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-006",
+    "level": "international-level",
+    "law_refs": [
+      "Law 19",
+      "Law 21",
+      "Law 22",
+      "Law 28",
+      "Law 37",
+      "Law 39",
+      "Law 40"
+    ],
+    "question": "At international level, the striker intentionally kicks away the ball to prevent a run-out after setting off for a run. What is the correct ruling?",
+    "options": [
+      "Only the dismissal stands",
+      "Out Obstructing the field",
+      "Dead ball only",
+      "No decision can be made"
+    ],
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Elite umpiring often depends on combining multiple Laws accurately in one incident rather than applying just one rule in isolation.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-007",
+    "level": "international-level",
+    "law_refs": [
+      "Law 33",
+      "Law 34",
+      "Law 35",
+      "Law 36",
+      "Law 37",
+      "Law 40"
+    ],
+    "question": "the striker deliberately hits the ball a second time to score runs. Which dismissal applies?",
+    "options": [
+      "Five penalty runs",
+      "Out Hit the ball twice",
+      "Not out",
+      "Dead ball"
+    ],
+    "correct_answer": "Out Hit the ball twice",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-008",
+    "level": "international-level",
+    "law_refs": [
+      "Law 33",
+      "Law 34",
+      "Law 35",
+      "Law 36",
+      "Law 37",
+      "Law 40"
+    ],
+    "question": "a batter arrives late enough after a wicket and a valid appeal is made. Which dismissal applies?",
+    "options": [
+      "Five penalty runs",
+      "Out Timed out",
+      "Not out",
+      "Dead ball"
+    ],
+    "correct_answer": "Out Timed out",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-009",
+    "level": "international-level",
+    "law_refs": [
+      "Law 33",
+      "Law 34",
+      "Law 35",
+      "Law 36",
+      "Law 37",
+      "Law 40"
+    ],
+    "question": "the striker breaks the wicket with bat or person while setting up to receive the ball from a fair delivery. Which dismissal applies?",
+    "options": [
+      "Five penalty runs",
+      "Out Hit wicket",
+      "Not out",
+      "Dead ball"
+    ],
+    "correct_answer": "Out Hit wicket",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-010",
+    "level": "international-level",
+    "law_refs": [
+      "Law 33",
+      "Law 34",
+      "Law 35",
+      "Law 36",
+      "Law 37",
+      "Law 40"
+    ],
+    "question": "the striker deliberately obstructs a throw at the striker's end. Which dismissal applies?",
+    "options": [
+      "Five penalty runs",
+      "Out Obstructing the field",
+      "Not out",
+      "Dead ball"
+    ],
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-011",
+    "level": "international-level",
+    "law_refs": [
+      "Law 33",
+      "Law 34",
+      "Law 35",
+      "Law 36",
+      "Law 37",
+      "Law 40"
+    ],
+    "question": "the striker is grounded but a clean catch is taken from the bat. Which dismissal applies?",
+    "options": [
+      "Five penalty runs",
+      "Out Caught",
+      "Not out",
+      "Dead ball"
+    ],
+    "correct_answer": "Out Caught",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-012",
+    "level": "international-level",
+    "law_refs": [
+      "Law 33",
+      "Law 34",
+      "Law 35",
+      "Law 36",
+      "Law 37",
+      "Law 40"
+    ],
+    "question": "the striker is hit on the pad first, all LBW conditions are met, and a valid appeal follows. Which dismissal applies?",
+    "options": [
+      "Five penalty runs",
+      "Out LBW",
+      "Not out",
+      "Dead ball"
+    ],
+    "correct_answer": "Out LBW",
+    "explanation": "The umpire must identify the precise mode of dismissal and the conditions attached to it.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-013",
+    "level": "international-level",
+    "law_refs": [
+      "Law 18",
+      "Law 21",
+      "Law 22",
+      "Law 23"
+    ],
+    "question": "the ball hits the striker's pad after an attempted shot and the batters complete three runs. What should the umpire record?",
+    "options": [
+      "Five penalty runs",
+      "Three Leg byes",
+      "Dead ball",
+      "Only one run"
+    ],
+    "correct_answer": "Three Leg byes",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "international-014",
+    "level": "international-level",
+    "law_refs": [
+      "Law 18",
+      "Law 21",
+      "Law 22",
+      "Law 23"
+    ],
+    "question": "the ball misses bat and body entirely and the batters complete two runs. What should the umpire record?",
+    "options": [
+      "Five penalty runs",
+      "Two Byes",
+      "Dead ball",
+      "Only one run"
+    ],
+    "correct_answer": "Two Byes",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "international-015",
+    "level": "international-level",
+    "law_refs": [
+      "Law 18",
+      "Law 21",
+      "Law 22",
+      "Law 23"
+    ],
+    "question": "the striker edges the ball fine and it reaches the boundary. What should the umpire record?",
+    "options": [
+      "Five penalty runs",
+      "Four to the striker",
+      "Dead ball",
+      "Only one run"
+    ],
+    "correct_answer": "Four to the striker",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "international-016",
+    "level": "international-level",
+    "law_refs": [
+      "Law 18",
+      "Law 21",
+      "Law 22",
+      "Law 23"
+    ],
+    "question": "the ball is called No ball and then runs are completed from the bat. What should the umpire record?",
+    "options": [
+      "Five penalty runs",
+      "No ball plus the batting runs",
+      "Dead ball",
+      "Only one run"
+    ],
+    "correct_answer": "No ball plus the batting runs",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "international-017",
+    "level": "international-level",
+    "law_refs": [
+      "Law 18",
+      "Law 21",
+      "Law 22",
+      "Law 23"
+    ],
+    "question": "the ball is called Wide and the batters also run. What should the umpire record?",
+    "options": [
+      "Five penalty runs",
+      "Wide plus any completed runs as Wides",
+      "Dead ball",
+      "Only one run"
+    ],
+    "correct_answer": "Wide plus any completed runs as Wides",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "international-018",
+    "level": "international-level",
+    "law_refs": [
+      "Law 18",
+      "Law 21",
+      "Law 22",
+      "Law 23"
+    ],
+    "question": "the ball hits the striker's body with no shot and no attempt to avoid contact, then they run. What should the umpire record?",
+    "options": [
+      "Five penalty runs",
+      "Leg byes are not allowed",
+      "Dead ball",
+      "Only one run"
+    ],
+    "correct_answer": "Leg byes are not allowed",
+    "explanation": "Scoring decisions often require correct classification between byes, leg byes, wides, no-balls, and runs to the striker.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "international-019",
+    "level": "international-level",
+    "law_refs": [
+      "Law 11",
+      "Law 12",
+      "Law 20",
+      "Law 41",
+      "Law 42"
+    ],
+    "question": "bad light worsens suddenly to an unsafe level. What is the correct umpiring response?",
+    "options": [
+      "Let the captains decide alone",
+      "The umpires should suspend play",
+      "Award the batting side six runs",
+      "Change the innings immediately"
+    ],
+    "correct_answer": "The umpires should suspend play",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself.",
+    "difficulty": 5,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "international-020",
+    "level": "international-level",
+    "law_refs": [
+      "Law 11",
+      "Law 12",
+      "Law 20",
+      "Law 41",
+      "Law 42"
+    ],
+    "question": "the fielding side wastes time repeatedly after warning. What is the correct umpiring response?",
+    "options": [
+      "Let the captains decide alone",
+      "Apply the Law on unfair play or conduct",
+      "Award the batting side six runs",
+      "Change the innings immediately"
+    ],
+    "correct_answer": "Apply the Law on unfair play or conduct",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself.",
+    "difficulty": 5,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "international-021",
+    "level": "international-level",
+    "law_refs": [
+      "Law 11",
+      "Law 12",
+      "Law 20",
+      "Law 41",
+      "Law 42"
+    ],
+    "question": "a player commits a Level 4 conduct offence. What is the correct umpiring response?",
+    "options": [
+      "Let the captains decide alone",
+      "Apply the strongest conduct sanction available under Law 42",
+      "Award the batting side six runs",
+      "Change the innings immediately"
+    ],
+    "correct_answer": "Apply the strongest conduct sanction available under Law 42",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself.",
+    "difficulty": 5,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "international-022",
+    "level": "international-level",
+    "law_refs": [
+      "Law 11",
+      "Law 12",
+      "Law 20",
+      "Law 41",
+      "Law 42"
+    ],
+    "question": "the captains disagree on whether conditions are fit but the umpire judges them unsafe. What is the correct umpiring response?",
+    "options": [
+      "Let the captains decide alone",
+      "The umpire's decision controls play",
+      "Award the batting side six runs",
+      "Change the innings immediately"
+    ],
+    "correct_answer": "The umpire's decision controls play",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself.",
+    "difficulty": 5,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "international-023",
+    "level": "international-level",
+    "law_refs": [
+      "Law 11",
+      "Law 12",
+      "Law 20",
+      "Law 41",
+      "Law 42"
+    ],
+    "question": "a side asks for an unscheduled drinks break without lawful basis. What is the correct umpiring response?",
+    "options": [
+      "Let the captains decide alone",
+      "Refuse unless the playing conditions lawfully permit it",
+      "Award the batting side six runs",
+      "Change the innings immediately"
+    ],
+    "correct_answer": "Refuse unless the playing conditions lawfully permit it",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself.",
+    "difficulty": 5,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "international-024",
+    "level": "international-level",
+    "law_refs": [
+      "Law 11",
+      "Law 12",
+      "Law 20",
+      "Law 41",
+      "Law 42"
+    ],
+    "question": "rain starts during the run-up before delivery. What is the correct umpiring response?",
+    "options": [
+      "Let the captains decide alone",
+      "The umpire may intervene and call Dead ball or cease play as appropriate",
+      "Award the batting side six runs",
+      "Change the innings immediately"
+    ],
+    "correct_answer": "The umpire may intervene and call Dead ball or cease play as appropriate",
+    "explanation": "At elite level, match control is just as important as decision accuracy on the ball itself.",
+    "difficulty": 5,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "international-025",
+    "level": "international-level",
+    "law_refs": [
+      "Law 18",
+      "Law 19",
+      "Law 20",
+      "Law 33",
+      "Law 38"
+    ],
+    "question": "the batters cross for a second run but one is run out before the run is completed. How should the score be determined?",
+    "options": [
+      "Award five penalty runs instead",
+      "That second run does not count",
+      "Every crossed run counts",
+      "No boundary can ever be added"
+    ],
+    "correct_answer": "That second run does not count",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "international-026",
+    "level": "international-level",
+    "law_refs": [
+      "Law 18",
+      "Law 19",
+      "Law 20",
+      "Law 33",
+      "Law 38"
+    ],
+    "question": "the batters had completed one run before a later run-out while attempting another. How should the score be determined?",
+    "options": [
+      "Award five penalty runs instead",
+      "The completed first run counts",
+      "Every crossed run counts",
+      "No boundary can ever be added"
+    ],
+    "correct_answer": "The completed first run counts",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "international-027",
+    "level": "international-level",
+    "law_refs": [
+      "Law 18",
+      "Law 19",
+      "Law 20",
+      "Law 33",
+      "Law 38"
+    ],
+    "question": "the ball reaches the boundary during an overthrow after one run is already completed. How should the score be determined?",
+    "options": [
+      "Award five penalty runs instead",
+      "Count the completed run plus the boundary allowance",
+      "Every crossed run counts",
+      "No boundary can ever be added"
+    ],
+    "correct_answer": "Count the completed run plus the boundary allowance",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "international-028",
+    "level": "international-level",
+    "law_refs": [
+      "Law 18",
+      "Law 19",
+      "Law 20",
+      "Law 33",
+      "Law 38"
+    ],
+    "question": "a batter is run out before either batter makes good the first run. How should the score be determined?",
+    "options": [
+      "Award five penalty runs instead",
+      "No run is scored from that attempt",
+      "Every crossed run counts",
+      "No boundary can ever be added"
+    ],
+    "correct_answer": "No run is scored from that attempt",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "international-029",
+    "level": "international-level",
+    "law_refs": [
+      "Law 18",
+      "Law 19",
+      "Law 20",
+      "Law 33",
+      "Law 38"
+    ],
+    "question": "the striker is caught before any attempted run is completed. How should the score be determined?",
+    "options": [
+      "Award five penalty runs instead",
+      "No run can be scored from that ball unless otherwise allowed by Law",
+      "Every crossed run counts",
+      "No boundary can ever be added"
+    ],
+    "correct_answer": "No run can be scored from that ball unless otherwise allowed by Law",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "international-030",
+    "level": "international-level",
+    "law_refs": [
+      "Law 18",
+      "Law 19",
+      "Law 20",
+      "Law 33",
+      "Law 38"
+    ],
+    "question": "a lodged-ball dead-ball situation occurs after only one of two attempted runs was completed. How should the score be determined?",
+    "options": [
+      "Award five penalty runs instead",
+      "Only lawfully completed runs can count",
+      "Every crossed run counts",
+      "No boundary can ever be added"
+    ],
+    "correct_answer": "Only lawfully completed runs can count",
+    "explanation": "International-level scoring questions often depend on the precise timing of completion, dismissal, and dead-ball events.",
+    "difficulty": 5,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "international-031",
+    "level": "international-level",
+    "law_refs": [
+      "Law 19",
+      "Law 33"
+    ],
+    "question": "At international level, a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
+    "options": [
+      "Dead ball only",
+      "Boundary scored",
+      "Out Caught",
+      "Play on"
+    ],
+    "correct_answer": "Boundary scored",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch.",
+    "difficulty": 5,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "international-032",
+    "level": "international-level",
+    "law_refs": [
+      "Law 37"
+    ],
+    "question": "At international level, the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Out Obstructing the field",
+      "Not out",
+      "Out Hit the ball twice"
+    ],
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37.",
+    "difficulty": 5,
+    "scenario_type": "obstruction"
+  },
+  {
+    "id": "international-033",
+    "level": "international-level",
+    "law_refs": [
+      "Law 40"
+    ],
+    "question": "At international level, the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
+    "options": [
+      "Award five penalty runs",
+      "Out Timed out",
+      "Not out",
+      "Dead ball"
+    ],
+    "correct_answer": "Out Timed out",
+    "explanation": "The time limit still applies once the previous wicket falls.",
+    "difficulty": 5,
+    "scenario_type": "timed-out"
+  },
+  {
+    "id": "international-034",
+    "level": "international-level",
+    "law_refs": [
+      "Law 35"
+    ],
+    "question": "At international level, the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Out Hit wicket may apply",
+      "Not out",
+      "Out Run out only"
+    ],
+    "correct_answer": "Out Hit wicket may apply",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-035",
+    "level": "international-level",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "At international level, the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
+    "options": [
+      "Wide",
+      "Out LBW",
+      "Not out LBW",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out LBW",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met.",
+    "difficulty": 5,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "international-036",
+    "level": "international-level",
+    "law_refs": [
+      "Law 34"
+    ],
+    "question": "At international level, the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Not out",
+      "Out Hit the ball twice",
+      "Out Obstructing the field"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "The protective exception remains valid.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-037",
+    "level": "international-level",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "At international level, the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
+    "options": [
+      "Boundary four",
+      "Five penalty runs to the batting side",
+      "Play on",
+      "No ball"
+    ],
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Detached equipment used to field the ball is penalized.",
+    "difficulty": 5,
+    "scenario_type": "fielding"
+  },
+  {
+    "id": "international-038",
+    "level": "international-level",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "At international level, bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
+    "options": [
+      "The ball must be delivered",
+      "The umpire may suspend play",
+      "The striker decides",
+      "Fielding captain decides"
+    ],
+    "correct_answer": "The umpire may suspend play",
+    "explanation": "Safety and fitness for play remain with the umpires.",
+    "difficulty": 5,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "international-039",
+    "level": "international-level",
+    "law_refs": [
+      "Law 32"
+    ],
+    "question": "At international level, the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
+    "options": [
+      "Wide",
+      "Out Bowled",
+      "Not out without appeal",
+      "Dead ball only"
+    ],
+    "correct_answer": "Out Bowled",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-040",
+    "level": "international-level",
+    "law_refs": [
+      "Law 41"
+    ],
+    "question": "At international level, a side repeatedly tampers with the ball after warning. What is the correct ruling?",
+    "options": [
+      "Change the innings",
+      "Apply unfair play sanctions",
+      "Ignore it",
+      "Award striker six runs only"
+    ],
+    "correct_answer": "Apply unfair play sanctions",
+    "explanation": "Ball tampering is governed by the unfair play Law.",
+    "difficulty": 5,
+    "scenario_type": "unfair-play"
+  },
+  {
+    "id": "international-041",
+    "level": "international-level",
+    "law_refs": [
+      "Law 20",
+      "Law 18"
+    ],
+    "question": "At international level, the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
+    "options": [
+      "No ball",
+      "Dead ball; completed run may count",
+      "Out Caught",
+      "Automatic four"
+    ],
+    "correct_answer": "Dead ball; completed run may count",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws.",
+    "difficulty": 5,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "international-042",
+    "level": "international-level",
+    "law_refs": [
+      "Law 25"
+    ],
+    "question": "At international level, the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
+    "options": [
+      "Absent hurt only",
+      "Retired not out",
+      "Retired out",
+      "Timed out"
+    ],
+    "correct_answer": "Retired not out",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission.",
+    "difficulty": 5,
+    "scenario_type": "batters-innings"
+  },
+  {
+    "id": "international-043",
+    "level": "international-level",
+    "law_refs": [
+      "Law 21",
+      "Law 38"
+    ],
+    "question": "At international level, a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "No ball stands and Run out may also stand",
+      "Only No ball stands",
+      "Only Run out stands"
+    ],
+    "correct_answer": "No ball stands and Run out may also stand",
+    "explanation": "Run out is still possible from a No ball.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-044",
+    "level": "international-level",
+    "law_refs": [
+      "Law 22",
+      "Law 39"
+    ],
+    "question": "At international level, a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Wide stands and Stumped may also stand",
+      "Not out because it was a Wide",
+      "Only Wide stands"
+    ],
+    "correct_answer": "Wide stands and Stumped may also stand",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-045",
+    "level": "international-level",
+    "law_refs": [
+      "Law 19",
+      "Law 33"
+    ],
+    "question": "At international level, a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
+    "options": [
+      "Dead ball only",
+      "Boundary scored",
+      "Out Caught",
+      "Play on"
+    ],
+    "correct_answer": "Boundary scored",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch.",
+    "difficulty": 5,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "international-046",
+    "level": "international-level",
+    "law_refs": [
+      "Law 37"
+    ],
+    "question": "At international level, the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Out Obstructing the field",
+      "Not out",
+      "Out Hit the ball twice"
+    ],
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37.",
+    "difficulty": 5,
+    "scenario_type": "obstruction"
+  },
+  {
+    "id": "international-047",
+    "level": "international-level",
+    "law_refs": [
+      "Law 40"
+    ],
+    "question": "At international level, the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
+    "options": [
+      "Award five penalty runs",
+      "Out Timed out",
+      "Not out",
+      "Dead ball"
+    ],
+    "correct_answer": "Out Timed out",
+    "explanation": "The time limit still applies once the previous wicket falls.",
+    "difficulty": 5,
+    "scenario_type": "timed-out"
+  },
+  {
+    "id": "international-048",
+    "level": "international-level",
+    "law_refs": [
+      "Law 35"
+    ],
+    "question": "At international level, the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Out Hit wicket may apply",
+      "Not out",
+      "Out Run out only"
+    ],
+    "correct_answer": "Out Hit wicket may apply",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-049",
+    "level": "international-level",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "At international level, the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
+    "options": [
+      "Wide",
+      "Out LBW",
+      "Not out LBW",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out LBW",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met.",
+    "difficulty": 5,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "international-050",
+    "level": "international-level",
+    "law_refs": [
+      "Law 34"
+    ],
+    "question": "At international level, the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Not out",
+      "Out Hit the ball twice",
+      "Out Obstructing the field"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "The protective exception remains valid.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-051",
+    "level": "international-level",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "At international level, the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
+    "options": [
+      "Boundary four",
+      "Five penalty runs to the batting side",
+      "Play on",
+      "No ball"
+    ],
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Detached equipment used to field the ball is penalized.",
+    "difficulty": 5,
+    "scenario_type": "fielding"
+  },
+  {
+    "id": "international-052",
+    "level": "international-level",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "At international level, bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
+    "options": [
+      "The ball must be delivered",
+      "The umpire may suspend play",
+      "The striker decides",
+      "Fielding captain decides"
+    ],
+    "correct_answer": "The umpire may suspend play",
+    "explanation": "Safety and fitness for play remain with the umpires.",
+    "difficulty": 5,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "international-053",
+    "level": "international-level",
+    "law_refs": [
+      "Law 32"
+    ],
+    "question": "At international level, the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
+    "options": [
+      "Wide",
+      "Out Bowled",
+      "Not out without appeal",
+      "Dead ball only"
+    ],
+    "correct_answer": "Out Bowled",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-054",
+    "level": "international-level",
+    "law_refs": [
+      "Law 41"
+    ],
+    "question": "At international level, a side repeatedly tampers with the ball after warning. What is the correct ruling?",
+    "options": [
+      "Change the innings",
+      "Apply unfair play sanctions",
+      "Ignore it",
+      "Award striker six runs only"
+    ],
+    "correct_answer": "Apply unfair play sanctions",
+    "explanation": "Ball tampering is governed by the unfair play Law.",
+    "difficulty": 5,
+    "scenario_type": "unfair-play"
+  },
+  {
+    "id": "international-055",
+    "level": "international-level",
+    "law_refs": [
+      "Law 20",
+      "Law 18"
+    ],
+    "question": "At international level, the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
+    "options": [
+      "No ball",
+      "Dead ball; completed run may count",
+      "Out Caught",
+      "Automatic four"
+    ],
+    "correct_answer": "Dead ball; completed run may count",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws.",
+    "difficulty": 5,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "international-056",
+    "level": "international-level",
+    "law_refs": [
+      "Law 25"
+    ],
+    "question": "At international level, the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
+    "options": [
+      "Absent hurt only",
+      "Retired not out",
+      "Retired out",
+      "Timed out"
+    ],
+    "correct_answer": "Retired not out",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission.",
+    "difficulty": 5,
+    "scenario_type": "batters-innings"
+  },
+  {
+    "id": "international-057",
+    "level": "international-level",
+    "law_refs": [
+      "Law 21",
+      "Law 38"
+    ],
+    "question": "At international level, a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "No ball stands and Run out may also stand",
+      "Only No ball stands",
+      "Only Run out stands"
+    ],
+    "correct_answer": "No ball stands and Run out may also stand",
+    "explanation": "Run out is still possible from a No ball.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-058",
+    "level": "international-level",
+    "law_refs": [
+      "Law 22",
+      "Law 39"
+    ],
+    "question": "At international level, a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Wide stands and Stumped may also stand",
+      "Not out because it was a Wide",
+      "Only Wide stands"
+    ],
+    "correct_answer": "Wide stands and Stumped may also stand",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-059",
+    "level": "international-level",
+    "law_refs": [
+      "Law 19",
+      "Law 33"
+    ],
+    "question": "At international level, a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
+    "options": [
+      "Dead ball only",
+      "Boundary scored",
+      "Out Caught",
+      "Play on"
+    ],
+    "correct_answer": "Boundary scored",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch.",
+    "difficulty": 5,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "international-060",
+    "level": "international-level",
+    "law_refs": [
+      "Law 37"
+    ],
+    "question": "At international level, the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Out Obstructing the field",
+      "Not out",
+      "Out Hit the ball twice"
+    ],
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37.",
+    "difficulty": 5,
+    "scenario_type": "obstruction"
+  },
+  {
+    "id": "international-061",
+    "level": "international-level",
+    "law_refs": [
+      "Law 40"
+    ],
+    "question": "At international level, the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
+    "options": [
+      "Award five penalty runs",
+      "Out Timed out",
+      "Not out",
+      "Dead ball"
+    ],
+    "correct_answer": "Out Timed out",
+    "explanation": "The time limit still applies once the previous wicket falls.",
+    "difficulty": 5,
+    "scenario_type": "timed-out"
+  },
+  {
+    "id": "international-062",
+    "level": "international-level",
+    "law_refs": [
+      "Law 35"
+    ],
+    "question": "At international level, the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Out Hit wicket may apply",
+      "Not out",
+      "Out Run out only"
+    ],
+    "correct_answer": "Out Hit wicket may apply",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-063",
+    "level": "international-level",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "At international level, the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
+    "options": [
+      "Wide",
+      "Out LBW",
+      "Not out LBW",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out LBW",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met.",
+    "difficulty": 5,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "international-064",
+    "level": "international-level",
+    "law_refs": [
+      "Law 34"
+    ],
+    "question": "At international level, the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Not out",
+      "Out Hit the ball twice",
+      "Out Obstructing the field"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "The protective exception remains valid.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-065",
+    "level": "international-level",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "At international level, the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
+    "options": [
+      "Boundary four",
+      "Five penalty runs to the batting side",
+      "Play on",
+      "No ball"
+    ],
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Detached equipment used to field the ball is penalized.",
+    "difficulty": 5,
+    "scenario_type": "fielding"
+  },
+  {
+    "id": "international-066",
+    "level": "international-level",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "At international level, bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
+    "options": [
+      "The ball must be delivered",
+      "The umpire may suspend play",
+      "The striker decides",
+      "Fielding captain decides"
+    ],
+    "correct_answer": "The umpire may suspend play",
+    "explanation": "Safety and fitness for play remain with the umpires.",
+    "difficulty": 5,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "international-067",
+    "level": "international-level",
+    "law_refs": [
+      "Law 32"
+    ],
+    "question": "At international level, the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
+    "options": [
+      "Wide",
+      "Out Bowled",
+      "Not out without appeal",
+      "Dead ball only"
+    ],
+    "correct_answer": "Out Bowled",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-068",
+    "level": "international-level",
+    "law_refs": [
+      "Law 41"
+    ],
+    "question": "At international level, a side repeatedly tampers with the ball after warning. What is the correct ruling?",
+    "options": [
+      "Change the innings",
+      "Apply unfair play sanctions",
+      "Ignore it",
+      "Award striker six runs only"
+    ],
+    "correct_answer": "Apply unfair play sanctions",
+    "explanation": "Ball tampering is governed by the unfair play Law.",
+    "difficulty": 5,
+    "scenario_type": "unfair-play"
+  },
+  {
+    "id": "international-069",
+    "level": "international-level",
+    "law_refs": [
+      "Law 20",
+      "Law 18"
+    ],
+    "question": "At international level, the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
+    "options": [
+      "No ball",
+      "Dead ball; completed run may count",
+      "Out Caught",
+      "Automatic four"
+    ],
+    "correct_answer": "Dead ball; completed run may count",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws.",
+    "difficulty": 5,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "international-070",
+    "level": "international-level",
+    "law_refs": [
+      "Law 25"
+    ],
+    "question": "At international level, the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
+    "options": [
+      "Absent hurt only",
+      "Retired not out",
+      "Retired out",
+      "Timed out"
+    ],
+    "correct_answer": "Retired not out",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission.",
+    "difficulty": 5,
+    "scenario_type": "batters-innings"
+  },
+  {
+    "id": "international-071",
+    "level": "international-level",
+    "law_refs": [
+      "Law 21",
+      "Law 38"
+    ],
+    "question": "At international level, a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "No ball stands and Run out may also stand",
+      "Only No ball stands",
+      "Only Run out stands"
+    ],
+    "correct_answer": "No ball stands and Run out may also stand",
+    "explanation": "Run out is still possible from a No ball.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-072",
+    "level": "international-level",
+    "law_refs": [
+      "Law 22",
+      "Law 39"
+    ],
+    "question": "At international level, a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Wide stands and Stumped may also stand",
+      "Not out because it was a Wide",
+      "Only Wide stands"
+    ],
+    "correct_answer": "Wide stands and Stumped may also stand",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-073",
+    "level": "international-level",
+    "law_refs": [
+      "Law 19",
+      "Law 33"
+    ],
+    "question": "At international level, a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
+    "options": [
+      "Dead ball only",
+      "Boundary scored",
+      "Out Caught",
+      "Play on"
+    ],
+    "correct_answer": "Boundary scored",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch.",
+    "difficulty": 5,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "international-074",
+    "level": "international-level",
+    "law_refs": [
+      "Law 37"
+    ],
+    "question": "At international level, the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Out Obstructing the field",
+      "Not out",
+      "Out Hit the ball twice"
+    ],
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37.",
+    "difficulty": 5,
+    "scenario_type": "obstruction"
+  },
+  {
+    "id": "international-075",
+    "level": "international-level",
+    "law_refs": [
+      "Law 40"
+    ],
+    "question": "At international level, the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
+    "options": [
+      "Award five penalty runs",
+      "Out Timed out",
+      "Not out",
+      "Dead ball"
+    ],
+    "correct_answer": "Out Timed out",
+    "explanation": "The time limit still applies once the previous wicket falls.",
+    "difficulty": 5,
+    "scenario_type": "timed-out"
+  },
+  {
+    "id": "international-076",
+    "level": "international-level",
+    "law_refs": [
+      "Law 35"
+    ],
+    "question": "At international level, the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Out Hit wicket may apply",
+      "Not out",
+      "Out Run out only"
+    ],
+    "correct_answer": "Out Hit wicket may apply",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-077",
+    "level": "international-level",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "At international level, the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
+    "options": [
+      "Wide",
+      "Out LBW",
+      "Not out LBW",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out LBW",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met.",
+    "difficulty": 5,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "international-078",
+    "level": "international-level",
+    "law_refs": [
+      "Law 34"
+    ],
+    "question": "At international level, the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Not out",
+      "Out Hit the ball twice",
+      "Out Obstructing the field"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "The protective exception remains valid.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-079",
+    "level": "international-level",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "At international level, the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
+    "options": [
+      "Boundary four",
+      "Five penalty runs to the batting side",
+      "Play on",
+      "No ball"
+    ],
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Detached equipment used to field the ball is penalized.",
+    "difficulty": 5,
+    "scenario_type": "fielding"
+  },
+  {
+    "id": "international-080",
+    "level": "international-level",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "At international level, bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
+    "options": [
+      "The ball must be delivered",
+      "The umpire may suspend play",
+      "The striker decides",
+      "Fielding captain decides"
+    ],
+    "correct_answer": "The umpire may suspend play",
+    "explanation": "Safety and fitness for play remain with the umpires.",
+    "difficulty": 5,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "international-081",
+    "level": "international-level",
+    "law_refs": [
+      "Law 32"
+    ],
+    "question": "At international level, the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
+    "options": [
+      "Wide",
+      "Out Bowled",
+      "Not out without appeal",
+      "Dead ball only"
+    ],
+    "correct_answer": "Out Bowled",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-082",
+    "level": "international-level",
+    "law_refs": [
+      "Law 41"
+    ],
+    "question": "At international level, a side repeatedly tampers with the ball after warning. What is the correct ruling?",
+    "options": [
+      "Change the innings",
+      "Apply unfair play sanctions",
+      "Ignore it",
+      "Award striker six runs only"
+    ],
+    "correct_answer": "Apply unfair play sanctions",
+    "explanation": "Ball tampering is governed by the unfair play Law.",
+    "difficulty": 5,
+    "scenario_type": "unfair-play"
+  },
+  {
+    "id": "international-083",
+    "level": "international-level",
+    "law_refs": [
+      "Law 20",
+      "Law 18"
+    ],
+    "question": "At international level, the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
+    "options": [
+      "No ball",
+      "Dead ball; completed run may count",
+      "Out Caught",
+      "Automatic four"
+    ],
+    "correct_answer": "Dead ball; completed run may count",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws.",
+    "difficulty": 5,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "international-084",
+    "level": "international-level",
+    "law_refs": [
+      "Law 25"
+    ],
+    "question": "At international level, the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
+    "options": [
+      "Absent hurt only",
+      "Retired not out",
+      "Retired out",
+      "Timed out"
+    ],
+    "correct_answer": "Retired not out",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission.",
+    "difficulty": 5,
+    "scenario_type": "batters-innings"
+  },
+  {
+    "id": "international-085",
+    "level": "international-level",
+    "law_refs": [
+      "Law 21",
+      "Law 38"
+    ],
+    "question": "At international level, a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "No ball stands and Run out may also stand",
+      "Only No ball stands",
+      "Only Run out stands"
+    ],
+    "correct_answer": "No ball stands and Run out may also stand",
+    "explanation": "Run out is still possible from a No ball.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-086",
+    "level": "international-level",
+    "law_refs": [
+      "Law 22",
+      "Law 39"
+    ],
+    "question": "At international level, a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Wide stands and Stumped may also stand",
+      "Not out because it was a Wide",
+      "Only Wide stands"
+    ],
+    "correct_answer": "Wide stands and Stumped may also stand",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-087",
+    "level": "international-level",
+    "law_refs": [
+      "Law 19",
+      "Law 33"
+    ],
+    "question": "At international level, a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
+    "options": [
+      "Dead ball only",
+      "Boundary scored",
+      "Out Caught",
+      "Play on"
+    ],
+    "correct_answer": "Boundary scored",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch.",
+    "difficulty": 5,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "international-088",
+    "level": "international-level",
+    "law_refs": [
+      "Law 37"
+    ],
+    "question": "At international level, the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Out Obstructing the field",
+      "Not out",
+      "Out Hit the ball twice"
+    ],
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37.",
+    "difficulty": 5,
+    "scenario_type": "obstruction"
+  },
+  {
+    "id": "international-089",
+    "level": "international-level",
+    "law_refs": [
+      "Law 40"
+    ],
+    "question": "At international level, the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
+    "options": [
+      "Award five penalty runs",
+      "Out Timed out",
+      "Not out",
+      "Dead ball"
+    ],
+    "correct_answer": "Out Timed out",
+    "explanation": "The time limit still applies once the previous wicket falls.",
+    "difficulty": 5,
+    "scenario_type": "timed-out"
+  },
+  {
+    "id": "international-090",
+    "level": "international-level",
+    "law_refs": [
+      "Law 35"
+    ],
+    "question": "At international level, the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Out Hit wicket may apply",
+      "Not out",
+      "Out Run out only"
+    ],
+    "correct_answer": "Out Hit wicket may apply",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-091",
+    "level": "international-level",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "At international level, the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
+    "options": [
+      "Wide",
+      "Out LBW",
+      "Not out LBW",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out LBW",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met.",
+    "difficulty": 5,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "international-092",
+    "level": "international-level",
+    "law_refs": [
+      "Law 34"
+    ],
+    "question": "At international level, the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Not out",
+      "Out Hit the ball twice",
+      "Out Obstructing the field"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "The protective exception remains valid.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-093",
+    "level": "international-level",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "At international level, the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
+    "options": [
+      "Boundary four",
+      "Five penalty runs to the batting side",
+      "Play on",
+      "No ball"
+    ],
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Detached equipment used to field the ball is penalized.",
+    "difficulty": 5,
+    "scenario_type": "fielding"
+  },
+  {
+    "id": "international-094",
+    "level": "international-level",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "At international level, bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
+    "options": [
+      "The ball must be delivered",
+      "The umpire may suspend play",
+      "The striker decides",
+      "Fielding captain decides"
+    ],
+    "correct_answer": "The umpire may suspend play",
+    "explanation": "Safety and fitness for play remain with the umpires.",
+    "difficulty": 5,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "international-095",
+    "level": "international-level",
+    "law_refs": [
+      "Law 32"
+    ],
+    "question": "At international level, the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
+    "options": [
+      "Wide",
+      "Out Bowled",
+      "Not out without appeal",
+      "Dead ball only"
+    ],
+    "correct_answer": "Out Bowled",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-096",
+    "level": "international-level",
+    "law_refs": [
+      "Law 41"
+    ],
+    "question": "At international level, a side repeatedly tampers with the ball after warning. What is the correct ruling?",
+    "options": [
+      "Change the innings",
+      "Apply unfair play sanctions",
+      "Ignore it",
+      "Award striker six runs only"
+    ],
+    "correct_answer": "Apply unfair play sanctions",
+    "explanation": "Ball tampering is governed by the unfair play Law.",
+    "difficulty": 5,
+    "scenario_type": "unfair-play"
+  },
+  {
+    "id": "international-097",
+    "level": "international-level",
+    "law_refs": [
+      "Law 20",
+      "Law 18"
+    ],
+    "question": "At international level, the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
+    "options": [
+      "No ball",
+      "Dead ball; completed run may count",
+      "Out Caught",
+      "Automatic four"
+    ],
+    "correct_answer": "Dead ball; completed run may count",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws.",
+    "difficulty": 5,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "international-098",
+    "level": "international-level",
+    "law_refs": [
+      "Law 25"
+    ],
+    "question": "At international level, the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
+    "options": [
+      "Absent hurt only",
+      "Retired not out",
+      "Retired out",
+      "Timed out"
+    ],
+    "correct_answer": "Retired not out",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission.",
+    "difficulty": 5,
+    "scenario_type": "batters-innings"
+  },
+  {
+    "id": "international-099",
+    "level": "international-level",
+    "law_refs": [
+      "Law 21",
+      "Law 38"
+    ],
+    "question": "At international level, a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "No ball stands and Run out may also stand",
+      "Only No ball stands",
+      "Only Run out stands"
+    ],
+    "correct_answer": "No ball stands and Run out may also stand",
+    "explanation": "Run out is still possible from a No ball.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-100",
+    "level": "international-level",
+    "law_refs": [
+      "Law 22",
+      "Law 39"
+    ],
+    "question": "At international level, a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Wide stands and Stumped may also stand",
+      "Not out because it was a Wide",
+      "Only Wide stands"
+    ],
+    "correct_answer": "Wide stands and Stumped may also stand",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-101",
+    "level": "international-level",
+    "law_refs": [
+      "Law 19",
+      "Law 33"
+    ],
+    "question": "At international level, a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
+    "options": [
+      "Dead ball only",
+      "Boundary scored",
+      "Out Caught",
+      "Play on"
+    ],
+    "correct_answer": "Boundary scored",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch.",
+    "difficulty": 5,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "international-102",
+    "level": "international-level",
+    "law_refs": [
+      "Law 37"
+    ],
+    "question": "At international level, the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Out Obstructing the field",
+      "Not out",
+      "Out Hit the ball twice"
+    ],
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37.",
+    "difficulty": 5,
+    "scenario_type": "obstruction"
+  },
+  {
+    "id": "international-103",
+    "level": "international-level",
+    "law_refs": [
+      "Law 40"
+    ],
+    "question": "At international level, the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
+    "options": [
+      "Award five penalty runs",
+      "Out Timed out",
+      "Not out",
+      "Dead ball"
+    ],
+    "correct_answer": "Out Timed out",
+    "explanation": "The time limit still applies once the previous wicket falls.",
+    "difficulty": 5,
+    "scenario_type": "timed-out"
+  },
+  {
+    "id": "international-104",
+    "level": "international-level",
+    "law_refs": [
+      "Law 35"
+    ],
+    "question": "At international level, the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Out Hit wicket may apply",
+      "Not out",
+      "Out Run out only"
+    ],
+    "correct_answer": "Out Hit wicket may apply",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-105",
+    "level": "international-level",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "At international level, the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
+    "options": [
+      "Wide",
+      "Out LBW",
+      "Not out LBW",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out LBW",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met.",
+    "difficulty": 5,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "international-106",
+    "level": "international-level",
+    "law_refs": [
+      "Law 34"
+    ],
+    "question": "At international level, the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Not out",
+      "Out Hit the ball twice",
+      "Out Obstructing the field"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "The protective exception remains valid.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-107",
+    "level": "international-level",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "At international level, the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
+    "options": [
+      "Boundary four",
+      "Five penalty runs to the batting side",
+      "Play on",
+      "No ball"
+    ],
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Detached equipment used to field the ball is penalized.",
+    "difficulty": 5,
+    "scenario_type": "fielding"
+  },
+  {
+    "id": "international-108",
+    "level": "international-level",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "At international level, bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
+    "options": [
+      "The ball must be delivered",
+      "The umpire may suspend play",
+      "The striker decides",
+      "Fielding captain decides"
+    ],
+    "correct_answer": "The umpire may suspend play",
+    "explanation": "Safety and fitness for play remain with the umpires.",
+    "difficulty": 5,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "international-109",
+    "level": "international-level",
+    "law_refs": [
+      "Law 32"
+    ],
+    "question": "At international level, the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
+    "options": [
+      "Wide",
+      "Out Bowled",
+      "Not out without appeal",
+      "Dead ball only"
+    ],
+    "correct_answer": "Out Bowled",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-110",
+    "level": "international-level",
+    "law_refs": [
+      "Law 41"
+    ],
+    "question": "At international level, a side repeatedly tampers with the ball after warning. What is the correct ruling?",
+    "options": [
+      "Change the innings",
+      "Apply unfair play sanctions",
+      "Ignore it",
+      "Award striker six runs only"
+    ],
+    "correct_answer": "Apply unfair play sanctions",
+    "explanation": "Ball tampering is governed by the unfair play Law.",
+    "difficulty": 5,
+    "scenario_type": "unfair-play"
+  },
+  {
+    "id": "international-111",
+    "level": "international-level",
+    "law_refs": [
+      "Law 20",
+      "Law 18"
+    ],
+    "question": "At international level, the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
+    "options": [
+      "No ball",
+      "Dead ball; completed run may count",
+      "Out Caught",
+      "Automatic four"
+    ],
+    "correct_answer": "Dead ball; completed run may count",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws.",
+    "difficulty": 5,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "international-112",
+    "level": "international-level",
+    "law_refs": [
+      "Law 25"
+    ],
+    "question": "At international level, the batter leaves the field injured and later resumes with permission. What is the correct ruling?",
+    "options": [
+      "Absent hurt only",
+      "Retired not out",
+      "Retired out",
+      "Timed out"
+    ],
+    "correct_answer": "Retired not out",
+    "explanation": "An injured retirement is normally not out and the batter may return with permission.",
+    "difficulty": 5,
+    "scenario_type": "batters-innings"
+  },
+  {
+    "id": "international-113",
+    "level": "international-level",
+    "law_refs": [
+      "Law 21",
+      "Law 38"
+    ],
+    "question": "At international level, a No ball is delivered and the striker is Run out attempting a bye. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "No ball stands and Run out may also stand",
+      "Only No ball stands",
+      "Only Run out stands"
+    ],
+    "correct_answer": "No ball stands and Run out may also stand",
+    "explanation": "Run out is still possible from a No ball.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-114",
+    "level": "international-level",
+    "law_refs": [
+      "Law 22",
+      "Law 39"
+    ],
+    "question": "At international level, a Wide is delivered and the striker is stumped while not attempting a run. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Wide stands and Stumped may also stand",
+      "Not out because it was a Wide",
+      "Only Wide stands"
+    ],
+    "correct_answer": "Wide stands and Stumped may also stand",
+    "explanation": "Stumped remains possible from a Wide but not from a No ball.",
+    "difficulty": 5,
+    "scenario_type": "combined-laws"
+  },
+  {
+    "id": "international-115",
+    "level": "international-level",
+    "law_refs": [
+      "Law 19",
+      "Law 33"
+    ],
+    "question": "At international level, a fielder touching the boundary is the first player to make contact with the ball. What is the correct ruling?",
+    "options": [
+      "Dead ball only",
+      "Boundary scored",
+      "Out Caught",
+      "Play on"
+    ],
+    "correct_answer": "Boundary scored",
+    "explanation": "A fielder in contact with the boundary cannot complete a valid catch.",
+    "difficulty": 5,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "international-116",
+    "level": "international-level",
+    "law_refs": [
+      "Law 37"
+    ],
+    "question": "At international level, the striker intentionally diverts the ball with a hand not holding the bat to protect a partner from run-out. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Out Obstructing the field",
+      "Not out",
+      "Out Hit the ball twice"
+    ],
+    "correct_answer": "Out Obstructing the field",
+    "explanation": "Deliberate interference with the fielding side can fall under Law 37.",
+    "difficulty": 5,
+    "scenario_type": "obstruction"
+  },
+  {
+    "id": "international-117",
+    "level": "international-level",
+    "law_refs": [
+      "Law 40"
+    ],
+    "question": "At international level, the new batter is delayed by celebration confusion after a wicket and misses the time limit after appeal. What is the correct ruling?",
+    "options": [
+      "Award five penalty runs",
+      "Out Timed out",
+      "Not out",
+      "Dead ball"
+    ],
+    "correct_answer": "Out Timed out",
+    "explanation": "The time limit still applies once the previous wicket falls.",
+    "difficulty": 5,
+    "scenario_type": "timed-out"
+  },
+  {
+    "id": "international-118",
+    "level": "international-level",
+    "law_refs": [
+      "Law 35"
+    ],
+    "question": "At international level, the striker breaks the wicket with clothing while setting off for a first run after a fair delivery. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Out Hit wicket may apply",
+      "Not out",
+      "Out Run out only"
+    ],
+    "correct_answer": "Out Hit wicket may apply",
+    "explanation": "Hit wicket can arise through contact by bat, person, or clothing in the relevant act.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-119",
+    "level": "international-level",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "At international level, the batter is hit on the pad first by a fair ball pitching outside off and offers no shot, with the ball going on to hit. What is the correct ruling?",
+    "options": [
+      "Wide",
+      "Out LBW",
+      "Not out LBW",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out LBW",
+    "explanation": "Outside off with no shot offered can still be LBW if the other conditions are met.",
+    "difficulty": 5,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "international-120",
+    "level": "international-level",
+    "law_refs": [
+      "Law 34"
+    ],
+    "question": "At international level, the striker hits the ball twice only to defend the wicket and no run is attempted. What is the correct ruling?",
+    "options": [
+      "Dead ball",
+      "Not out",
+      "Out Hit the ball twice",
+      "Out Obstructing the field"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "The protective exception remains valid.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-121",
+    "level": "international-level",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "At international level, the wicket-keeper uses a detached glove to field the ball. What is the correct ruling?",
+    "options": [
+      "Boundary four",
+      "Five penalty runs to the batting side",
+      "Play on",
+      "No ball"
+    ],
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Detached equipment used to field the ball is penalized.",
+    "difficulty": 5,
+    "scenario_type": "fielding"
+  },
+  {
+    "id": "international-122",
+    "level": "international-level",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "At international level, bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
+    "options": [
+      "The ball must be delivered",
+      "The umpire may suspend play",
+      "The striker decides",
+      "Fielding captain decides"
+    ],
+    "correct_answer": "The umpire may suspend play",
+    "explanation": "Safety and fitness for play remain with the umpires.",
+    "difficulty": 5,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "international-123",
+    "level": "international-level",
+    "law_refs": [
+      "Law 32"
+    ],
+    "question": "At international level, the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
+    "options": [
+      "Wide",
+      "Out Bowled",
+      "Not out without appeal",
+      "Dead ball only"
+    ],
+    "correct_answer": "Out Bowled",
+    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics.",
+    "difficulty": 5,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "international-124",
+    "level": "international-level",
+    "law_refs": [
+      "Law 41"
+    ],
+    "question": "At international level, a side repeatedly tampers with the ball after warning. What is the correct ruling?",
+    "options": [
+      "Change the innings",
+      "Apply unfair play sanctions",
+      "Ignore it",
+      "Award striker six runs only"
+    ],
+    "correct_answer": "Apply unfair play sanctions",
+    "explanation": "Ball tampering is governed by the unfair play Law.",
+    "difficulty": 5,
+    "scenario_type": "unfair-play"
+  },
+  {
+    "id": "international-125",
+    "level": "international-level",
+    "law_refs": [
+      "Law 20",
+      "Law 18"
+    ],
+    "question": "At international level, the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
+    "options": [
+      "No ball",
+      "Dead ball; completed run may count",
+      "Out Caught",
+      "Automatic four"
+    ],
+    "correct_answer": "Dead ball; completed run may count",
+    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws.",
+    "difficulty": 5,
+    "scenario_type": "dead-ball"
+  }
+]

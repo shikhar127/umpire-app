@@ -1,0 +1,32 @@
+[
+  {
+    "key": "gully-cricket",
+    "label": "Gully Cricket",
+    "file": "gully-cricket.json",
+    "question_count": 120
+  },
+  {
+    "key": "club-cricket",
+    "label": "Club Cricket",
+    "file": "club-cricket.json",
+    "question_count": 125
+  },
+  {
+    "key": "state-level",
+    "label": "State Level",
+    "file": "state-level.json",
+    "question_count": 125
+  },
+  {
+    "key": "franchise-league",
+    "label": "Franchise / League Level",
+    "file": "franchise-league.json",
+    "question_count": 125
+  },
+  {
+    "key": "international-level",
+    "label": "International Level",
+    "file": "international-level.json",
+    "question_count": 125
+  }
+]

@@ -1,0 +1,2287 @@
+[
+  {
+    "id": "club-001",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "The striker is hit in line with the stumps by a fair ball after pitching in line and would have hit the wicket. What is the correct decision on appeal?",
+    "options": [
+      "Out LBW",
+      "Out Hit wicket",
+      "Dead ball",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out LBW",
+    "explanation": "LBW requires the ball not to have touched the bat first and all other conditions to be satisfied.",
+    "difficulty": 3,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "club-002",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "The striker edges the ball before it strikes the pad. What is the correct decision on appeal?",
+    "options": [
+      "Not out LBW",
+      "Out Hit wicket",
+      "Dead ball",
+      "Out Bowled"
+    ],
+    "correct_answer": "Not out LBW",
+    "explanation": "At least one LBW condition is missing, so the striker cannot be given out LBW.",
+    "difficulty": 3,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "club-003",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "The striker is struck outside the line of off stump while making a genuine stroke. What is the correct decision on appeal?",
+    "options": [
+      "Not out LBW",
+      "Out Hit wicket",
+      "Dead ball",
+      "Out Bowled"
+    ],
+    "correct_answer": "Not out LBW",
+    "explanation": "At least one LBW condition is missing, so the striker cannot be given out LBW.",
+    "difficulty": 3,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "club-004",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "The striker is hit full on the pad by a ball pitching outside leg stump. What is the correct decision on appeal?",
+    "options": [
+      "Not out LBW",
+      "Out Hit wicket",
+      "Dead ball",
+      "Out Bowled"
+    ],
+    "correct_answer": "Not out LBW",
+    "explanation": "At least one LBW condition is missing, so the striker cannot be given out LBW.",
+    "difficulty": 3,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "club-005",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "The striker offers no shot, is struck outside off stump, and the ball would have hit the wicket. What is the correct decision on appeal?",
+    "options": [
+      "Out LBW",
+      "Out Hit wicket",
+      "Dead ball",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out LBW",
+    "explanation": "LBW requires the ball not to have touched the bat first and all other conditions to be satisfied.",
+    "difficulty": 3,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "club-006",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "The striker is hit by a No ball before the ball reaches the bat. What is the correct decision on appeal?",
+    "options": [
+      "Not out LBW",
+      "Out Hit wicket",
+      "Dead ball",
+      "Out Bowled"
+    ],
+    "correct_answer": "Not out LBW",
+    "explanation": "At least one LBW condition is missing, so the striker cannot be given out LBW.",
+    "difficulty": 3,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "club-007",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 39"
+    ],
+    "question": "the wicket-keeper breaks the wicket with the striker out of the ground after a fair ball and the striker is not attempting a run. What is the correct dismissal outcome if there is a valid appeal?",
+    "options": [
+      "Out Stumped",
+      "Dead ball",
+      "Not out because the ball is live",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out Stumped",
+    "explanation": "Stumped applies only from a fair ball when the striker is out of the ground and not attempting a run.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-008",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 39"
+    ],
+    "question": "the wicket-keeper breaks the wicket with the striker out of the ground after a No ball. What is the correct dismissal outcome if there is a valid appeal?",
+    "options": [
+      "Not out Stumped",
+      "Dead ball",
+      "Not out because the ball is live",
+      "Out Bowled"
+    ],
+    "correct_answer": "Not out Stumped",
+    "explanation": "Stumped applies only from a fair ball when the striker is out of the ground and not attempting a run.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-009",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 38"
+    ],
+    "question": "the striker is out of the ground trying to complete a run when the wicket is put down. What is the correct dismissal outcome if there is a valid appeal?",
+    "options": [
+      "Out Run out",
+      "Dead ball",
+      "Not out because the ball is live",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out Run out",
+    "explanation": "Run out applies when a batter is out of their ground and the wicket is fairly put down while the ball is in play.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-010",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 39"
+    ],
+    "question": "the striker leaves the crease to play a ball, misses it, and the keeper removes the bails from a fair delivery. What is the correct dismissal outcome if there is a valid appeal?",
+    "options": [
+      "Out Stumped",
+      "Dead ball",
+      "Not out because the ball is live",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out Stumped",
+    "explanation": "Stumped applies only from a fair ball when the striker is out of the ground and not attempting a run.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-011",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 39"
+    ],
+    "question": "the striker steps out, misses, and the bowler had overstepped before the keeper puts the wicket down. What is the correct dismissal outcome if there is a valid appeal?",
+    "options": [
+      "Not out Stumped",
+      "Dead ball",
+      "Not out because the ball is live",
+      "Out Bowled"
+    ],
+    "correct_answer": "Not out Stumped",
+    "explanation": "Stumped applies only from a fair ball when the striker is out of the ground and not attempting a run.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-012",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 38"
+    ],
+    "question": "the non-striker is short of the crease while running and a fielder puts down that wicket. What is the correct dismissal outcome if there is a valid appeal?",
+    "options": [
+      "Out Run out",
+      "Dead ball",
+      "Not out because the ball is live",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out Run out",
+    "explanation": "Run out applies when a batter is out of their ground and the wicket is fairly put down while the ball is in play.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-013",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 19",
+      "Law 33"
+    ],
+    "question": "A fielder takes the ball cleanly before it touches the ground and remains wholly within the field of play. What is the correct ruling?",
+    "options": [
+      "Out Caught",
+      "Five penalty runs to fielding side",
+      "Dead ball only",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out Caught",
+    "explanation": "A fair catch requires the ball to be held cleanly before touching the ground with the fielder not in contact with the boundary.",
+    "difficulty": 3,
+    "scenario_type": "caught"
+  },
+  {
+    "id": "club-014",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 19",
+      "Law 33"
+    ],
+    "question": "A fielder touches the boundary rope while in contact with the ball. What is the correct ruling?",
+    "options": [
+      "Not out, boundary scored",
+      "Five penalty runs to fielding side",
+      "Dead ball only",
+      "Out Bowled"
+    ],
+    "correct_answer": "Not out, boundary scored",
+    "explanation": "If a fielder in contact with the boundary touches the ball, a boundary is scored and the catch is not valid.",
+    "difficulty": 3,
+    "scenario_type": "caught"
+  },
+  {
+    "id": "club-015",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 19",
+      "Law 33"
+    ],
+    "question": "A fielder catches the ball cleanly after it first touched the striker's bat and then their helmet still being worn. What is the correct ruling?",
+    "options": [
+      "Out Caught",
+      "Five penalty runs to fielding side",
+      "Dead ball only",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out Caught",
+    "explanation": "A fair catch requires the ball to be held cleanly before touching the ground with the fielder not in contact with the boundary.",
+    "difficulty": 3,
+    "scenario_type": "caught"
+  },
+  {
+    "id": "club-016",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 19",
+      "Law 33"
+    ],
+    "question": "A fielder juggles the ball but the ball eventually touches the ground before control is completed. What is the correct ruling?",
+    "options": [
+      "Not out",
+      "Five penalty runs to fielding side",
+      "Dead ball only",
+      "Out Bowled"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "If control is not completed before the ball touches the ground, the catch is not fair.",
+    "difficulty": 3,
+    "scenario_type": "caught"
+  },
+  {
+    "id": "club-017",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 19",
+      "Law 33"
+    ],
+    "question": "A fielder secures the catch cleanly after the ball first struck the wicket-keeper's glove. What is the correct ruling?",
+    "options": [
+      "Out Caught",
+      "Five penalty runs to fielding side",
+      "Dead ball only",
+      "Out Bowled"
+    ],
+    "correct_answer": "Out Caught",
+    "explanation": "A fair catch requires the ball to be held cleanly before touching the ground with the fielder not in contact with the boundary.",
+    "difficulty": 3,
+    "scenario_type": "caught"
+  },
+  {
+    "id": "club-018",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 19",
+      "Law 33"
+    ],
+    "question": "A fielder catches the ball after it lodges momentarily in the fielder's clothing without clean control. What is the correct ruling?",
+    "options": [
+      "Not out",
+      "Five penalty runs to fielding side",
+      "Dead ball only",
+      "Out Bowled"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "If control is not completed before the ball touches the ground, the catch is not fair.",
+    "difficulty": 3,
+    "scenario_type": "caught"
+  },
+  {
+    "id": "club-019",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 18"
+    ],
+    "question": "During running between wickets, one batter fails to make good their ground while turning for the second run. What should the umpire rule?",
+    "options": [
+      "One short run must be signalled",
+      "Call Dead ball immediately",
+      "Convert the run to a Bye",
+      "Award five penalty runs automatically"
+    ],
+    "correct_answer": "One short run must be signalled",
+    "explanation": "Short runs are governed by the Laws on scoring runs. Deliberate short running has stronger penalties than an accidental short run.",
+    "difficulty": 3,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-020",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 18"
+    ],
+    "question": "During running between wickets, both batters complete the first run correctly but one is short on the second. What should the umpire rule?",
+    "options": [
+      "One short run must be called",
+      "Call Dead ball immediately",
+      "Convert the run to a Bye",
+      "Award five penalty runs automatically"
+    ],
+    "correct_answer": "One short run must be called",
+    "explanation": "Short runs are governed by the Laws on scoring runs. Deliberate short running has stronger penalties than an accidental short run.",
+    "difficulty": 3,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-021",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 18"
+    ],
+    "question": "During running between wickets, both batters are short in the same completed run. What should the umpire rule?",
+    "options": [
+      "Only one short run is counted for that run",
+      "Call Dead ball immediately",
+      "Convert the run to a Bye",
+      "Award five penalty runs automatically"
+    ],
+    "correct_answer": "Only one short run is counted for that run",
+    "explanation": "Short runs are governed by the Laws on scoring runs. Deliberate short running has stronger penalties than an accidental short run.",
+    "difficulty": 3,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-022",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 18"
+    ],
+    "question": "During running between wickets, the batter deliberately runs short to gain advantage. What should the umpire rule?",
+    "options": [
+      "The umpire should disallow runs and apply the deliberate short run provisions",
+      "Call Dead ball immediately",
+      "Convert the run to a Bye",
+      "Award five penalty runs automatically"
+    ],
+    "correct_answer": "The umpire should disallow runs and apply the deliberate short run provisions",
+    "explanation": "Short runs are governed by the Laws on scoring runs. Deliberate short running has stronger penalties than an accidental short run.",
+    "difficulty": 3,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-023",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 18"
+    ],
+    "question": "During running between wickets, a run is attempted but the wicket falls before completion and one batter had been short. What should the umpire rule?",
+    "options": [
+      "No completed run can be counted from that attempt",
+      "Call Dead ball immediately",
+      "Convert the run to a Bye",
+      "Award five penalty runs automatically"
+    ],
+    "correct_answer": "No completed run can be counted from that attempt",
+    "explanation": "Short runs are governed by the Laws on scoring runs. Deliberate short running has stronger penalties than an accidental short run.",
+    "difficulty": 3,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-024",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 18"
+    ],
+    "question": "During running between wickets, the batters make all grounds properly on every completed run. What should the umpire rule?",
+    "options": [
+      "No short run applies",
+      "Call Dead ball immediately",
+      "Convert the run to a Bye",
+      "Award five penalty runs automatically"
+    ],
+    "correct_answer": "No short run applies",
+    "explanation": "Short runs are governed by the Laws on scoring runs. Deliberate short running has stronger penalties than an accidental short run.",
+    "difficulty": 3,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-025",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 24"
+    ],
+    "question": "a fielder leaves the field for an external reason and a substitute fielder is permitted. What is the correct ruling under the Laws?",
+    "options": [
+      "The substitute may field but may not bowl or bat",
+      "Call the innings closed",
+      "The ball is automatically dead",
+      "Award five penalty runs"
+    ],
+    "correct_answer": "The substitute may field but may not bowl or bat",
+    "explanation": "Substitute fielders are allowed limited participation. They may field and can complete catches or run-outs, but may not bat or bowl.",
+    "difficulty": 3,
+    "scenario_type": "substitute"
+  },
+  {
+    "id": "club-026",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 24"
+    ],
+    "question": "a substitute fielder takes a clean catch. What is the correct ruling under the Laws?",
+    "options": [
+      "The catch is valid",
+      "Call the innings closed",
+      "The ball is automatically dead",
+      "Award five penalty runs"
+    ],
+    "correct_answer": "The catch is valid",
+    "explanation": "Substitute fielders are allowed limited participation. They may field and can complete catches or run-outs, but may not bat or bowl.",
+    "difficulty": 3,
+    "scenario_type": "substitute"
+  },
+  {
+    "id": "club-027",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 24"
+    ],
+    "question": "a substitute is asked to bowl the next over. What is the correct ruling under the Laws?",
+    "options": [
+      "This is not permitted",
+      "Call the innings closed",
+      "The ball is automatically dead",
+      "Award five penalty runs"
+    ],
+    "correct_answer": "This is not permitted",
+    "explanation": "Substitute fielders are allowed limited participation. They may field and can complete catches or run-outs, but may not bat or bowl.",
+    "difficulty": 3,
+    "scenario_type": "substitute"
+  },
+  {
+    "id": "club-028",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 24"
+    ],
+    "question": "a player who has been off the field returns without the umpire's consent. What is the correct ruling under the Laws?",
+    "options": [
+      "The umpire should prevent return until permission is given",
+      "Call the innings closed",
+      "The ball is automatically dead",
+      "Award five penalty runs"
+    ],
+    "correct_answer": "The umpire should prevent return until permission is given",
+    "explanation": "Substitute fielders are allowed limited participation. They may field and can complete catches or run-outs, but may not bat or bowl.",
+    "difficulty": 3,
+    "scenario_type": "substitute"
+  },
+  {
+    "id": "club-029",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 24"
+    ],
+    "question": "a side wants its substitute to act as wicket-keeper without consent. What is the correct ruling under the Laws?",
+    "options": [
+      "Specific permission is required",
+      "Call the innings closed",
+      "The ball is automatically dead",
+      "Award five penalty runs"
+    ],
+    "correct_answer": "Specific permission is required",
+    "explanation": "Substitute fielders are allowed limited participation. They may field and can complete catches or run-outs, but may not bat or bowl.",
+    "difficulty": 3,
+    "scenario_type": "substitute"
+  },
+  {
+    "id": "club-030",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 24"
+    ],
+    "question": "a substitute fields the ball and effects a run-out. What is the correct ruling under the Laws?",
+    "options": [
+      "The dismissal can stand",
+      "Call the innings closed",
+      "The ball is automatically dead",
+      "Award five penalty runs"
+    ],
+    "correct_answer": "The dismissal can stand",
+    "explanation": "Substitute fielders are allowed limited participation. They may field and can complete catches or run-outs, but may not bat or bowl.",
+    "difficulty": 3,
+    "scenario_type": "substitute"
+  },
+  {
+    "id": "club-031",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 27"
+    ],
+    "question": "the wicket-keeper moves fully in front of the stumps before the striker touches the ball. What should the umpire decide?",
+    "options": [
+      "This is unfair and may trigger No ball or other sanction under the Laws",
+      "Count it as a boundary",
+      "Award the striker six runs",
+      "Automatically call Dead ball"
+    ],
+    "correct_answer": "This is unfair and may trigger No ball or other sanction under the Laws",
+    "explanation": "The wicket-keeper has a defined position and responsibilities under the Laws. Improper use of equipment can lead to penalty runs.",
+    "difficulty": 3,
+    "scenario_type": "wicket-keeper"
+  },
+  {
+    "id": "club-032",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 27"
+    ],
+    "question": "the wicket-keeper collects the ball wholly behind the stumps in a normal position. What should the umpire decide?",
+    "options": [
+      "This is legal",
+      "Count it as a boundary",
+      "Award the striker six runs",
+      "Automatically call Dead ball"
+    ],
+    "correct_answer": "This is legal",
+    "explanation": "The wicket-keeper has a defined position and responsibilities under the Laws. Improper use of equipment can lead to penalty runs.",
+    "difficulty": 4,
+    "scenario_type": "wicket-keeper"
+  },
+  {
+    "id": "club-033",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 27"
+    ],
+    "question": "the wicket-keeper removes a bail with the ball in hand while the striker is out of the ground and not running. What should the umpire decide?",
+    "options": [
+      "A stumping may be completed from a fair ball",
+      "Count it as a boundary",
+      "Award the striker six runs",
+      "Automatically call Dead ball"
+    ],
+    "correct_answer": "A stumping may be completed from a fair ball",
+    "explanation": "The wicket-keeper has a defined position and responsibilities under the Laws. Improper use of equipment can lead to penalty runs.",
+    "difficulty": 3,
+    "scenario_type": "wicket-keeper"
+  },
+  {
+    "id": "club-034",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "the wicket-keeper takes off a glove and uses it to stop the ball. What should the umpire decide?",
+    "options": [
+      "The fielding side concedes penalty runs",
+      "Count it as a boundary",
+      "Award the striker six runs",
+      "Automatically call Dead ball"
+    ],
+    "correct_answer": "The fielding side concedes penalty runs",
+    "explanation": "The wicket-keeper has a defined position and responsibilities under the Laws. Improper use of equipment can lead to penalty runs.",
+    "difficulty": 4,
+    "scenario_type": "wicket-keeper"
+  },
+  {
+    "id": "club-035",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "the wicket-keeper intercepts the ball with equipment not part of normal fielding use. What should the umpire decide?",
+    "options": [
+      "Penalty runs apply to the batting side",
+      "Count it as a boundary",
+      "Award the striker six runs",
+      "Automatically call Dead ball"
+    ],
+    "correct_answer": "Penalty runs apply to the batting side",
+    "explanation": "The wicket-keeper has a defined position and responsibilities under the Laws. Improper use of equipment can lead to penalty runs.",
+    "difficulty": 3,
+    "scenario_type": "wicket-keeper"
+  },
+  {
+    "id": "club-036",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 27"
+    ],
+    "question": "the wicket-keeper stands up to the stumps and fairly gathers the ball. What should the umpire decide?",
+    "options": [
+      "Play continues normally",
+      "Count it as a boundary",
+      "Award the striker six runs",
+      "Automatically call Dead ball"
+    ],
+    "correct_answer": "Play continues normally",
+    "explanation": "The wicket-keeper has a defined position and responsibilities under the Laws. Improper use of equipment can lead to penalty runs.",
+    "difficulty": 4,
+    "scenario_type": "wicket-keeper"
+  },
+  {
+    "id": "club-037",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 11"
+    ],
+    "question": "the fielding side is not ready to resume after a scheduled interval ends. What is the correct match-management response?",
+    "options": [
+      "The umpires should call Play at the proper time and note any delay",
+      "Force an appeal",
+      "Change the result to a tie",
+      "Award five penalty runs"
+    ],
+    "correct_answer": "The umpires should call Play at the proper time and note any delay",
+    "explanation": "Intervals, start of play, and cessation are managed by the umpires under the relevant Laws.",
+    "difficulty": 3,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "club-038",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 11"
+    ],
+    "question": "an innings ends and the interval is due. What is the correct match-management response?",
+    "options": [
+      "The proper interval should be taken unless conditions require otherwise",
+      "Force an appeal",
+      "Change the result to a tie",
+      "Award five penalty runs"
+    ],
+    "correct_answer": "The proper interval should be taken unless conditions require otherwise",
+    "explanation": "Intervals, start of play, and cessation are managed by the umpires under the relevant Laws.",
+    "difficulty": 3,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "club-039",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "bad light forces a stoppage. What is the correct match-management response?",
+    "options": [
+      "Play ceases under the umpire's authority",
+      "Force an appeal",
+      "Change the result to a tie",
+      "Award five penalty runs"
+    ],
+    "correct_answer": "Play ceases under the umpire's authority",
+    "explanation": "Intervals, start of play, and cessation are managed by the umpires under the relevant Laws.",
+    "difficulty": 3,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "club-040",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "rain interrupts play during an over. What is the correct match-management response?",
+    "options": [
+      "The ball is dead and play resumes under the umpires' direction",
+      "Force an appeal",
+      "Change the result to a tie",
+      "Award five penalty runs"
+    ],
+    "correct_answer": "The ball is dead and play resumes under the umpires' direction",
+    "explanation": "Intervals, start of play, and cessation are managed by the umpires under the relevant Laws.",
+    "difficulty": 3,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "club-041",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 11"
+    ],
+    "question": "the batting side wants an unscheduled break without lawful basis. What is the correct match-management response?",
+    "options": [
+      "The umpires should refuse",
+      "Force an appeal",
+      "Change the result to a tie",
+      "Award five penalty runs"
+    ],
+    "correct_answer": "The umpires should refuse",
+    "explanation": "Intervals, start of play, and cessation are managed by the umpires under the relevant Laws.",
+    "difficulty": 3,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "club-042",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "the scheduled start time arrives and both sides are ready. What is the correct match-management response?",
+    "options": [
+      "The umpire should call Play",
+      "Force an appeal",
+      "Change the result to a tie",
+      "Award five penalty runs"
+    ],
+    "correct_answer": "The umpire should call Play",
+    "explanation": "Intervals, start of play, and cessation are managed by the umpires under the relevant Laws.",
+    "difficulty": 3,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "club-043",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "At club level, the striker edges a fair ball and is then struck on the pad. What is the correct ruling?",
+    "options": [
+      "Not out LBW",
+      "Out Bowled",
+      "Dead ball",
+      "Out LBW"
+    ],
+    "correct_answer": "Not out LBW",
+    "explanation": "An LBW dismissal cannot apply if the ball first touched the bat.",
+    "difficulty": 3,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "club-044",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 30",
+      "Law 38"
+    ],
+    "question": "At club level, a batter is safely grounded when the wicket is put down after a quick single. What is the correct ruling?",
+    "options": [
+      "Not out",
+      "Stumped",
+      "Obstructing the field",
+      "Run out"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "A grounded batter is not out Run out.",
+    "difficulty": 4,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-045",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 23"
+    ],
+    "question": "At club level, the ball rebounds from the wicket-keeper's pad and the batters run. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Runs to striker",
+      "Wide",
+      "Leg bye"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball did not touch the bat or body of the striker, completed runs are Byes.",
+    "difficulty": 3,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "club-046",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 22"
+    ],
+    "question": "At club level, the striker leaves a ball that passes within normal reach. What is the correct ruling?",
+    "options": [
+      "Not Wide",
+      "No ball",
+      "Dead ball",
+      "Wide"
+    ],
+    "correct_answer": "Not Wide",
+    "explanation": "A delivery within normal reach should not be called Wide.",
+    "difficulty": 4,
+    "scenario_type": "wide-ball"
+  },
+  {
+    "id": "club-047",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 21",
+      "Law 32"
+    ],
+    "question": "At club level, the bowler delivers a front-foot No ball and the striker is bowled. What is the correct ruling?",
+    "options": [
+      "Not out Bowled",
+      "Out LBW",
+      "Dead ball",
+      "Out Bowled"
+    ],
+    "correct_answer": "Not out Bowled",
+    "explanation": "A striker cannot be out Bowled from a No ball.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-048",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 24",
+      "Law 33"
+    ],
+    "question": "At club level, a substitute fielder catches the ball cleanly inside the boundary. What is the correct ruling?",
+    "options": [
+      "Out Caught",
+      "Dead ball",
+      "Five penalty runs",
+      "Not out"
+    ],
+    "correct_answer": "Out Caught",
+    "explanation": "A lawful substitute fielder may complete a catch.",
+    "difficulty": 4,
+    "scenario_type": "caught"
+  },
+  {
+    "id": "club-049",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 39"
+    ],
+    "question": "At club level, the striker is out of the ground after missing a fair delivery and is not attempting a run. What is the correct ruling?",
+    "options": [
+      "Possible Stumped",
+      "Dead ball",
+      "No ball",
+      "Possible Run out only"
+    ],
+    "correct_answer": "Possible Stumped",
+    "explanation": "From a fair delivery and no run attempt, this may be Stumped if the wicket is fairly put down.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-050",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "At club level, the wicket-keeper uses a cap left on the ground to stop the ball. What is the correct ruling?",
+    "options": [
+      "Five penalty runs to the batting side",
+      "Dead ball only",
+      "Wide",
+      "Play on"
+    ],
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Using an illegal fielding aid results in penalty runs.",
+    "difficulty": 4,
+    "scenario_type": "fielding"
+  },
+  {
+    "id": "club-051",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 18"
+    ],
+    "question": "At club level, one batter deliberately turns short to steal an extra run. What is the correct ruling?",
+    "options": [
+      "Apply deliberate short run penalty",
+      "Call Dead ball only",
+      "Award four",
+      "Count all runs"
+    ],
+    "correct_answer": "Apply deliberate short run penalty",
+    "explanation": "Deliberate short running has a specific sanction beyond a simple short run.",
+    "difficulty": 3,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-052",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 31"
+    ],
+    "question": "At club level, the fielding side does not appeal after a close LBW shout. What is the correct ruling?",
+    "options": [
+      "Not out",
+      "Dead ball",
+      "No ball",
+      "Out LBW"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "Without an appeal, the umpire cannot give a batter out in the ordinary course.",
+    "difficulty": 4,
+    "scenario_type": "appeal"
+  },
+  {
+    "id": "club-053",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 19"
+    ],
+    "question": "At club level, the ball touches the boundary rope after a misfield. What is the correct ruling?",
+    "options": [
+      "Four",
+      "Two",
+      "Dead ball only",
+      "One"
+    ],
+    "correct_answer": "Four",
+    "explanation": "A grounded boundary scores four runs.",
+    "difficulty": 3,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "club-054",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "At club level, rain forces play to stop halfway through an over. What is the correct ruling?",
+    "options": [
+      "Play is suspended by the umpires",
+      "Change innings",
+      "Cancel previous runs",
+      "Award over immediately"
+    ],
+    "correct_answer": "Play is suspended by the umpires",
+    "explanation": "The umpires control cessations of play.",
+    "difficulty": 4,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "club-055",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 20",
+      "Law 33"
+    ],
+    "question": "At club level, a fair delivery hits the striker's bat and then lodges in a fielder's shirt. What is the correct ruling?",
+    "options": [
+      "Dead ball; no catch is possible",
+      "Six",
+      "No ball",
+      "Out Caught"
+    ],
+    "correct_answer": "Dead ball; no catch is possible",
+    "explanation": "A lodged ball is dead and cannot produce a fair catch.",
+    "difficulty": 3,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "club-056",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 38",
+      "Law 39"
+    ],
+    "question": "At club level, the wicket-keeper fairly removes a bail while the non-striker is short of the ground running. What is the correct ruling?",
+    "options": [
+      "Out Run out if appealed",
+      "Not out",
+      "Dead ball",
+      "Out Stumped"
+    ],
+    "correct_answer": "Out Run out if appealed",
+    "explanation": "Stumped applies only to the striker; the non-striker may be Run out.",
+    "difficulty": 4,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-057",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "At club level, the striker edges a fair ball and is then struck on the pad. What is the correct ruling?",
+    "options": [
+      "Not out LBW",
+      "Out Bowled",
+      "Dead ball",
+      "Out LBW"
+    ],
+    "correct_answer": "Not out LBW",
+    "explanation": "An LBW dismissal cannot apply if the ball first touched the bat.",
+    "difficulty": 3,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "club-058",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 30",
+      "Law 38"
+    ],
+    "question": "At club level, a batter is safely grounded when the wicket is put down after a quick single. What is the correct ruling?",
+    "options": [
+      "Not out",
+      "Stumped",
+      "Obstructing the field",
+      "Run out"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "A grounded batter is not out Run out.",
+    "difficulty": 4,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-059",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 23"
+    ],
+    "question": "At club level, the ball rebounds from the wicket-keeper's pad and the batters run. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Runs to striker",
+      "Wide",
+      "Leg bye"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball did not touch the bat or body of the striker, completed runs are Byes.",
+    "difficulty": 3,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "club-060",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 22"
+    ],
+    "question": "At club level, the striker leaves a ball that passes within normal reach. What is the correct ruling?",
+    "options": [
+      "Not Wide",
+      "No ball",
+      "Dead ball",
+      "Wide"
+    ],
+    "correct_answer": "Not Wide",
+    "explanation": "A delivery within normal reach should not be called Wide.",
+    "difficulty": 4,
+    "scenario_type": "wide-ball"
+  },
+  {
+    "id": "club-061",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 21",
+      "Law 32"
+    ],
+    "question": "At club level, the bowler delivers a front-foot No ball and the striker is bowled. What is the correct ruling?",
+    "options": [
+      "Not out Bowled",
+      "Out LBW",
+      "Dead ball",
+      "Out Bowled"
+    ],
+    "correct_answer": "Not out Bowled",
+    "explanation": "A striker cannot be out Bowled from a No ball.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-062",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 24",
+      "Law 33"
+    ],
+    "question": "At club level, a substitute fielder catches the ball cleanly inside the boundary. What is the correct ruling?",
+    "options": [
+      "Out Caught",
+      "Dead ball",
+      "Five penalty runs",
+      "Not out"
+    ],
+    "correct_answer": "Out Caught",
+    "explanation": "A lawful substitute fielder may complete a catch.",
+    "difficulty": 4,
+    "scenario_type": "caught"
+  },
+  {
+    "id": "club-063",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 39"
+    ],
+    "question": "At club level, the striker is out of the ground after missing a fair delivery and is not attempting a run. What is the correct ruling?",
+    "options": [
+      "Possible Stumped",
+      "Dead ball",
+      "No ball",
+      "Possible Run out only"
+    ],
+    "correct_answer": "Possible Stumped",
+    "explanation": "From a fair delivery and no run attempt, this may be Stumped if the wicket is fairly put down.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-064",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "At club level, the wicket-keeper uses a cap left on the ground to stop the ball. What is the correct ruling?",
+    "options": [
+      "Five penalty runs to the batting side",
+      "Dead ball only",
+      "Wide",
+      "Play on"
+    ],
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Using an illegal fielding aid results in penalty runs.",
+    "difficulty": 4,
+    "scenario_type": "fielding"
+  },
+  {
+    "id": "club-065",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 18"
+    ],
+    "question": "At club level, one batter deliberately turns short to steal an extra run. What is the correct ruling?",
+    "options": [
+      "Apply deliberate short run penalty",
+      "Call Dead ball only",
+      "Award four",
+      "Count all runs"
+    ],
+    "correct_answer": "Apply deliberate short run penalty",
+    "explanation": "Deliberate short running has a specific sanction beyond a simple short run.",
+    "difficulty": 3,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-066",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 31"
+    ],
+    "question": "At club level, the fielding side does not appeal after a close LBW shout. What is the correct ruling?",
+    "options": [
+      "Not out",
+      "Dead ball",
+      "No ball",
+      "Out LBW"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "Without an appeal, the umpire cannot give a batter out in the ordinary course.",
+    "difficulty": 4,
+    "scenario_type": "appeal"
+  },
+  {
+    "id": "club-067",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 19"
+    ],
+    "question": "At club level, the ball touches the boundary rope after a misfield. What is the correct ruling?",
+    "options": [
+      "Four",
+      "Two",
+      "Dead ball only",
+      "One"
+    ],
+    "correct_answer": "Four",
+    "explanation": "A grounded boundary scores four runs.",
+    "difficulty": 3,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "club-068",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "At club level, rain forces play to stop halfway through an over. What is the correct ruling?",
+    "options": [
+      "Play is suspended by the umpires",
+      "Change innings",
+      "Cancel previous runs",
+      "Award over immediately"
+    ],
+    "correct_answer": "Play is suspended by the umpires",
+    "explanation": "The umpires control cessations of play.",
+    "difficulty": 4,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "club-069",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 20",
+      "Law 33"
+    ],
+    "question": "At club level, a fair delivery hits the striker's bat and then lodges in a fielder's shirt. What is the correct ruling?",
+    "options": [
+      "Dead ball; no catch is possible",
+      "Six",
+      "No ball",
+      "Out Caught"
+    ],
+    "correct_answer": "Dead ball; no catch is possible",
+    "explanation": "A lodged ball is dead and cannot produce a fair catch.",
+    "difficulty": 3,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "club-070",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 38",
+      "Law 39"
+    ],
+    "question": "At club level, the wicket-keeper fairly removes a bail while the non-striker is short of the ground running. What is the correct ruling?",
+    "options": [
+      "Out Run out if appealed",
+      "Not out",
+      "Dead ball",
+      "Out Stumped"
+    ],
+    "correct_answer": "Out Run out if appealed",
+    "explanation": "Stumped applies only to the striker; the non-striker may be Run out.",
+    "difficulty": 4,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-071",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "At club level, the striker edges a fair ball and is then struck on the pad. What is the correct ruling?",
+    "options": [
+      "Not out LBW",
+      "Out Bowled",
+      "Dead ball",
+      "Out LBW"
+    ],
+    "correct_answer": "Not out LBW",
+    "explanation": "An LBW dismissal cannot apply if the ball first touched the bat.",
+    "difficulty": 3,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "club-072",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 30",
+      "Law 38"
+    ],
+    "question": "At club level, a batter is safely grounded when the wicket is put down after a quick single. What is the correct ruling?",
+    "options": [
+      "Not out",
+      "Stumped",
+      "Obstructing the field",
+      "Run out"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "A grounded batter is not out Run out.",
+    "difficulty": 4,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-073",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 23"
+    ],
+    "question": "At club level, the ball rebounds from the wicket-keeper's pad and the batters run. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Runs to striker",
+      "Wide",
+      "Leg bye"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball did not touch the bat or body of the striker, completed runs are Byes.",
+    "difficulty": 3,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "club-074",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 22"
+    ],
+    "question": "At club level, the striker leaves a ball that passes within normal reach. What is the correct ruling?",
+    "options": [
+      "Not Wide",
+      "No ball",
+      "Dead ball",
+      "Wide"
+    ],
+    "correct_answer": "Not Wide",
+    "explanation": "A delivery within normal reach should not be called Wide.",
+    "difficulty": 4,
+    "scenario_type": "wide-ball"
+  },
+  {
+    "id": "club-075",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 21",
+      "Law 32"
+    ],
+    "question": "At club level, the bowler delivers a front-foot No ball and the striker is bowled. What is the correct ruling?",
+    "options": [
+      "Not out Bowled",
+      "Out LBW",
+      "Dead ball",
+      "Out Bowled"
+    ],
+    "correct_answer": "Not out Bowled",
+    "explanation": "A striker cannot be out Bowled from a No ball.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-076",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 24",
+      "Law 33"
+    ],
+    "question": "At club level, a substitute fielder catches the ball cleanly inside the boundary. What is the correct ruling?",
+    "options": [
+      "Out Caught",
+      "Dead ball",
+      "Five penalty runs",
+      "Not out"
+    ],
+    "correct_answer": "Out Caught",
+    "explanation": "A lawful substitute fielder may complete a catch.",
+    "difficulty": 4,
+    "scenario_type": "caught"
+  },
+  {
+    "id": "club-077",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 39"
+    ],
+    "question": "At club level, the striker is out of the ground after missing a fair delivery and is not attempting a run. What is the correct ruling?",
+    "options": [
+      "Possible Stumped",
+      "Dead ball",
+      "No ball",
+      "Possible Run out only"
+    ],
+    "correct_answer": "Possible Stumped",
+    "explanation": "From a fair delivery and no run attempt, this may be Stumped if the wicket is fairly put down.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-078",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "At club level, the wicket-keeper uses a cap left on the ground to stop the ball. What is the correct ruling?",
+    "options": [
+      "Five penalty runs to the batting side",
+      "Dead ball only",
+      "Wide",
+      "Play on"
+    ],
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Using an illegal fielding aid results in penalty runs.",
+    "difficulty": 4,
+    "scenario_type": "fielding"
+  },
+  {
+    "id": "club-079",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 18"
+    ],
+    "question": "At club level, one batter deliberately turns short to steal an extra run. What is the correct ruling?",
+    "options": [
+      "Apply deliberate short run penalty",
+      "Call Dead ball only",
+      "Award four",
+      "Count all runs"
+    ],
+    "correct_answer": "Apply deliberate short run penalty",
+    "explanation": "Deliberate short running has a specific sanction beyond a simple short run.",
+    "difficulty": 3,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-080",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 31"
+    ],
+    "question": "At club level, the fielding side does not appeal after a close LBW shout. What is the correct ruling?",
+    "options": [
+      "Not out",
+      "Dead ball",
+      "No ball",
+      "Out LBW"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "Without an appeal, the umpire cannot give a batter out in the ordinary course.",
+    "difficulty": 4,
+    "scenario_type": "appeal"
+  },
+  {
+    "id": "club-081",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 19"
+    ],
+    "question": "At club level, the ball touches the boundary rope after a misfield. What is the correct ruling?",
+    "options": [
+      "Four",
+      "Two",
+      "Dead ball only",
+      "One"
+    ],
+    "correct_answer": "Four",
+    "explanation": "A grounded boundary scores four runs.",
+    "difficulty": 3,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "club-082",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "At club level, rain forces play to stop halfway through an over. What is the correct ruling?",
+    "options": [
+      "Play is suspended by the umpires",
+      "Change innings",
+      "Cancel previous runs",
+      "Award over immediately"
+    ],
+    "correct_answer": "Play is suspended by the umpires",
+    "explanation": "The umpires control cessations of play.",
+    "difficulty": 4,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "club-083",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 20",
+      "Law 33"
+    ],
+    "question": "At club level, a fair delivery hits the striker's bat and then lodges in a fielder's shirt. What is the correct ruling?",
+    "options": [
+      "Dead ball; no catch is possible",
+      "Six",
+      "No ball",
+      "Out Caught"
+    ],
+    "correct_answer": "Dead ball; no catch is possible",
+    "explanation": "A lodged ball is dead and cannot produce a fair catch.",
+    "difficulty": 3,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "club-084",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 38",
+      "Law 39"
+    ],
+    "question": "At club level, the wicket-keeper fairly removes a bail while the non-striker is short of the ground running. What is the correct ruling?",
+    "options": [
+      "Out Run out if appealed",
+      "Not out",
+      "Dead ball",
+      "Out Stumped"
+    ],
+    "correct_answer": "Out Run out if appealed",
+    "explanation": "Stumped applies only to the striker; the non-striker may be Run out.",
+    "difficulty": 4,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-085",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "At club level, the striker edges a fair ball and is then struck on the pad. What is the correct ruling?",
+    "options": [
+      "Not out LBW",
+      "Out Bowled",
+      "Dead ball",
+      "Out LBW"
+    ],
+    "correct_answer": "Not out LBW",
+    "explanation": "An LBW dismissal cannot apply if the ball first touched the bat.",
+    "difficulty": 3,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "club-086",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 30",
+      "Law 38"
+    ],
+    "question": "At club level, a batter is safely grounded when the wicket is put down after a quick single. What is the correct ruling?",
+    "options": [
+      "Not out",
+      "Stumped",
+      "Obstructing the field",
+      "Run out"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "A grounded batter is not out Run out.",
+    "difficulty": 4,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-087",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 23"
+    ],
+    "question": "At club level, the ball rebounds from the wicket-keeper's pad and the batters run. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Runs to striker",
+      "Wide",
+      "Leg bye"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball did not touch the bat or body of the striker, completed runs are Byes.",
+    "difficulty": 3,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "club-088",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 22"
+    ],
+    "question": "At club level, the striker leaves a ball that passes within normal reach. What is the correct ruling?",
+    "options": [
+      "Not Wide",
+      "No ball",
+      "Dead ball",
+      "Wide"
+    ],
+    "correct_answer": "Not Wide",
+    "explanation": "A delivery within normal reach should not be called Wide.",
+    "difficulty": 4,
+    "scenario_type": "wide-ball"
+  },
+  {
+    "id": "club-089",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 21",
+      "Law 32"
+    ],
+    "question": "At club level, the bowler delivers a front-foot No ball and the striker is bowled. What is the correct ruling?",
+    "options": [
+      "Not out Bowled",
+      "Out LBW",
+      "Dead ball",
+      "Out Bowled"
+    ],
+    "correct_answer": "Not out Bowled",
+    "explanation": "A striker cannot be out Bowled from a No ball.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-090",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 24",
+      "Law 33"
+    ],
+    "question": "At club level, a substitute fielder catches the ball cleanly inside the boundary. What is the correct ruling?",
+    "options": [
+      "Out Caught",
+      "Dead ball",
+      "Five penalty runs",
+      "Not out"
+    ],
+    "correct_answer": "Out Caught",
+    "explanation": "A lawful substitute fielder may complete a catch.",
+    "difficulty": 4,
+    "scenario_type": "caught"
+  },
+  {
+    "id": "club-091",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 39"
+    ],
+    "question": "At club level, the striker is out of the ground after missing a fair delivery and is not attempting a run. What is the correct ruling?",
+    "options": [
+      "Possible Stumped",
+      "Dead ball",
+      "No ball",
+      "Possible Run out only"
+    ],
+    "correct_answer": "Possible Stumped",
+    "explanation": "From a fair delivery and no run attempt, this may be Stumped if the wicket is fairly put down.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-092",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "At club level, the wicket-keeper uses a cap left on the ground to stop the ball. What is the correct ruling?",
+    "options": [
+      "Five penalty runs to the batting side",
+      "Dead ball only",
+      "Wide",
+      "Play on"
+    ],
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Using an illegal fielding aid results in penalty runs.",
+    "difficulty": 4,
+    "scenario_type": "fielding"
+  },
+  {
+    "id": "club-093",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 18"
+    ],
+    "question": "At club level, one batter deliberately turns short to steal an extra run. What is the correct ruling?",
+    "options": [
+      "Apply deliberate short run penalty",
+      "Call Dead ball only",
+      "Award four",
+      "Count all runs"
+    ],
+    "correct_answer": "Apply deliberate short run penalty",
+    "explanation": "Deliberate short running has a specific sanction beyond a simple short run.",
+    "difficulty": 3,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-094",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 31"
+    ],
+    "question": "At club level, the fielding side does not appeal after a close LBW shout. What is the correct ruling?",
+    "options": [
+      "Not out",
+      "Dead ball",
+      "No ball",
+      "Out LBW"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "Without an appeal, the umpire cannot give a batter out in the ordinary course.",
+    "difficulty": 4,
+    "scenario_type": "appeal"
+  },
+  {
+    "id": "club-095",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 19"
+    ],
+    "question": "At club level, the ball touches the boundary rope after a misfield. What is the correct ruling?",
+    "options": [
+      "Four",
+      "Two",
+      "Dead ball only",
+      "One"
+    ],
+    "correct_answer": "Four",
+    "explanation": "A grounded boundary scores four runs.",
+    "difficulty": 3,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "club-096",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "At club level, rain forces play to stop halfway through an over. What is the correct ruling?",
+    "options": [
+      "Play is suspended by the umpires",
+      "Change innings",
+      "Cancel previous runs",
+      "Award over immediately"
+    ],
+    "correct_answer": "Play is suspended by the umpires",
+    "explanation": "The umpires control cessations of play.",
+    "difficulty": 4,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "club-097",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 20",
+      "Law 33"
+    ],
+    "question": "At club level, a fair delivery hits the striker's bat and then lodges in a fielder's shirt. What is the correct ruling?",
+    "options": [
+      "Dead ball; no catch is possible",
+      "Six",
+      "No ball",
+      "Out Caught"
+    ],
+    "correct_answer": "Dead ball; no catch is possible",
+    "explanation": "A lodged ball is dead and cannot produce a fair catch.",
+    "difficulty": 3,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "club-098",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 38",
+      "Law 39"
+    ],
+    "question": "At club level, the wicket-keeper fairly removes a bail while the non-striker is short of the ground running. What is the correct ruling?",
+    "options": [
+      "Out Run out if appealed",
+      "Not out",
+      "Dead ball",
+      "Out Stumped"
+    ],
+    "correct_answer": "Out Run out if appealed",
+    "explanation": "Stumped applies only to the striker; the non-striker may be Run out.",
+    "difficulty": 4,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-099",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "At club level, the striker edges a fair ball and is then struck on the pad. What is the correct ruling?",
+    "options": [
+      "Not out LBW",
+      "Out Bowled",
+      "Dead ball",
+      "Out LBW"
+    ],
+    "correct_answer": "Not out LBW",
+    "explanation": "An LBW dismissal cannot apply if the ball first touched the bat.",
+    "difficulty": 3,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "club-100",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 30",
+      "Law 38"
+    ],
+    "question": "At club level, a batter is safely grounded when the wicket is put down after a quick single. What is the correct ruling?",
+    "options": [
+      "Not out",
+      "Stumped",
+      "Obstructing the field",
+      "Run out"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "A grounded batter is not out Run out.",
+    "difficulty": 4,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-101",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 23"
+    ],
+    "question": "At club level, the ball rebounds from the wicket-keeper's pad and the batters run. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Runs to striker",
+      "Wide",
+      "Leg bye"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball did not touch the bat or body of the striker, completed runs are Byes.",
+    "difficulty": 3,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "club-102",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 22"
+    ],
+    "question": "At club level, the striker leaves a ball that passes within normal reach. What is the correct ruling?",
+    "options": [
+      "Not Wide",
+      "No ball",
+      "Dead ball",
+      "Wide"
+    ],
+    "correct_answer": "Not Wide",
+    "explanation": "A delivery within normal reach should not be called Wide.",
+    "difficulty": 4,
+    "scenario_type": "wide-ball"
+  },
+  {
+    "id": "club-103",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 21",
+      "Law 32"
+    ],
+    "question": "At club level, the bowler delivers a front-foot No ball and the striker is bowled. What is the correct ruling?",
+    "options": [
+      "Not out Bowled",
+      "Out LBW",
+      "Dead ball",
+      "Out Bowled"
+    ],
+    "correct_answer": "Not out Bowled",
+    "explanation": "A striker cannot be out Bowled from a No ball.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-104",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 24",
+      "Law 33"
+    ],
+    "question": "At club level, a substitute fielder catches the ball cleanly inside the boundary. What is the correct ruling?",
+    "options": [
+      "Out Caught",
+      "Dead ball",
+      "Five penalty runs",
+      "Not out"
+    ],
+    "correct_answer": "Out Caught",
+    "explanation": "A lawful substitute fielder may complete a catch.",
+    "difficulty": 4,
+    "scenario_type": "caught"
+  },
+  {
+    "id": "club-105",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 39"
+    ],
+    "question": "At club level, the striker is out of the ground after missing a fair delivery and is not attempting a run. What is the correct ruling?",
+    "options": [
+      "Possible Stumped",
+      "Dead ball",
+      "No ball",
+      "Possible Run out only"
+    ],
+    "correct_answer": "Possible Stumped",
+    "explanation": "From a fair delivery and no run attempt, this may be Stumped if the wicket is fairly put down.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-106",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "At club level, the wicket-keeper uses a cap left on the ground to stop the ball. What is the correct ruling?",
+    "options": [
+      "Five penalty runs to the batting side",
+      "Dead ball only",
+      "Wide",
+      "Play on"
+    ],
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Using an illegal fielding aid results in penalty runs.",
+    "difficulty": 4,
+    "scenario_type": "fielding"
+  },
+  {
+    "id": "club-107",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 18"
+    ],
+    "question": "At club level, one batter deliberately turns short to steal an extra run. What is the correct ruling?",
+    "options": [
+      "Apply deliberate short run penalty",
+      "Call Dead ball only",
+      "Award four",
+      "Count all runs"
+    ],
+    "correct_answer": "Apply deliberate short run penalty",
+    "explanation": "Deliberate short running has a specific sanction beyond a simple short run.",
+    "difficulty": 3,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-108",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 31"
+    ],
+    "question": "At club level, the fielding side does not appeal after a close LBW shout. What is the correct ruling?",
+    "options": [
+      "Not out",
+      "Dead ball",
+      "No ball",
+      "Out LBW"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "Without an appeal, the umpire cannot give a batter out in the ordinary course.",
+    "difficulty": 4,
+    "scenario_type": "appeal"
+  },
+  {
+    "id": "club-109",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 19"
+    ],
+    "question": "At club level, the ball touches the boundary rope after a misfield. What is the correct ruling?",
+    "options": [
+      "Four",
+      "Two",
+      "Dead ball only",
+      "One"
+    ],
+    "correct_answer": "Four",
+    "explanation": "A grounded boundary scores four runs.",
+    "difficulty": 3,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "club-110",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "At club level, rain forces play to stop halfway through an over. What is the correct ruling?",
+    "options": [
+      "Play is suspended by the umpires",
+      "Change innings",
+      "Cancel previous runs",
+      "Award over immediately"
+    ],
+    "correct_answer": "Play is suspended by the umpires",
+    "explanation": "The umpires control cessations of play.",
+    "difficulty": 4,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "club-111",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 20",
+      "Law 33"
+    ],
+    "question": "At club level, a fair delivery hits the striker's bat and then lodges in a fielder's shirt. What is the correct ruling?",
+    "options": [
+      "Dead ball; no catch is possible",
+      "Six",
+      "No ball",
+      "Out Caught"
+    ],
+    "correct_answer": "Dead ball; no catch is possible",
+    "explanation": "A lodged ball is dead and cannot produce a fair catch.",
+    "difficulty": 3,
+    "scenario_type": "dead-ball"
+  },
+  {
+    "id": "club-112",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 38",
+      "Law 39"
+    ],
+    "question": "At club level, the wicket-keeper fairly removes a bail while the non-striker is short of the ground running. What is the correct ruling?",
+    "options": [
+      "Out Run out if appealed",
+      "Not out",
+      "Dead ball",
+      "Out Stumped"
+    ],
+    "correct_answer": "Out Run out if appealed",
+    "explanation": "Stumped applies only to the striker; the non-striker may be Run out.",
+    "difficulty": 4,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-113",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 36"
+    ],
+    "question": "At club level, the striker edges a fair ball and is then struck on the pad. What is the correct ruling?",
+    "options": [
+      "Not out LBW",
+      "Out Bowled",
+      "Dead ball",
+      "Out LBW"
+    ],
+    "correct_answer": "Not out LBW",
+    "explanation": "An LBW dismissal cannot apply if the ball first touched the bat.",
+    "difficulty": 3,
+    "scenario_type": "lbw"
+  },
+  {
+    "id": "club-114",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 30",
+      "Law 38"
+    ],
+    "question": "At club level, a batter is safely grounded when the wicket is put down after a quick single. What is the correct ruling?",
+    "options": [
+      "Not out",
+      "Stumped",
+      "Obstructing the field",
+      "Run out"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "A grounded batter is not out Run out.",
+    "difficulty": 4,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-115",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 23"
+    ],
+    "question": "At club level, the ball rebounds from the wicket-keeper's pad and the batters run. What is the correct ruling?",
+    "options": [
+      "Bye",
+      "Runs to striker",
+      "Wide",
+      "Leg bye"
+    ],
+    "correct_answer": "Bye",
+    "explanation": "If the ball did not touch the bat or body of the striker, completed runs are Byes.",
+    "difficulty": 3,
+    "scenario_type": "scoring"
+  },
+  {
+    "id": "club-116",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 22"
+    ],
+    "question": "At club level, the striker leaves a ball that passes within normal reach. What is the correct ruling?",
+    "options": [
+      "Not Wide",
+      "No ball",
+      "Dead ball",
+      "Wide"
+    ],
+    "correct_answer": "Not Wide",
+    "explanation": "A delivery within normal reach should not be called Wide.",
+    "difficulty": 4,
+    "scenario_type": "wide-ball"
+  },
+  {
+    "id": "club-117",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 21",
+      "Law 32"
+    ],
+    "question": "At club level, the bowler delivers a front-foot No ball and the striker is bowled. What is the correct ruling?",
+    "options": [
+      "Not out Bowled",
+      "Out LBW",
+      "Dead ball",
+      "Out Bowled"
+    ],
+    "correct_answer": "Not out Bowled",
+    "explanation": "A striker cannot be out Bowled from a No ball.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-118",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 24",
+      "Law 33"
+    ],
+    "question": "At club level, a substitute fielder catches the ball cleanly inside the boundary. What is the correct ruling?",
+    "options": [
+      "Out Caught",
+      "Dead ball",
+      "Five penalty runs",
+      "Not out"
+    ],
+    "correct_answer": "Out Caught",
+    "explanation": "A lawful substitute fielder may complete a catch.",
+    "difficulty": 4,
+    "scenario_type": "caught"
+  },
+  {
+    "id": "club-119",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 39"
+    ],
+    "question": "At club level, the striker is out of the ground after missing a fair delivery and is not attempting a run. What is the correct ruling?",
+    "options": [
+      "Possible Stumped",
+      "Dead ball",
+      "No ball",
+      "Possible Run out only"
+    ],
+    "correct_answer": "Possible Stumped",
+    "explanation": "From a fair delivery and no run attempt, this may be Stumped if the wicket is fairly put down.",
+    "difficulty": 3,
+    "scenario_type": "dismissal"
+  },
+  {
+    "id": "club-120",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "At club level, the wicket-keeper uses a cap left on the ground to stop the ball. What is the correct ruling?",
+    "options": [
+      "Five penalty runs to the batting side",
+      "Dead ball only",
+      "Wide",
+      "Play on"
+    ],
+    "correct_answer": "Five penalty runs to the batting side",
+    "explanation": "Using an illegal fielding aid results in penalty runs.",
+    "difficulty": 4,
+    "scenario_type": "fielding"
+  },
+  {
+    "id": "club-121",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 18"
+    ],
+    "question": "At club level, one batter deliberately turns short to steal an extra run. What is the correct ruling?",
+    "options": [
+      "Apply deliberate short run penalty",
+      "Call Dead ball only",
+      "Award four",
+      "Count all runs"
+    ],
+    "correct_answer": "Apply deliberate short run penalty",
+    "explanation": "Deliberate short running has a specific sanction beyond a simple short run.",
+    "difficulty": 3,
+    "scenario_type": "running"
+  },
+  {
+    "id": "club-122",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 31"
+    ],
+    "question": "At club level, the fielding side does not appeal after a close LBW shout. What is the correct ruling?",
+    "options": [
+      "Not out",
+      "Dead ball",
+      "No ball",
+      "Out LBW"
+    ],
+    "correct_answer": "Not out",
+    "explanation": "Without an appeal, the umpire cannot give a batter out in the ordinary course.",
+    "difficulty": 4,
+    "scenario_type": "appeal"
+  },
+  {
+    "id": "club-123",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 19"
+    ],
+    "question": "At club level, the ball touches the boundary rope after a misfield. What is the correct ruling?",
+    "options": [
+      "Four",
+      "Two",
+      "Dead ball only",
+      "One"
+    ],
+    "correct_answer": "Four",
+    "explanation": "A grounded boundary scores four runs.",
+    "difficulty": 3,
+    "scenario_type": "boundary"
+  },
+  {
+    "id": "club-124",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 12"
+    ],
+    "question": "At club level, rain forces play to stop halfway through an over. What is the correct ruling?",
+    "options": [
+      "Play is suspended by the umpires",
+      "Change innings",
+      "Cancel previous runs",
+      "Award over immediately"
+    ],
+    "correct_answer": "Play is suspended by the umpires",
+    "explanation": "The umpires control cessations of play.",
+    "difficulty": 4,
+    "scenario_type": "match-management"
+  },
+  {
+    "id": "club-125",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 20",
+      "Law 33"
+    ],
+    "question": "At club level, a fair delivery hits the striker's bat and then lodges in a fielder's shirt. What is the correct ruling?",
+    "options": [
+      "Dead ball; no catch is possible",
+      "Six",
+      "No ball",
+      "Out Caught"
+    ],
+    "correct_answer": "Dead ball; no catch is possible",
+    "explanation": "A lodged ball is dead and cannot produce a fair catch.",
+    "difficulty": 3,
+    "scenario_type": "dead-ball"
+  }
+]
