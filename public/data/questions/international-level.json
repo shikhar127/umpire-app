@@ -1,5 +1,78 @@
 [
   {
+    "id": "international-oddity-001",
+    "level": "international-level",
+    "law_refs": [
+      "Law 29",
+      "Law 35"
+    ],
+    "question": "The striker's bat breaks during the shot and a detached piece flies back and breaks the wicket while the ball remains in play. If the timing fits the Law, what dismissal can apply?",
+    "options": [
+      "Out Hit wicket can apply",
+      "Dead ball because broken equipment ends play",
+      "Out Bowled automatically",
+      "Not out because the bat was no longer in the striker's hand"
+    ],
+    "correct_answer": "Out Hit wicket can apply",
+    "explanation": "For the purpose of breaking the wicket fairly, a detached part of the striker's bat can count. If the wicket is then broken in the circumstances described by Law 35, Hit wicket may apply.",
+    "difficulty": 5,
+    "scenario_type": "oddity"
+  },
+  {
+    "id": "international-oddity-002",
+    "level": "international-level",
+    "law_refs": [
+      "Law 33"
+    ],
+    "question": "The ball sails over the boundary in the air, a fielder jumps from inside the field of play, taps it back, and the catch is completed without any fielder grounded beyond the boundary while in contact with the ball. What is the ruling?",
+    "options": [
+      "Out Caught if the catch is completed fairly",
+      "Not out unless the first fielder also finished the catch",
+      "Dead ball once it passed above the rope",
+      "Six automatically because the ball crossed the boundary line in the air"
+    ],
+    "correct_answer": "Out Caught if the catch is completed fairly",
+    "explanation": "A catch can still be fair after the ball has crossed the boundary in the air, provided the conditions on boundary contact and completion of the catch are satisfied.",
+    "difficulty": 5,
+    "scenario_type": "oddity"
+  },
+  {
+    "id": "international-oddity-003",
+    "level": "international-level",
+    "law_refs": [
+      "Law 33"
+    ],
+    "question": "A miscued shot ricochets off a spidercam support or another in-field obstruction that is not designated as boundary, then a fielder catches it cleanly. What is the decision?",
+    "options": [
+      "Out Caught if the catch is otherwise fair",
+      "Call No ball",
+      "Not out and award four runs",
+      "Dead ball because any obstruction cancels the delivery"
+    ],
+    "correct_answer": "Out Caught if the catch is otherwise fair",
+    "explanation": "A catch may be fair if the ball is caught off an obstruction within the boundary that is not designated a boundary by the umpires.",
+    "difficulty": 5,
+    "scenario_type": "oddity"
+  },
+  {
+    "id": "international-oddity-004",
+    "level": "international-level",
+    "law_refs": [
+      "Law 20"
+    ],
+    "question": "The ball somehow ends up stuck inside the umpire's clothing while the batters are still trying to run. What should happen?",
+    "options": [
+      "Dead ball; only runs completed before dead ball can count",
+      "Out Obstructing the field",
+      "Award six because the fielding side lost sight of it",
+      "Play continues until the umpire hands the ball back"
+    ],
+    "correct_answer": "Dead ball; only runs completed before dead ball can count",
+    "explanation": "The ball becomes dead when it lodges in the clothing of an umpire. Scoring must then be resolved according to what was lawfully completed before dead ball.",
+    "difficulty": 5,
+    "scenario_type": "oddity"
+  },
+  {
     "id": "international-001",
     "level": "international-level",
     "law_refs": [
@@ -2333,78 +2406,5 @@
     "explanation": "Detached equipment used to field the ball is penalized. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
     "difficulty": 5,
     "scenario_type": "fielding"
-  },
-  {
-    "id": "international-122",
-    "level": "international-level",
-    "law_refs": [
-      "Law 12"
-    ],
-    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. bad weather makes conditions dangerous just before the bowler would deliver. What is the correct ruling?",
-    "options": [
-      "The ball must be delivered",
-      "The umpire may suspend play",
-      "The striker decides",
-      "Fielding captain decides"
-    ],
-    "correct_answer": "The umpire may suspend play",
-    "explanation": "Safety and fitness for play remain with the umpires. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
-    "difficulty": 5,
-    "scenario_type": "match-management"
-  },
-  {
-    "id": "international-123",
-    "level": "international-level",
-    "law_refs": [
-      "Law 32"
-    ],
-    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
-    "options": [
-      "Wide",
-      "Out Bowled",
-      "Not out without appeal",
-      "Dead ball only"
-    ],
-    "correct_answer": "Out Bowled",
-    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
-    "difficulty": 5,
-    "scenario_type": "dismissal"
-  },
-  {
-    "id": "international-124",
-    "level": "international-level",
-    "law_refs": [
-      "Law 41"
-    ],
-    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
-    "options": [
-      "Change the innings",
-      "Apply unfair play sanctions",
-      "Ignore it",
-      "Award striker six runs only"
-    ],
-    "correct_answer": "Apply unfair play sanctions",
-    "explanation": "Ball tampering is governed by the unfair play Law. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
-    "difficulty": 5,
-    "scenario_type": "unfair-play"
-  },
-  {
-    "id": "international-125",
-    "level": "international-level",
-    "law_refs": [
-      "Law 20",
-      "Law 18"
-    ],
-    "question": "Elite multi-event scenario: assume the ball remains live until a lawful dead-ball event occurs, that any required appeal is made correctly, and that no playing-condition override applies. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
-    "options": [
-      "No ball",
-      "Dead ball; completed run may count",
-      "Out Caught",
-      "Automatic four"
-    ],
-    "correct_answer": "Dead ball; completed run may count",
-    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The critical test here is sequencing: call priority, live-ball status, dismissal eligibility, and the exact moment the ball becomes dead must all be handled correctly.",
-    "difficulty": 5,
-    "scenario_type": "dead-ball"
   }
 ]

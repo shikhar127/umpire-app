@@ -1,5 +1,42 @@
 [
   {
+    "id": "state-oddity-001",
+    "level": "state-level",
+    "law_refs": [
+      "Law 28",
+      "Law 20"
+    ],
+    "question": "The striker clips the ball fine and it thumps into a helmet left on the ground by the fielding side behind the wicket-keeper. What is the correct ruling?",
+    "options": [
+      "Out Caught if the keeper catches the rebound",
+      "Four automatically",
+      "Dead ball and 5 penalty runs to the batting side",
+      "Play on and count whatever runs are completed only"
+    ],
+    "correct_answer": "Dead ball and 5 penalty runs to the batting side",
+    "explanation": "If the ball hits a protective helmet belonging to the fielding side placed on the ground in breach of the Law, the ball becomes dead and 5 penalty runs are awarded to the batting side.",
+    "difficulty": 5,
+    "scenario_type": "oddity"
+  },
+  {
+    "id": "state-oddity-002",
+    "level": "state-level",
+    "law_refs": [
+      "Law 28"
+    ],
+    "question": "A fielder panics and flings a cap at the ball, and the cap actually stops it. What should the umpire do?",
+    "options": [
+      "Award only the runs completed before contact",
+      "No ball",
+      "Call Dead ball and award 5 penalty runs to the batting side",
+      "Let play continue because the cap is part of the player's equipment"
+    ],
+    "correct_answer": "Call Dead ball and award 5 penalty runs to the batting side",
+    "explanation": "A fielder may not use anything other than part of the person to field the ball. If an object discarded by the fielder makes contact with the ball, it is illegal fielding and 5 penalty runs are awarded.",
+    "difficulty": 5,
+    "scenario_type": "oddity"
+  },
+  {
     "id": "state-001",
     "level": "state-level",
     "law_refs": [
@@ -2289,42 +2326,5 @@
     "explanation": "This remains a run-out under the Laws.",
     "difficulty": 5,
     "scenario_type": "run-out"
-  },
-  {
-    "id": "state-124",
-    "level": "state-level",
-    "law_refs": [
-      "Law 21",
-      "Law 33"
-    ],
-    "question": "In a franchise or league match, the striker edges a No ball and the ball is caught. What is the correct ruling?",
-    "options": [
-      "Out Caught",
-      "Dead ball",
-      "Not out Caught",
-      "Out Bowled"
-    ],
-    "correct_answer": "Not out Caught",
-    "explanation": "Caught is not a valid dismissal from a No ball.",
-    "difficulty": 5,
-    "scenario_type": "dismissal"
-  },
-  {
-    "id": "state-125",
-    "level": "state-level",
-    "law_refs": [
-      "Law 19"
-    ],
-    "question": "In a franchise or league match, a fielder in contact with the rope palms the ball back into play. What is the correct ruling?",
-    "options": [
-      "Out Caught",
-      "Dead ball",
-      "Boundary scored; no catch can result from that contact",
-      "Play on with no runs"
-    ],
-    "correct_answer": "Boundary scored; no catch can result from that contact",
-    "explanation": "Boundary law overrides because of fielder contact with the boundary.",
-    "difficulty": 5,
-    "scenario_type": "boundary"
   }
 ]

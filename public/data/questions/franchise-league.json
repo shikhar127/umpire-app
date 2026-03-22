@@ -1,5 +1,60 @@
 [
   {
+    "id": "franchise-oddity-001",
+    "level": "franchise-league",
+    "law_refs": [
+      "Law 33"
+    ],
+    "question": "A top edge balloons up, brushes the umpire, and is then caught cleanly before touching the ground. Assuming it was not a No ball, what is the decision?",
+    "options": [
+      "Out Caught",
+      "Not out because the ball changed direction",
+      "Five penalty runs",
+      "Dead ball because the umpire was touched"
+    ],
+    "correct_answer": "Out Caught",
+    "explanation": "A catch can still be fair after the ball has touched an umpire, another fielder, a runner, or the other batter, provided the catch otherwise meets the Law.",
+    "difficulty": 5,
+    "scenario_type": "oddity"
+  },
+  {
+    "id": "franchise-oddity-002",
+    "level": "franchise-league",
+    "law_refs": [
+      "Law 33"
+    ],
+    "question": "A fielder never quite gets both hands around the ball, but it lodges accidentally in the front of the shirt and stays there. What is the ruling?",
+    "options": [
+      "Out Caught if the catch is otherwise fair",
+      "Dead ball immediately",
+      "Only a six can be scored from that rebound",
+      "Not out because catches must finish in the hands"
+    ],
+    "correct_answer": "Out Caught if the catch is otherwise fair",
+    "explanation": "A fair catch includes a ball lodging accidentally in a fielder's clothing or external protective equipment, provided the catch is completed lawfully.",
+    "difficulty": 5,
+    "scenario_type": "oddity"
+  },
+  {
+    "id": "franchise-oddity-003",
+    "level": "franchise-league",
+    "law_refs": [
+      "Law 34",
+      "Law 33"
+    ],
+    "question": "The striker legally knocks the ball away a second time only to guard the wicket, then a fielder catches it before it touches the ground. What happens?",
+    "options": [
+      "The striker can still be Out Caught",
+      "Dead ball immediately with no dismissal possible",
+      "Five penalty runs to the batting side",
+      "Not out because a second strike always cancels any catch"
+    ],
+    "correct_answer": "The striker can still be Out Caught",
+    "explanation": "A fielder may complete a catch after the ball has been lawfully struck more than once by the striker, provided it has not been grounded since first struck.",
+    "difficulty": 5,
+    "scenario_type": "oddity"
+  },
+  {
     "id": "franchise-001",
     "level": "franchise-league",
     "law_refs": [
@@ -2351,60 +2406,5 @@
     "explanation": "Safety and fitness for play remain with the umpires. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
     "difficulty": 5,
     "scenario_type": "match-management"
-  },
-  {
-    "id": "franchise-123",
-    "level": "franchise-league",
-    "law_refs": [
-      "Law 32"
-    ],
-    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the striker is Bowled from a fair ball after the fielding side had no appeal. What is the correct ruling?",
-    "options": [
-      "Wide",
-      "Out Bowled",
-      "Not out without appeal",
-      "Dead ball only"
-    ],
-    "correct_answer": "Out Bowled",
-    "explanation": "Bowled still requires the normal umpire process, but the question tests recognition of the mode of dismissal rather than appeal mechanics. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
-    "difficulty": 5,
-    "scenario_type": "dismissal"
-  },
-  {
-    "id": "franchise-124",
-    "level": "franchise-league",
-    "law_refs": [
-      "Law 41"
-    ],
-    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. a side repeatedly tampers with the ball after warning. What is the correct ruling?",
-    "options": [
-      "Change the innings",
-      "Apply unfair play sanctions",
-      "Ignore it",
-      "Award striker six runs only"
-    ],
-    "correct_answer": "Apply unfair play sanctions",
-    "explanation": "Ball tampering is governed by the unfair play Law. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
-    "difficulty": 5,
-    "scenario_type": "unfair-play"
-  },
-  {
-    "id": "franchise-125",
-    "level": "franchise-league",
-    "law_refs": [
-      "Law 20",
-      "Law 18"
-    ],
-    "question": "Professional match scenario: assume standard playing conditions, a valid appeal where required, and that any scoring or dismissal question turns on the exact order of events. the ball lodges in an umpire's clothing after the batters completed one run. What is the correct ruling?",
-    "options": [
-      "No ball",
-      "Dead ball; completed run may count",
-      "Out Caught",
-      "Automatic four"
-    ],
-    "correct_answer": "Dead ball; completed run may count",
-    "explanation": "Once lodged, the ball is dead; completed runs before dead ball are handled under the Laws. The harder read here is to separate what remains possible from a live ball from what is cancelled by the primary call or dismissal condition.",
-    "difficulty": 5,
-    "scenario_type": "dead-ball"
   }
 ]

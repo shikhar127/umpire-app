@@ -1,5 +1,23 @@
 [
   {
+    "id": "club-oddity-001",
+    "level": "club-cricket",
+    "law_refs": [
+      "Law 20"
+    ],
+    "question": "A fair delivery gets wedged awkwardly between the striker's bat and shirt without falling to the ground. What should the umpire call?",
+    "options": [
+      "Play on until a fielder removes it",
+      "Wide",
+      "Out Caught if a fielder grabs it",
+      "Dead ball immediately"
+    ],
+    "correct_answer": "Dead ball immediately",
+    "explanation": "The ball becomes dead when it becomes trapped between the bat and person of a batter or between items of clothing or equipment.",
+    "difficulty": 4,
+    "scenario_type": "oddity"
+  },
+  {
     "id": "club-001",
     "level": "club-cricket",
     "law_refs": [
@@ -2277,23 +2295,5 @@
     "explanation": "Wilful obstruction is the key test.",
     "difficulty": 5,
     "scenario_type": "obstruction"
-  },
-  {
-    "id": "club-125",
-    "level": "club-cricket",
-    "law_refs": [
-      "Law 25"
-    ],
-    "question": "At state level, a batter retires without accepted reason and without consent. What is the correct ruling?",
-    "options": [
-      "Retired not out",
-      "Retired out",
-      "Absent hurt",
-      "Timed out"
-    ],
-    "correct_answer": "Retired out",
-    "explanation": "Voluntary retirement without lawful basis is Retired out.",
-    "difficulty": 4,
-    "scenario_type": "batters-innings"
   }
 ]
