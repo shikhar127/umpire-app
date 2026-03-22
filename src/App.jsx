@@ -28,6 +28,22 @@ function withDescriptions(levels) {
   }));
 }
 
+function getScoreTone(score) {
+  if (score == null) {
+    return "pending";
+  }
+
+  if (score >= 8) {
+    return "positive";
+  }
+
+  if (score >= 5) {
+    return "warning";
+  }
+
+  return "negative";
+}
+
 export default function App() {
   const [levels, setLevels] = useState([]);
   const [selectedLevelKey, setSelectedLevelKey] = useState("gully-cricket");
@@ -176,21 +192,47 @@ export default function App() {
   const score = calculateScore(answers);
   const nextLevel = getNextLevel(selectedLevelKey, levels);
   const canAdvance = score >= 8 && nextLevel;
+  const unlockedCount = progress.unlockedLevels.length;
+  const lastSelectedScore = progress.lastScoreByLevel[selectedLevelKey];
+  const scoreTone = getScoreTone(lastSelectedScore);
 
   return (
     <div className="app-shell">
       <main className="layout">
         <section className="hero">
-          <p className="eyebrow">Cricket Laws Assessment</p>
-          <h1>See where you stand as an umpire and how well you know the laws of cricket.</h1>
-          <p className="hero__copy">
-            Assess your match-law judgement from gully cricket to international edge cases using a level-based test bank grounded in official MCC Laws.
-          </p>
-          {progress.lastScoreByLevel[selectedLevelKey] != null ? (
-            <p className="hero__progress">
-              Last score at this level: {progress.lastScoreByLevel[selectedLevelKey]}/10
-            </p>
-          ) : null}
+          <div className="hero__content">
+            <div className="hero__copy-block">
+              <p className="eyebrow">Cricket Laws Assessment</p>
+              <h1>See where you stand as an umpire and how well you know the laws of cricket.</h1>
+              <p className="hero__copy">
+                Assess your match-law judgement from gully cricket to international edge cases using a level-based test bank grounded in official MCC Laws.
+              </p>
+            </div>
+
+            <aside className="hero__metrics">
+              <div className="metric-card">
+                <p className="metric-card__label">Unlocked levels</p>
+                <p className="metric-card__value">{unlockedCount}<span>/5</span></p>
+              </div>
+              <div className={`metric-card metric-card--${scoreTone}`}>
+                <p className="metric-card__label">Selected level</p>
+                <p className="metric-card__value">
+                  {lastSelectedScore == null ? "--" : lastSelectedScore}
+                  <span>/10</span>
+                </p>
+                <p className="metric-card__note">
+                  {lastSelectedScore == null
+                    ? "No completed attempt yet"
+                    : `Last completed score in ${currentLevel?.label || "this level"}`}
+                </p>
+              </div>
+              <div className="metric-card">
+                <p className="metric-card__label">Question bank</p>
+                <p className="metric-card__value">620<span> total</span></p>
+                <p className="metric-card__note">Immediate explanations after every answer</p>
+              </div>
+            </aside>
+          </div>
         </section>
 
         {status === "loading" ? <section className="panel">Loading question bank...</section> : null}
@@ -208,6 +250,9 @@ export default function App() {
               <div>
                 <p className="eyebrow">Choose your level</p>
                 <h2>Five progressive levels of umpiring judgement</h2>
+                <p className="section-copy">
+                  Start at your current unlocked level or revisit a previous band to sharpen weak law areas before moving up.
+                </p>
               </div>
               <button
                 type="button"
@@ -217,6 +262,23 @@ export default function App() {
                 Start 10-question test
               </button>
             </div>
+
+            {currentLevel ? (
+              <div className="selection-strip">
+                <div>
+                  <p className="selection-strip__label">Current selection</p>
+                  <p className="selection-strip__value">{currentLevel.label}</p>
+                </div>
+                <div>
+                  <p className="selection-strip__label">Question volume</p>
+                  <p className="selection-strip__value">{currentLevel.question_count}</p>
+                </div>
+                <div>
+                  <p className="selection-strip__label">Progression rule</p>
+                  <p className="selection-strip__value">8/10 to advance</p>
+                </div>
+              </div>
+            ) : null}
 
             <div className="level-grid">
               {levels.map((level) => (
