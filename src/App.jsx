@@ -15,8 +15,15 @@ const LEVEL_DESCRIPTIONS = {
   "international-level": "Rare incidents, layered rulings, and top-tier law precision.",
 };
 
+const LEVEL_ORDER = [
+  "gully-cricket",
+  "club-cricket",
+  "state-level",
+  "franchise-league",
+  "international-level",
+];
+
 const INITIAL_PROGRESS = {
-  unlockedLevels: ["gully-cricket"],
   lastScoreByLevel: {},
   lastLevel: "gully-cricket",
 };
@@ -72,9 +79,6 @@ export default function App() {
         const mergedProgress = {
           ...INITIAL_PROGRESS,
           ...savedProgress,
-          unlockedLevels: savedProgress.unlockedLevels?.length
-            ? savedProgress.unlockedLevels
-            : INITIAL_PROGRESS.unlockedLevels,
         };
 
         setLevels(withDescriptions(levelsJson));
@@ -144,16 +148,8 @@ export default function App() {
 
     if (isLastQuestion) {
       const score = calculateScore(answers);
-      const nextLevel = getNextLevel(selectedLevelKey, levels);
-      const passed = score >= 8;
-      const unlocked = new Set(progress.unlockedLevels);
-
-      if (passed && nextLevel) {
-        unlocked.add(nextLevel.key);
-      }
 
       setProgress({
-        unlockedLevels: [...unlocked],
         lastScoreByLevel: {
           ...progress.lastScoreByLevel,
           [selectedLevelKey]: score,
@@ -191,14 +187,28 @@ export default function App() {
 
   const score = calculateScore(answers);
   const nextLevel = getNextLevel(selectedLevelKey, levels);
-  const canAdvance = score >= 8 && nextLevel;
-  const unlockedCount = progress.unlockedLevels.length;
   const lastSelectedScore = progress.lastScoreByLevel[selectedLevelKey];
   const scoreTone = getScoreTone(lastSelectedScore);
+  const completedCount = Object.keys(progress.lastScoreByLevel).length;
+  const selectedIndex = LEVEL_ORDER.indexOf(selectedLevelKey) + 1;
+  const averageScore = Object.values(progress.lastScoreByLevel).length
+    ? (
+        Object.values(progress.lastScoreByLevel).reduce((sum, value) => sum + value, 0) /
+        Object.values(progress.lastScoreByLevel).length
+      ).toFixed(1)
+    : null;
 
   return (
     <div className="app-shell">
       <main className="layout">
+        <section className="masthead">
+          <div className="brand-mark">UA</div>
+          <div className="masthead__text">
+            <p className="masthead__title">Umpire App</p>
+            <p className="masthead__subhead">Open law assessment across all five levels</p>
+          </div>
+        </section>
+
         <section className="hero">
           <div className="hero__content">
             <div className="hero__copy-block">
@@ -210,12 +220,13 @@ export default function App() {
             </div>
 
             <aside className="hero__metrics">
-              <div className="metric-card">
-                <p className="metric-card__label">Unlocked levels</p>
-                <p className="metric-card__value">{unlockedCount}<span>/5</span></p>
+              <div className="metric-card metric-card--dark">
+                <p className="metric-card__label">Current band</p>
+                <p className="metric-card__value">{String(selectedIndex).padStart(2, "0")}<span>/05</span></p>
+                <p className="metric-card__note">Choose any level at any time. No locks.</p>
               </div>
               <div className={`metric-card metric-card--${scoreTone}`}>
-                <p className="metric-card__label">Selected level</p>
+                <p className="metric-card__label">Last selected score</p>
                 <p className="metric-card__value">
                   {lastSelectedScore == null ? "--" : lastSelectedScore}
                   <span>/10</span>
@@ -227,9 +238,11 @@ export default function App() {
                 </p>
               </div>
               <div className="metric-card">
-                <p className="metric-card__label">Question bank</p>
-                <p className="metric-card__value">620<span> total</span></p>
-                <p className="metric-card__note">Immediate explanations after every answer</p>
+                <p className="metric-card__label">Coverage</p>
+                <p className="metric-card__value">{completedCount}<span> tried</span></p>
+                <p className="metric-card__note">
+                  {averageScore == null ? "620 total law scenarios in the bank" : `Average score ${averageScore}/10 across attempted levels`}
+                </p>
               </div>
             </aside>
           </div>
@@ -251,7 +264,7 @@ export default function App() {
                 <p className="eyebrow">Choose your level</p>
                 <h2>Five progressive levels of umpiring judgement</h2>
                 <p className="section-copy">
-                  Start at your current unlocked level or revisit a previous band to sharpen weak law areas before moving up.
+                  Pick any band, sit a 10-question law test, get immediate explanations, and continue wherever you want next.
                 </p>
               </div>
               <button
@@ -270,23 +283,23 @@ export default function App() {
                   <p className="selection-strip__value">{currentLevel.label}</p>
                 </div>
                 <div>
-                  <p className="selection-strip__label">Question volume</p>
-                  <p className="selection-strip__value">{currentLevel.question_count}</p>
+                  <p className="selection-strip__label">Access</p>
+                  <p className="selection-strip__value">All levels open</p>
                 </div>
                 <div>
-                  <p className="selection-strip__label">Progression rule</p>
-                  <p className="selection-strip__value">8/10 to advance</p>
+                  <p className="selection-strip__label">Question volume</p>
+                  <p className="selection-strip__value">{currentLevel.question_count}</p>
                 </div>
               </div>
             ) : null}
 
             <div className="level-grid">
-              {levels.map((level) => (
+              {levels.map((level, index) => (
                 <LevelCard
                   key={level.key}
+                  index={index}
                   level={level}
                   isSelected={selectedLevelKey === level.key}
-                  isUnlocked={progress.unlockedLevels.includes(level.key)}
                   lastScore={progress.lastScoreByLevel[level.key]}
                   onSelect={setSelectedLevelKey}
                 />
@@ -298,6 +311,7 @@ export default function App() {
         {status === "quiz" && currentLevel ? (
           <QuestionCard
             question={currentQuestions[currentQuestionIndex]}
+            levelLabel={currentLevel.label}
             questionNumber={currentQuestionIndex + 1}
             totalQuestions={currentQuestions.length}
             selectedAnswer={selectedAnswer}
@@ -313,7 +327,6 @@ export default function App() {
             score={score}
             totalQuestions={currentQuestions.length}
             answers={answers}
-            canAdvance={Boolean(canAdvance)}
             nextLevel={nextLevel}
             onRetry={retryLevel}
             onGoHome={goHome}

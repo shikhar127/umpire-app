@@ -16,6 +16,7 @@ function getOptionClass(option, selectedAnswer, revealAnswer, correctAnswer) {
 
 export default function QuestionCard({
   question,
+  levelLabel,
   questionNumber,
   totalQuestions,
   selectedAnswer,
@@ -27,10 +28,13 @@ export default function QuestionCard({
     <section className="panel question-card">
       <div className="question-card__header">
         <div>
-          <p className="eyebrow">Question {questionNumber} of {totalQuestions}</p>
+          <p className="eyebrow">{levelLabel}</p>
           <h2>{question.question}</h2>
         </div>
-        <span className="pill">Difficulty {question.difficulty}/5</span>
+        <div className="question-card__meta">
+          <span className="pill">Q {questionNumber}/{totalQuestions}</span>
+          <span className="pill">Difficulty {question.difficulty}/5</span>
+        </div>
       </div>
 
       <div className="options">

@@ -3,7 +3,6 @@ export default function ResultCard({
   score,
   totalQuestions,
   answers,
-  canAdvance,
   nextLevel,
   onRetry,
   onGoHome,
@@ -25,9 +24,9 @@ export default function ResultCard({
         <button type="button" className="primary-button" onClick={onRetry}>
           Retry this level
         </button>
-        {canAdvance ? (
+        {nextLevel ? (
           <button type="button" className="secondary-button" onClick={onMoveNext}>
-            Move to {nextLevel.label}
+            Continue to {nextLevel.label}
           </button>
         ) : null}
         <button type="button" className="ghost-button" onClick={onGoHome}>

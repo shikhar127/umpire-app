@@ -1,23 +1,21 @@
 export default function LevelCard({
   level,
+  index,
   isSelected,
-  isUnlocked,
   lastScore,
   onSelect,
 }) {
   return (
     <button
       type="button"
-      className={`level-card${isSelected ? " is-selected" : ""}${isUnlocked ? "" : " is-locked"}`}
+      className={`level-card${isSelected ? " is-selected" : ""}`}
       onClick={() => onSelect(level.key)}
-      disabled={!isUnlocked}
     >
       <div className="level-card__topline">
-        <span className="level-card__label">{level.label}</span>
-        <span className="level-card__meta">
-          {isUnlocked ? "Unlocked" : "Locked"}
-        </span>
+        <span className="level-card__index">{String(index + 1).padStart(2, "0")}</span>
+        <span className="level-card__meta">Open level</span>
       </div>
+      <span className="level-card__label">{level.label}</span>
       <p className="level-card__description">{level.description}</p>
       <div className="level-card__footer">
         <span>{level.question_count} questions</span>
